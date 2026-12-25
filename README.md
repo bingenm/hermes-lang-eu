@@ -64,6 +64,8 @@ locales/eu.desktop.yaml     # desktop surface (dotted keys)
 reference/en.desktop.json   # English source text per Desktop key (reference only)
 reference/en.core.json      # English source text per core key (reference only)
 tools/missing.py            # list untranslated keys with their English text
+tools/gen-reference-desktop.mjs  # rebuild reference/en.desktop.json from a checkout
+tools/gen-reference-core.py      # rebuild reference/en.core.json from a checkout
 ```
 
 ## Continuing the translation
@@ -74,6 +76,14 @@ English source:
 ```bash
 PYTHONPATH=~/.hermes/hermes-agent python3 tools/missing.py desktop assistant.
 PYTHONPATH=~/.hermes/hermes-agent python3 tools/missing.py core
+```
+
+When upstream Hermes adds new strings, refresh the English reference from a
+newer checkout first (then `missing.py` lists the new keys):
+
+```bash
+node tools/gen-reference-desktop.mjs --repo <hermes-agent checkout>
+PYTHONPATH=~/.hermes/hermes-agent python3 tools/gen-reference-core.py --repo <hermes-agent checkout>
 ```
 
 Add the Basque strings to `locales/eu.desktop.yaml` (or `locales/eu.yaml`) —

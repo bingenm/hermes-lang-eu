@@ -9,5 +9,11 @@ translation:
   entries are rendered with positional placeholders (`{0}`, `{1}`, …).
 - `en.core.json` — core/CLI surface: flattened `locales/en.yaml` (3,704 keys).
 
-They are a *reference only* — the app never reads them. Do not edit them;
-regenerate from a newer Hermes checkout when upstream adds keys.
+They are a *reference only* — the app never reads them. Do not edit them by
+hand; regenerate from a newer Hermes checkout when upstream adds keys:
+
+```bash
+# checkout with node_modules installed (esbuild is needed for the Desktop one)
+node tools/gen-reference-desktop.mjs --repo <hermes-agent checkout>
+PYTHONPATH=~/.hermes/hermes-agent python3 tools/gen-reference-core.py --repo <hermes-agent checkout>
+```
