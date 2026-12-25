@@ -1,0 +1,3184 @@
+common.apply: Aplikatu
+common.back: Atzera
+common.save: Gorde
+common.saving: Gordetzen…
+common.cancel: Utzi
+common.change: Aldatu
+common.choose: Aukeratu
+common.clear: Garbitu
+common.close: Itxi
+common.collapse: Tolestu
+common.confirm: Baieztatu
+common.connect: Konektatu
+common.connecting: Konektatzen
+common.continue: Jarraitu
+common.copied: Kopiatuta
+common.copy: Kopiatu
+common.copyFailed: Kopiak huts egin du
+common.delete: Ezabatu
+common.docs: Dokumentazioa
+common.done: Eginda
+common.error: Errorea
+common.expand: Hedatu
+common.failed: Huts egin du
+common.formatJson: JSON formateatu
+common.free: Doan
+common.loading: Kargatzen…
+common.notSet: Ezarri gabe
+common.refresh: Freskatu
+common.remove: Kendu
+common.replace: Ordeztu
+common.retry: Saiatu berriro
+common.run: Exekutatu
+common.send: Bidali
+common.set: Ezarri
+common.skip: Saltatu
+common.update: Eguneratu
+common.tryHint: Saiatu "{0}"
+common.on: Piztuta
+common.off: Itzalita
+fileMenu.revealFinder: Finder-en erakutsi
+fileMenu.revealExplorer: Fitxategi-kudeatzailean erakutsi
+fileMenu.revealFileManager: Karpeta ireki
+fileMenu.revealInSidebar: Fitxategi-zuhaitzean erakutsi
+fileMenu.copyPath: Bidea kopiatu
+fileMenu.copyRelativePath: Bide erlatiboa kopiatu
+fileMenu.download: Deskargatu
+fileMenu.downloadSaved: Gordeta
+fileMenu.downloadFailed: Deskargak huts egin du
+fileMenu.rename: Berrizendatu…
+fileMenu.delete: Ezabatu
+fileMenu.renameTitle: Berrizendatu
+fileMenu.renameLabel: Izen berria
+fileMenu.deleteTitle: Ezabatu {0}?
+fileMenu.deleteBody: Zakarrontzira mugituko da — hemendik berreskura dezakezu.
+fileMenu.pathCopied: Bidea kopiatuta
+boot.ready: Hermes Desktop prest dago
+boot.desktopBootFailedWithMessage: "Mahaigaineko abioak huts egin du: {0}"
+boot.steps.connectingGateway: Zuzeneko gateway-a konektatzen
+boot.steps.loadingSettings: Hermes ezarpenak kargatzen
+boot.steps.loadingSessions: Azken saioak kargatzen
+boot.steps.retryingRemoteBackend: Urruneko Hermes backend-a berriro konektatzen…
+boot.steps.startingDesktopConnection: Mahaigaineko konexioa abiarazten
+boot.steps.startingHermesDesktop: Hermes Desktop abiarazten…
+boot.errors.backgroundExited: Hermes atzeko prozesua amaitu da.
+boot.errors.backgroundExitedDuringStartup: Hermes atzeko prozesua abioan amaitu da.
+boot.errors.backendStopped: Backend-a gelditu da
+boot.errors.desktopBootFailed: Mahaigaineko abioak huts egin du
+boot.errors.gatewayConnectionLost: Gateway-rako konexioa galdu da
+boot.errors.gatewayConnectionLostDetail: >-
+  Atzealdean berriro saiatzen jarraitzen du. Irakurtzen eta idazten jarrai dezakezu — ireki Gateway ezarpenak honek
+  irauten badu.
+boot.errors.gatewaySignInRequired: Gateway-en saioa hasi behar da
+boot.errors.ipcBridgeUnavailable: Mahaigaineko IPC zubia ez dago erabilgarri.
+boot.failure.title: Hermes ezin izan da abiarazi
+boot.failure.description: >-
+  Atzeko gateway-a ez da martxan jarri. Saiatu beheko berreskuratze-urratsetako batekin. Honek ez ditu zure txatak edo
+  ezarpenak ezabatuko.
+boot.failure.remoteTitle: Urruneko gateway-ean saioa hasi behar da
+boot.failure.remoteDescription: >-
+  Zure urruneko gateway saioa iraungi da. Hasi saioa berriro konektatzeko. Honek ez ditu zure txatak edo ezarpenak
+  ezabatuko.
+boot.failure.retry: Saiatu berriro
+boot.failure.repairInstall: Konpondu instalazioa
+boot.failure.useLocalGateway: Erabili gateway lokal bat
+boot.failure.gatewaySettings: Gateway ezarpenak
+boot.failure.back: Atzera
+boot.failure.openLogs: Ireki erregistroak
+boot.failure.repairHint: Konponketak instalatzailea berrabiarazten du eta minutu batzuk har ditzake makina berri batean.
+boot.failure.remoteSignInHint: >-
+  Gordetako urruneko nabigatzaile-saioa amaitzen du eta {0} irekitzen du. Erabili gateway lokala horren ordez
+  paketatutako backend-era aldatzeko.
+boot.failure.signOutAndSignIn: Amaitu saioa eta hasi berria
+boot.failure.remoteFailureHint: Egiaztatu gateway URLa eta saioa hastea Gateway ezarpenetan, edo aldatu gateway lokalera.
+boot.failure.cloudDownTitle: Nous Cloud agentea erorita dago
+boot.failure.cloudDownDescription: >-
+  Gateway honek konektatzen duen Nous-ek kudeatutako cloud agentea zerbitzari-errore bat itzultzen ari da. Ezin da
+  hemendik berrabiarazi — egiaztatu bere egoera, aldatu gateway lokalera, edo eskatu laguntza.
+boot.failure.cloudDownHint: Beheko botoiek Nous Portal irekitzen dute (instantziaren egoera eta kontrolak) eta gure Discord-a laguntza eskatzeko.
+boot.failure.cloudDownCheckPortal: Egiaztatu Portal-aren egoera
+boot.failure.cloudDownDiscord: Eskatu laguntza Discord-en
+boot.failure.hideRecentLogs: Ezkutatu azken erregistroak
+boot.failure.showRecentLogs: Erakutsi azken erregistroak
+boot.failure.signedInTitle: Saioa hasita
+boot.failure.signedInMessage: Urruneko gateway-ra berriro konektatzen…
+boot.failure.signInIncompleteTitle: Saioa osatu gabe
+boot.failure.signInIncompleteMessage: Saioa hasteko leihoa itxi egin da autentifikazioa amaitu aurretik.
+boot.failure.signInFailed: Saioa hasteak huts egin du
+boot.failure.signInToRemoteGateway: Hasi saioa urruneko gateway-ean
+boot.failure.signInWithProvider: Hasi saioa {0}-rekin
+boot.failure.identityProvider: zure identitate-hornitzailea
+notifications.region: Jakinarazpenak
+notifications.hide: Ezkutatu
+notifications.show: Erakutsi
+notifications.more: "{0} jakinarazpen gehiago"
+notifications.clearAll: Garbitu denak
+notifications.dismiss: Baztertu jakinarazpena
+notifications.details: Xehetasunak
+notifications.copyDetail: Kopiatu xehetasuna
+notifications.copyDetailFailed: Ezin izan da jakinarazpenaren xehetasuna kopiatu
+notifications.backendOutOfDateTitle: Backend-a zaharkituta
+notifications.backendOutOfDateMessage: >-
+  Zure Hermes backend-a mahaigaineko bertsio hau baino zaharragoa da eta baliteke ondo ez funtzionatzea. Eguneratu bat
+  etortzeko.
+notifications.installMethodUnsupportedTitle: Instalazio-metodo ez onartua
+notifications.updateHermes: Eguneratu Hermes
+notifications.updateReadyTitle: Eguneraketa prest
+notifications.updateReadyMessage: "{0} aldaketa berri eskuragarri."
+notifications.updateReadyMessageUnknown: Eguneraketa berri bat dago erabilgarri.
+notifications.seeWhatsNew: Ikusi zer berri dagoen
+notifications.mcp.needsAuthTitle: MCP zerbitzariak berriro autentifikazioa behar du
+notifications.mcp.needsAuthMessage: "{0} MCP-ak berriro autentifikazioa behar du."
+notifications.mcp.errorTitle: MCP zerbitzaria ez dago eskuragarri
+notifications.mcp.errorMessage: "{0} MCP-ren osasun-egiaztapenak huts egin du."
+notifications.mcp.signIn: Hasi saioa
+notifications.mcp.view: Ikusi
+notifications.errors.elevenLabsNeedsKey: ElevenLabs STT-ek ELEVENLABS_API_KEY behar du.
+notifications.errors.elevenLabsRejectedKey: ElevenLabs-ek API gakoa baztertu du (401).
+notifications.errors.diskFull: Diskoa beteta — askatu leku pixka bat, eta gero saiatu berriro.
+notifications.errors.gatewayAuthFailed: Gateway autentifikazioak huts egin du — egiaztatu zure API_SERVER_KEY.
+notifications.errors.methodNotAllowed: Mahaigaineko backend-ak eskaera hori baztertu du (405 Method Not Allowed). Saiatu Hermes Desktop berrabiarazten.
+notifications.errors.microphonePermission: Mikrofono baimena ukatu da.
+notifications.errors.openaiRejectedApiKey: OpenAI-k API gakoa baztertu du.
+notifications.errors.openaiTtsNeedsKey: OpenAI TTS-ek VOICE_TOOLS_OPENAI_KEY edo OPENAI_API_KEY behar du.
+notifications.errors.codeSkewRestartRequired: Backend honek kode zaharra exekutatzen du eguneratze baten ondoren. Berrabiarazi kode berria kargatzeko.
+notifications.voice.configureSpeechToText: Konfiguratu ahotsetik-testura ahots modua erabiltzeko.
+notifications.voice.couldNotStartSession: Ezin izan da ahots saioa hasi
+notifications.voice.microphoneAccessDenied: Mikrofono sarbidea ukatu da.
+notifications.voice.microphoneConstraintsUnsupported: Gailu honek ez ditu mikrofono-murrizketak onartzen.
+notifications.voice.microphoneFailed: Mikrofonoak huts egin du
+notifications.voice.microphoneInUse: Mikrofonoa beste aplikazio batek erabiltzen ari da jada.
+notifications.voice.microphonePermissionDenied: Mikrofono baimena ukatu da.
+notifications.voice.microphoneStartFailed: Ezin izan da mikrofono-grabatzea hasi.
+notifications.voice.microphoneUnsupported: Runtime honek ez du mikrofono-grabatzea onartzen.
+notifications.voice.noMicrophone: Ez da mikrofonorik aurkitu.
+notifications.voice.noSpeechDetected: Ez da hizketarik detektatu
+notifications.voice.playbackFailed: Ahotsaren erreprodukzioak huts egin du
+notifications.voice.recordingFailed: Ahotsaren grabaketak huts egin du
+notifications.voice.sayStopToEnd: Esan "{0}" ahots-txata amaitzeko.
+notifications.voice.transcriptionFailed: Ahotsaren transkripzioak huts egin du
+notifications.voice.transcriptionUnavailable: Ahots-transkripzioa ez dago oraindik erabilgarri.
+notifications.voice.tryRecordingAgain: Saiatu grabatzen berriro.
+notifications.voice.unavailable: Ahotsa ez dago erabilgarri
+notifications.native.approvalTitle: Onarpena behar da
+notifications.native.approveAction: Onartu
+notifications.native.rejectAction: Ukatu
+notifications.native.inputTitle: Sarrera behar da
+notifications.native.inputBody: Hermes zure erantzunaren zain dago.
+notifications.native.turnDoneTitle: Hermes amaitu du
+notifications.native.turnDoneBody: ""
+notifications.native.turnErrorTitle: Txandak huts egin du
+notifications.native.backgroundDoneTitle: Atzeko zeregina amaitu da
+notifications.native.backgroundFailedTitle: Atzeko zereginak huts egin du
+notifications.native.creditsTitle: Kredituak
+remoteDisplayBanner.message: >-
+  Software bidezko errendatzea aktibo — urruneko pantaila detektatuta ({0}). GPU bizkortzea desgaituta dago distirak
+  saihesteko.
+billingBlock.titleNous: Nous krediturik gabe
+billingBlock.titleProvider: Krediturik gabe — {0}
+billingBlock.fallbackMessage: Zure kontuak kredituak agortu ditu. Gehitu kredituak jarraitzeko.
+billingBlock.openBilling: Ireki fakturazioa
+billingBlock.addCredits: Gehitu kredituak
+billingBlock.dismiss: Baztertu
+sendDiagnostics.title: Bidali diagnostikoak Nous-i
+sendDiagnostics.privacyNotice: >-
+  Honek arazketa-pakete bat igotzen du Nous-en barneko biltegira (ez publikoko paste batera). Sistema-informazioa barne
+  hartzen du (OS, bertsioak, hornitzailea, zein API gako dauden konfiguratuta — inoiz ez gakoak berak) eta agente,
+  gateway eta mahaigaineko erregistro osoak (512 KB arte bakoitza), ziurrenik elkarrizketa-edukia, tresnen irteerak eta
+  fitxategi-bideak dituztenak. Sekretuak igotzeko aurretik ezabatzen dira. Paketea Nous-eko langileek eta baimendutako
+  Discord moderatzaileek soilik ikus dezakete, eta 14 egunen buruan ezabatzen da automatikoki.
+sendDiagnostics.upload: Igo
+sendDiagnostics.uploading: Igotzen…
+sendDiagnostics.cancel: Utzi
+sendDiagnostics.close: Itxi
+sendDiagnostics.copyLink: Kopiatu esteka
+sendDiagnostics.uploadIdFallback: Ez da ikusteko estekarik itzuli — aipatu igoera-ID {0} laguntza eskatzean
+sendDiagnostics.doneTitle: Diagnostikoak bidalita
+sendDiagnostics.doneDescription: Zure paketea pribatuan igo da. Partekatu beheko esteka zure laguntza-mezuan taldeak zure erregistroak ikus ditzan.
+sendDiagnostics.failedTitle: Igoerak huts egin du
+sendDiagnostics.failedHint: >-
+  `hermes debug share --nous` ere exekuta dezakezu terminal batetik, edo `hermes debug share --local` txostena igo gabe
+  inprimatzeko.
+sendDiagnostics.handoffLead: "Jarraitu elkarrizketa hemen:"
+sendDiagnostics.links.github: GitHub Issues
+sendDiagnostics.links.portal: Nous Portal laguntza
+sendDiagnostics.links.discord: Discord
+titlebar.hideSidebar: Ezkutatu alboko barra
+titlebar.showSidebar: Erakutsi alboko barra
+titlebar.search: Bilatu
+titlebar.searchTitle: Bilatu saioak, ikuspegiak eta ekintzak
+titlebar.swapSidebarSides: Trukatu alboko barraren aldeak
+titlebar.hideRightSidebar: Ezkutatu eskuineko alboko barra
+titlebar.showRightSidebar: Erakutsi eskuineko alboko barra
+titlebar.unreadSessions: "{0} irakurri gabeko saio"
+titlebar.muteHaptics: Isilarazi haptikoak
+titlebar.unmuteHaptics: Aktibatu haptikoak
+titlebar.openSettings: Ireki ezarpenak
+titlebar.openStarmap: Ireki memoria grafoa
+titlebar.enterHud: HUD modua
+titlebar.exitHud: Irten HUD modutik
+titlebar.layoutEditor: Diseinu editorea
+titlebar.layoutEditorTitle: Diseinu editorea — {0}-klikak diseinua berrezartzen du
+titlebar.resetHudLayout: Berrezarri HUD-aren tamaina eta kokapena
+keybinds.title: Teklatu lasterbideak
+keybinds.subtitle: Egin klik lasterbide batean berriro esleitzeko · {0}-k panela berriro irekitzen du.
+keybinds.search: Bilatu lasterbideak…
+keybinds.rebind: Berriro esleitu
+keybinds.reset: Berrezarri lehenetsia
+keybinds.resetAll: Berrezarri denak
+keybinds.pressKey: Sakatu tekla bat…
+keybinds.set: ezarri
+keybinds.conflictWith: "\"{0}\"-(e)ri ere lotuta"
+keybinds.categories.composer: Konpositorea
+keybinds.categories.profiles: Profilak
+keybinds.categories.session: Saioa
+keybinds.categories.navigation: Nabigazioa
+keybinds.categories.view: Ikuspegia
+keybinds.actions.keybinds.openPanel: Ireki teklatu lasterbideak
+keybinds.actions.nav.commandPalette: Ireki komando-paleta
+keybinds.actions.nav.commandCenter: Ireki komando-zentroa
+keybinds.actions.nav.settings: Ireki ezarpenak
+keybinds.actions.nav.profiles: Ireki profilak
+keybinds.actions.nav.messaging: Ireki mezularitza
+keybinds.actions.nav.artifacts: Ireki artifactak
+keybinds.actions.nav.cron: Ireki programatutako lanak
+keybinds.actions.nav.agents: Ireki agenteak
+keybinds.actions.session.new: Saio berria
+keybinds.actions.session.newTab: Saio-fitxa berria
+keybinds.actions.session.newWindow: Leiho berria
+keybinds.actions.session.next: Hurrengo saioa
+keybinds.actions.session.prev: Aurreko saioa
+keybinds.actions.session.slot.1: Aldatu 1. saio berrira
+keybinds.actions.session.slot.2: Aldatu 2. saio berrira
+keybinds.actions.session.slot.3: Aldatu 3. saio berrira
+keybinds.actions.session.slot.4: Aldatu 4. saio berrira
+keybinds.actions.session.slot.5: Aldatu 5. saio berrira
+keybinds.actions.session.slot.6: Aldatu 6. saio berrira
+keybinds.actions.session.slot.7: Aldatu 7. saio berrira
+keybinds.actions.session.slot.8: Aldatu 8. saio berrira
+keybinds.actions.session.slot.9: Aldatu 9. saio berrira
+keybinds.actions.session.focusSearch: Bilatu saioak
+keybinds.actions.session.togglePin: Ainguratu / desainguratu saioa
+keybinds.actions.session.archive: Artxibatu uneko saioa
+keybinds.actions.workspace.newWorktree: Lan-zuhaitz berria
+keybinds.actions.workspace.openFolder: Ireki karpeta proiektu gisa
+keybinds.actions.composer.focus: Fokuratu konpositorea
+keybinds.actions.composer.modelPicker: Ireki modelo-hautatzailea
+keybinds.actions.composer.voice: Hasi / gelditu ahots-elkarrizketa
+keybinds.actions.view.toggleSidebar: Txandakatu saioen alboko barra
+keybinds.actions.view.toggleRightSidebar: Txandakatu fitxategi-nabigatzailea
+keybinds.actions.view.toggleReview: Txandakatu berrikuspen-panela
+keybinds.actions.view.toggleStatusbar: Txandakatu egoera-barra
+keybinds.actions.view.showFiles: Erakutsi fitxategi-nabigatzailea
+keybinds.actions.view.showBrowser: Ireki nabigatzailea
+keybinds.actions.view.toggleHud: Txandakatu HUD modua
+keybinds.actions.hud.snapToPointer: Eraman HUD kurtsoreraino (globala, HUD irekita dagoen bitartean)
+keybinds.actions.view.toggleTabStrip: Txandakatu fitxak
+keybinds.actions.view.showTerminal: Txandakatu terminala
+keybinds.actions.view.newTerminal: Terminal berria
+keybinds.actions.view.nextTerminal: Hurrengo terminala
+keybinds.actions.view.prevTerminal: Aurreko terminala
+keybinds.actions.view.closeTerminal: Itxi terminala
+keybinds.actions.view.selectionToComposer: Bidali hautapena konpositorera
+keybinds.actions.view.terminalCopy: Kopiatu terminaleko hautapena
+keybinds.actions.view.terminalPaste: Itsatsi terminalean
+keybinds.actions.view.closeTab: Itxi fitxa
+keybinds.actions.view.reopenTab: Berriro ireki itxitako fitxa
+keybinds.actions.view.flipPanes: Trukatu alboko barraren aldeak
+keybinds.actions.view.findInPage: Bilatu orrian
+keybinds.actions.view.findNext: Bilatu hurrengo bat-etortzea
+keybinds.actions.view.findPrevious: Bilatu aurreko bat-etortzea
+keybinds.actions.appearance.toggleMode: Txandakatu argia / iluna
+keybinds.actions.profile.default: Aldatu profil lehenetsira
+keybinds.actions.profile.switch.1: Aldatu 1. profilera
+keybinds.actions.profile.switch.2: Aldatu 2. profilera
+keybinds.actions.profile.switch.3: Aldatu 3. profilera
+keybinds.actions.profile.switch.4: Aldatu 4. profilera
+keybinds.actions.profile.switch.5: Aldatu 5. profilera
+keybinds.actions.profile.switch.6: Aldatu 6. profilera
+keybinds.actions.profile.switch.7: Aldatu 7. profilera
+keybinds.actions.profile.switch.8: Aldatu 8. profilera
+keybinds.actions.profile.switch.9: Aldatu 9. profilera
+keybinds.actions.profile.switch.10: Aldatu 10. profilera
+keybinds.actions.profile.switch.11: Aldatu 11. profilera
+keybinds.actions.profile.switch.12: Aldatu 12. profilera
+keybinds.actions.profile.switch.13: Aldatu 13. profilera
+keybinds.actions.profile.switch.14: Aldatu 14. profilera
+keybinds.actions.profile.switch.15: Aldatu 15. profilera
+keybinds.actions.profile.switch.16: Aldatu 16. profilera
+keybinds.actions.profile.switch.17: Aldatu 17. profilera
+keybinds.actions.profile.switch.18: Aldatu 18. profilera
+keybinds.actions.profile.next: Hurrengo profila
+keybinds.actions.profile.prev: Aurreko profila
+keybinds.actions.profile.toggleAll: Txandakatu profil guztien ikuspegia
+keybinds.actions.profile.create: Sortu profila
+keybinds.actions.composer.send: Bidali mezua
+keybinds.actions.composer.newline: Txertatu lerro-jauzia
+keybinds.actions.composer.steer: Gidatu martxan den txanda
+keybinds.actions.composer.queue: Ilaran jarri mezua
+keybinds.actions.composer.sendQueued: Bidali hurrengo ilaran dagoen txanda
+keybinds.actions.composer.mention: Erreferentziatu fitxategiak, karpetak, URLak
+keybinds.actions.composer.slash: Slash komando-paleta
+keybinds.actions.composer.help: Laguntza azkarra
+keybinds.actions.composer.history: Ziklatu popover / historia
+keybinds.actions.composer.cancel: Itxi popover · bertan behera utzi
+findInPage.next: Hurrengo bat-etortzea
+findInPage.previous: Aurreko bat-etortzea
+language.label: Hizkuntza
+language.description: Aukeratu hizkuntza mahaigaineko interfazearentzat.
+language.saving: Hizkuntza gordetzen…
+language.saveError: Hizkuntza-eguneratzeak huts egin du
+language.switchTo: Aldatu hizkuntza
+language.searchPlaceholder: Bilatu hizkuntzak…
+language.noResults: Ez da hizkuntzarik aurkitu
+settings.closeSettings: Itxi ezarpenak
+settings.exportConfig: Esportatu konfigurazioa
+settings.importConfig: Inportatu konfigurazioa
+settings.resetToDefaults: Berrezarri lehenetsietara
+settings.resetConfirm: Berrezarri ezarpen guztiak Hermes lehenetsietara?
+settings.exportFailed: Esportazioak huts egin du
+settings.resetFailed: Berrezarpenak huts egin du
+settings.nav.providers: Hornitzaileak
+settings.nav.providerAccounts: Kontuak
+settings.nav.providerApiKeys: API gakoak
+settings.nav.providerCustomEndpoints: Pertsonalizatutako endpoint-ak
+settings.nav.gateway: Gateway
+settings.nav.apiKeys: Tresnak eta gakoak
+settings.nav.keybinds: Teklatu lasterbideak
+settings.nav.keysTools: Tresnak
+settings.nav.keysSettings: Ezarpenak
+settings.nav.mcp: MCP
+settings.nav.archivedChats: Artxibatutako txatak
+settings.nav.about: Honi buruz
+settings.nav.billing: Fakturazioa
+settings.nav.notifications: Jakinarazpenak
+settings.nav.plugins: Plugin-ak
+settings.nav.providerLocalModels: Tokiko modeloak
+settings.plugins.title: Mahaigaineko plugin-ak
+settings.plugins.openFolder: Ireki plugin-en karpeta
+settings.plugins.rescan: Birbilatu
+settings.plugins.reveal: Erakutsi fitxategi-kudeatzailean
+settings.plugins.failed: huts egin du
+settings.plugins.kinds.bundled: paketatua
+settings.plugins.kinds.disk: diskoan
+settings.plugins.kinds.runtime: exekuzioan
+settings.plugins.installModal.title: Instalatu plugina
+settings.plugins.installModal.description: Berrikusi biltegi honek zer duen ezer instalatu aurretik.
+settings.plugins.installModal.repoLabel: Biltegia
+settings.plugins.installModal.includesHeading: Pakete honek barne hartzen du
+settings.plugins.installModal.agentLabel: Agente-plugina
+settings.plugins.installModal.desktopLabel: Mahaigaineko UIa
+settings.plugins.installModal.agentTargetLocal: "{0} backend-ean instalatzen da ({1})"
+settings.plugins.installModal.agentTargetRemote: Konektatutako {0} backend-ean instalatzen da
+settings.plugins.installModal.desktopTarget: Aplikazio honen tokiko desktop-plugins karpetan instalatzen da
+settings.plugins.installModal.desktopOnlyNote: Mahaigaineko soilik diren paketeek ez dute backend agente-pluginik instalatzen.
+settings.plugins.installModal.insecureWarning: URL honek ziurgabeko edo tokiko eskema bat erabiltzen du. Lehenetsi https:// edo git@ produkzio-instalazioetarako.
+settings.plugins.installModal.securityIntro: Instalatu soilik konfiantzazko iturrietatik — berrikusi beheko biltegia zer gehituko den ikusi nahi baduzu.
+settings.plugins.installModal.sourceHeading: Iturburu-kodea
+settings.plugins.installModal.viewRepository: Ikusi biltegia
+settings.plugins.installModal.viewPluginFiles: Ikusi plugin-fitxategiak
+settings.plugins.installModal.enableAgent: Gaitu agente-plugina instalatu ondoren
+settings.plugins.installModal.forceReinstall: Behartu berriro instalatzea (jada instalatuta badago ordeztu)
+settings.plugins.installModal.install: Instalatu
+settings.plugins.installModal.installing: Instalatzen…
+settings.plugins.installModal.probing: Biltegia aztertzen…
+settings.plugins.installModal.probeUnavailable: Pluginaren azterketa ez dago erabilgarri ingurune honetan.
+settings.plugins.installModal.desktopUnavailable: Mahaigaineko pluginaren instalazioa ez dago erabilgarri ingurune honetan.
+settings.plugins.installModal.selectComponent: Hautatu gutxienez osagai bat instalatzeko.
+settings.plugins.installModal.agentSuccess: "{0} agente-plugina instalatuta"
+settings.plugins.installModal.desktopSuccess: "{0} mahaigaineko plugina instalatuta"
+settings.plugins.installModal.agentFailed: Agente-pluginaren instalazioak huts egin du
+settings.plugins.installModal.desktopFailed: Mahaigaineko pluginaren instalazioak huts egin du
+settings.plugins.installModal.missingEnv: >-
+  {0} instalatuta dago, baina funtzionatzeko gako bat behar du: {1}. Gehitu orain, bestela plugin-aren tresnak huts
+  egingo du.
+settings.notifications.title: Jakinarazpenak
+settings.notifications.intro: Sistemaren jakinarazpenak (ez aplikazioko toast-ak). Gailukoak.
+settings.notifications.enableAll: Gaitu jakinarazpenak
+settings.notifications.enableAllDesc: Desaktibatuta beheko jakinarazpen guztiak isilarazten ditu.
+settings.notifications.focusedHint: Amaiera-alertak bakarrik jotzen du Hermes atzean dagoen bitartean.
+settings.notifications.kinds.approval.label: Onarpena behar da
+settings.notifications.kinds.approval.description: Komando bat zain dago onartzeko edo ukatzeko.
+settings.notifications.kinds.input.label: Sarrera behar da
+settings.notifications.kinds.input.description: Hermes-ek galdera bat egin du edo pasahitz edo sekretu bat behar du.
+settings.notifications.kinds.turnDone.label: Erantzuna prest
+settings.notifications.kinds.turnDone.description: Txanda bat amaitu da Hermes atzean zegoen bitartean.
+settings.notifications.kinds.turnError.label: Txandak huts egin du
+settings.notifications.kinds.turnError.description: Atzeko txandetako erroreak.
+settings.notifications.kinds.backgroundDone.label: Atzeko zeregina amaitu da
+settings.notifications.kinds.backgroundDone.description: Atzeko planoko terminal komando bat amaitu da.
+settings.notifications.kinds.credits.label: Kreditu alertak
+settings.notifications.kinds.credits.description: Kredituetarako sarbidea pausatu edo berreskuratu da.
+settings.notifications.kinds.plugin.label: Plugin jakinarazpenak
+settings.notifications.kinds.plugin.description: Mahaigaineko plugin batek jakinarazpen bat bidali du Hermes atzean zegoen bitartean.
+settings.notifications.test: Bidali probako jakinarazpena
+settings.notifications.testTitle: Hermes
+settings.notifications.testBody: Jakinarazpenak funtzionatzen ari dira.
+settings.notifications.testSent: >-
+  Proba bidalita. Ezer agertzen ez bada, egiaztatu zure sistema eragilearen jakinarazpen-baimenak eta Fokua/Ez
+  molestatu.
+settings.notifications.testUnsupported: Sistema honek ez ditu bertako jakinarazpenak onartzen.
+settings.notifications.completionSoundTitle: Amaiera-soinua
+settings.notifications.completionSoundDesc: Agentearen txanda bat amaitzean jotzen du. Aukeratu aurrezarpen bat eta entzun hemen.
+settings.notifications.completionSoundPreview: Aurrebista
+settings.sections.model: Modeloa
+settings.sections.chat: Txata
+settings.sections.appearance: Itxura
+settings.sections.workspace: Lan-eremua
+settings.sections.safety: Segurtasuna
+settings.sections.memory: Memoria eta testuingurua
+settings.sections.voice: Ahotsa
+settings.sections.advanced: Aurreratua
+settings.searchPlaceholder.about: Hermes Desktop-i buruz
+settings.searchPlaceholder.config: Bilatu ezarpenetan...
+settings.searchPlaceholder.gateway: Gateway konexioa...
+settings.searchPlaceholder.keys: Bilatu API gakoak...
+settings.searchPlaceholder.mcp: Bilatu MCP zerbitzariak...
+settings.searchPlaceholder.sessions: Bilatu artxibatutako saioak...
+settings.modeOptions.light.label: Argia
+settings.modeOptions.light.description: Mahaigaineko gainazal distiratsuak
+settings.modeOptions.dark.label: Iluna
+settings.modeOptions.dark.description: Distira baxuko lan-eremua
+settings.modeOptions.system.label: Sistema
+settings.modeOptions.system.description: Jarraitu sistema eragilearen itxura
+settings.appearance.title: Itxura
+settings.appearance.intro: Mahaigainekoa soilik. Modua distira da; gaia paleta eta txataren itxura da.
+settings.appearance.colorMode: Kolore-modua
+settings.appearance.colorModeDesc: Aukeratu modu finko bat edo utzi Hermes-ek zure sistemaren ezarpenari jarraitzeko.
+settings.appearance.toolViewTitle: Tresnen deien pantaila
+settings.appearance.toolViewDesc: Produktuak tresnen karga gordetzen ditu; Teknikoak sarrera/irteera osoa erakusten du.
+settings.appearance.uiScaleTitle: UI eskala
+settings.appearance.uiScaleDesc: "Testua eta kontrolak aplikazio osoan eskalatzen ditu. Cmd/Ctrl +, - eta 0 ere funtzionatzen du. Orain: {0}%."
+settings.appearance.reasoningCollapsedTitle: Tolestu pentsamendua lehenetsita
+settings.appearance.reasoningCollapsedDesc: Mantendu erreproduzitutako arrazoiketa erabilgarri, ireki arte zabaldu gabe.
+settings.appearance.sessionDensityTitle: Saio-zerrendaren dentsitatea
+settings.appearance.sessionDensityDesc: Aukeratu zenbat testuinguru agertzen den saio-izenburuen azpian alboko barran.
+settings.appearance.sessionDensityCompact: Konpaktua
+settings.appearance.sessionDensityComfortable: Erosoa
+settings.appearance.sessionDensityDetailed: Zehatz
+settings.appearance.tabStripTitle: Fitxa-barra
+settings.appearance.tabStripDesc: Erakutsi fitxak zona baten gainean. Autoak ezkutatzen ditu zonak panel bakarra duenean.
+settings.appearance.tabStripAuto: Autoa
+settings.appearance.tabStripAlways: Beti
+settings.appearance.tabStripNever: Inoiz ez
+settings.appearance.terminalFontTitle: Terminalaren letra-tipoa
+settings.appearance.terminalFontDesc: >-
+  Aukeratu instalatutako letra-tipo bat Desktop terminaletarako. Nerd Fonts-ek Powerlevel10k eta shell ikonoak
+  errendatzen dituzte; utzi hutsik JetBrains Mono paketatua erabiltzeko.
+settings.appearance.terminalFontPlaceholder: MesloLGS NF edo CSS letra-tipo pilo bat
+settings.appearance.terminalFontPreview: Glifo-aurrebista
+settings.appearance.terminalFontReset: Erabili lehenetsia
+settings.appearance.translucencyTitle: Leihoaren gardentasuna
+settings.appearance.translucencyDesc: Ikusi mahaigaina leihoan zehar. macOS eta Windows soilik.
+settings.appearance.translucencyGlassDesc: >-
+  Beira matea: mahaigainak lausotze leun gisa agertzen da testua zorrotz mantenduz. Argirako eta ilunerako bereiz
+  doitzen da.
+settings.appearance.translucencyModeClear: Garbia
+settings.appearance.translucencyModeGlass: Beira
+settings.appearance.translucencyTintTitle: Kolore-ukitua
+settings.appearance.translucencyFadeTitle: Desagertzea
+settings.appearance.translucencyFrostTitle: Izoztea
+settings.appearance.translucencyFrost.under-window: Sakona
+settings.appearance.translucencyFrost.popover: Leuna
+settings.appearance.translucencyFrost.titlebar: Distiratsua
+settings.appearance.translucencyFrost.header: Distira
+settings.appearance.translucencyScopeTitle: Eremua
+settings.appearance.translucencyScope.window: Leiho osoa
+settings.appearance.translucencyScope.sidebar: Alboko barra soilik
+settings.appearance.backdropTitle: Txataren atzeko planoa
+settings.appearance.backdropDesc: Elkarrizketaren atzean dagoen estatua irudi lausoa.
+settings.appearance.introSplashTitle: Hasierako pantaila
+settings.appearance.introSplashDesc: Txat huts batean erakusten den logotipoa eta testua.
+settings.appearance.reactionsTitle: Mezu-erreakzioak
+settings.appearance.reactionsDesc: iMessage estiloko emoji tapback-ak — erreakzionatu mezuei, eta Hermes-ek zureei erantzun diezaieke.
+settings.appearance.tipsTitle: Aplikazioko aholkuak
+settings.appearance.tipsDesc: >-
+  Aplikazioaren zati batera seinalatzen duen burbuila txiki bat, noizean behin erakusten dena geldirik zaudenean eta
+  Hermes-ek lagungarria denean. Bat ixteak betirako kentzen du.
+settings.appearance.tipsReset: Berreskuratu {0} itxitako aholku
+settings.appearance.toursTitle: Gidatutako bisitak
+settings.appearance.toursDesc: Utzi Hermes-i aplikazioan zehar gidatzen, pantaila ilunduz eta urrats bakoitza argiztatuz.
+settings.appearance.composerPopoutTitle: Konpositore flotatzailea
+settings.appearance.composerPopoutDesc: Baimendu konpositorea bere atxikitze-lekutik askatzen eta flotatzen. Itzali behean itsatsita mantentzeko.
+settings.appearance.vibeHeartsTitle: Vibe bihotzak
+settings.appearance.vibeHeartsDesc: >-
+  Eskerrak, maite zaitut, bot ona esatean edo bihotz bat bidaltzean flotatzen duten bihotzak. Goiko mezu-erreakzioetatik
+  bereizia.
+settings.appearance.embedsTitle: Txertaketa integratuak
+settings.appearance.embedsDesc: >-
+  Aurrebista aberatsak hirugarrenen gunetik kargatzen dira (YouTube, X, …). Galdetuak leku-marka bat erakusten du
+  bakoitza baimendu arte; Beti-k automatikoki kargatzen ditu; Itzalita-k lotura soilak mantentzen ditu.
+settings.appearance.embedsAsk: Galdetu
+settings.appearance.embedsAlways: Beti
+settings.appearance.embedsOff: Itzalita
+settings.appearance.embedsReset: Berrezarri baimendutako {0} zerbitzu
+settings.appearance.product: Produktua
+settings.appearance.productDesc: Giza-irakurketa errazeko tresnen jarduera, laburpen zehatzekin.
+settings.appearance.technical: Teknikoa
+settings.appearance.technicalDesc: Sartu tresnen argumentu/emaitza gordinak eta behe-mailako xehetasunak.
+settings.appearance.themeTitle: Gaia
+settings.appearance.themeDesc: Mahaigaineko paletak soilik. Hautatutako modua gainean aplikatzen da.
+settings.appearance.themeProfileNote: "{0} profilean gordeta — profil bakoitzak bere gaiari eusten dio."
+settings.appearance.installTitle: Instalatu VS Code-tik
+settings.appearance.installDesc: Itsatsi merkatuko hedapen ID bat (adb. dracula-theme.theme-dracula) bere kolore-gaia mahaigaineko paleta bihurtzeko.
+settings.appearance.installPlaceholder: publisher.extension
+settings.appearance.installButton: Instalatu
+settings.appearance.installing: Instalatzen…
+settings.appearance.installError: Ezin izan da gai hori instalatu.
+settings.appearance.installed: "\"{0}\" instalatuta."
+settings.appearance.removeTheme: Kendu gaia
+settings.appearance.importedBadge: Inportatuta
+settings.appearance.pet.title: Maskota
+settings.appearance.pet.intro: >-
+  Hartu animaziozko petdex maskota bat aplikazioaren gainean flotatzen duena eta Hermes-ek egiten duenaren arabera
+  erreakzionatzen duena — lanean tresnak exekutatzen diren bitartean, ospatzen arrakasta izanez gero, ernegatzen
+  erroreak egonez gero.
+settings.appearance.pet.restartHint: >-
+  Maskotek berrabiarazi azkar bat behar dute — martxan dagoen aplikazioa ezaugarri hau gehitu aurretik hasi zen. Irten
+  eta berriro ireki Hermes, gero itzuli hona.
+settings.appearance.pet.scaleTitle: Tamaina
+settings.appearance.pet.scaleDesc: Aldatu maskota flotatzailearen tamaina. Berehala aplikatzen da nonahi.
+settings.appearance.pet.roamTitle: Noraezean ibili
+settings.appearance.pet.roamDesc: Utzi maskotak leihoan zehar ibiltzen bere kabuz geldirik dagoen bitartean.
+settings.appearance.pet.chooseTitle: Aukeratu maskota bat
+settings.appearance.pet.chooseDesc: Bat hautatzeak instalatu (beharrezkoa bada) eta aktibo egiten du.
+settings.appearance.pet.searchPlaceholder: Bilatu maskotak…
+settings.appearance.pet.unreachable: Ezin izan da petdex galeriara iritsi. Egiaztatu konexioa eta ireki orri hau berriro.
+settings.appearance.pet.noMatch: Ez dago maskotarik "{0}"-(r)ekin bat egiten duenik.
+settings.appearance.pet.installedTag: instalatuta
+settings.appearance.pet.generatedTag: Sortua
+settings.appearance.pet.countCapped: "{1}-tik {0} erakusten — idatzi estutzeko."
+settings.appearance.pet.count: "{0} maskota."
+settings.appearance.pet.uninstall: Desinstalatu {0}
+settings.appearance.pet.delete: Ezabatu {0}
+settings.appearance.pet.deleteTitle: Ezabatu {0}?
+settings.appearance.pet.deleteBody: Honek maskota betirako ezabatzen du — ezin da berriro instalatu.
+settings.appearance.pet.deleteConfirm: Ezabatu
+settings.appearance.pet.rename: Berrizendatu {0}
+settings.appearance.pet.renameTitle: Berrizendatu maskota
+settings.appearance.pet.renamePlaceholder: Izendatu maskota
+settings.appearance.pet.renameSave: Gorde
+settings.appearance.pet.exportPet: Esportatu {0}
+settings.appearance.pet.adoptFailed: Ezin izan da {0} adoptatu
+settings.appearance.pet.uninstallFailed: Ezin izan da {0} desinstalatu
+settings.appearance.pet.renameFailed: Ezin izan da {0} berrizendatu
+settings.appearance.pet.exportFailed: Ezin izan da {0} esportatu
+settings.appearance.pet.noneAvailable: Ez dago maskotarik pizteko oraintxe bertan.
+settings.appearance.pet.turnOnFailed: Ezin izan da maskota piztu.
+settings.appearance.pet.turnOffFailed: Ezin izan da maskota itzali.
+settings.about.updates: Eguneraketak
+settings.config.none: Bat ere ez
+settings.config.noneParen: (bat ere ez)
+settings.config.builtinOnly: Integratuak soilik
+settings.config.notSet: Ezarri gabe
+settings.config.commaSeparated: komaz bereizitako balioak
+settings.config.searchPlaceholder: Bilatu…
+settings.config.noResults: Ez da emaitzarik aurkitu
+settings.config.systemDefault: Sistemaren lehenetsia
+settings.config.loading: Hermes konfigurazioa kargatzen...
+settings.config.emptyTitle: Konfiguratzeko ezer ez
+settings.config.emptyDesc: Atal honek ez du doi daitezkeen ezarpenik.
+settings.config.failedLoad: Ezarpenak kargatzeak huts egin du
+settings.config.autosaveFailed: Automatikoki gordetzeak huts egin du
+settings.config.imported: Konfigurazioa inportatuta
+settings.config.invalidJson: Konfigurazio JSON baliogabea
+settings.config.toolsetsWipeConfirm: >-
+  Kendu gaitu diren tresna-multzo guztiak? Honek memoria, terminala, web bilaketa, delegazioa eta beste tresna gehienak
+  desgaitzen ditu berriro gaitu arte.
+settings.config.keepAwakeTitle: Ordenagailua esna mantendu
+settings.config.keepAwakeDesc: Eten makina hau loak har dezan gau osoan edo exekuzio luzeetan zehar. Pantailak ilundu daiteke oraindik.
+settings.config.disableF12Title: Desgaitu F12 DevTools
+settings.config.disableF12Desc: Blokeatu F12-k Garapen Tresnak irekitzea. Ctrl+Shift+I (edo Cmd+Opt+I Mac-en) oraindik funtzionatzen du.
+settings.config.attachmentSizeTitle: Aurrebista / irudi kargaren gehienezko tamaina
+settings.config.attachmentSizeDesc: >-
+  Zenbat MB-ko fitxategi lokal kargatuko dituen Desktop-ek aurrebista eta irudiak atxikitzeko. Lehenetsia 16 da.
+  Urruneko irudi ez diren eranskinek 256 MB-ko muga bereizia dute. Oso altua jartzeak fitxategi osoa memorian kargatzen
+  du eta aplikazioa izoztu edo huts egin dezake.
+settings.config.attachmentSizeUnit: MB
+settings.config.attachmentSizeLabel: Gehienezko aurrebista / irudi kargaren tamaina megabyteetan
+settings.quickEntry.enabledTitle: Sarrera azkarra
+settings.quickEntry.enabledDesc: Deitu konpositore txiki bat edozein lekutik lasterbide global batekin eta bidali mezua Hermes ireki gabe.
+settings.quickEntry.shortcutTitle: Sarrera azkarraren lasterbidea
+settings.quickEntry.shortcutDesc: Gutxienez eraldatzaile bat behar du, adibidez CommandOrControl+Shift+Space.
+settings.quickEntry.active: Lasterbidea aktibo dago.
+settings.quickEntry.takenBy: Beste aplikazio batek lasterbide hau erabiltzen du jada — aukeratu beste bat.
+settings.quickEntry.invalidShortcut: Lasterbide baliogabea. Sartu gutxienez eraldatzaile tekla bat.
+settings.credentials.pasteKey: Itsatsi gakoa
+settings.credentials.pasteLabelKey: Itsatsi {0} gakoa
+settings.credentials.optional: Aukerakoa
+settings.credentials.enterValueFirst: Sartu balio bat lehenengo.
+settings.credentials.couldNotSave: Ezin izan da kredentziala gorde.
+settings.credentials.remove: Kendu
+settings.credentials.getKey: Lortu gakoa
+settings.credentials.saving: Gordetzen
+settings.envActions.actions: Ekintzak
+settings.envActions.manageInKeys: Kudeatu API gakoetan
+settings.envActions.docs: Dokumentazioa
+settings.envActions.hideValue: Ezkutatu balioa
+settings.envActions.revealValue: Erakutsi balioa
+settings.envActions.replace: Ordeztu
+settings.envActions.set: Ezarri
+settings.envActions.clear: Garbitu
+settings.connections.title: Erregistratutako gateway-ak
+settings.connections.intro: Kudeatu gailu hau eta iritsi dezakeen Hermes gateway bakoitza urruneko, SSH edo Cloud konexioen bidez.
+settings.connections.stagedNote: >-
+  Aldatu gateway-ak Saioak ataletik. Profilak, txatak, mezularitza eta cron lanak beren gateway-arekin geratzen dira;
+  beste gateway batzuetako lana martxan jarraitzen du.
+settings.connections.launchModeTitle: Abiaraztean, itzuli Saioetara azken erabilitako gateway-ean
+settings.connections.launchModeDesc: Itzalita dagoenean, Saioak Primary gateway-ean irekitzen dira.
+settings.connections.searchPlaceholder: Bilatu gateway-ak…
+settings.connections.noSearchResults: Ez dago gateway-rik zure bilaketarekin bat egiten duenik.
+settings.connections.loadFailed: Ezin izan dira konexioak kargatu
+settings.connections.currentPill: Oraina
+settings.connections.primaryPill: Nagusia
+settings.connections.managedPill: Aplikazioak kudeatua
+settings.connections.addConnection: Gehitu konexioa
+settings.connections.editConnection: Editatu
+settings.connections.removeConnection: Kendu
+settings.connections.removeConfirmTitle: Kendu konexio hau?
+settings.connections.removeConfirmDesc: "\"{0}\" aplikazio honetatik kenduko da. Instantzia bera ez da ukitzen — edonoiz berriro gehi dezakezu."
+settings.connections.makePrimary: Egin nagusi
+settings.connections.testConnection: Probatu
+settings.connections.testOk: Iristeko moduan
+settings.connections.testFailed: Konexio-probak huts egin du
+settings.connections.saveFailed: Ezin izan da konexioa gorde
+settings.connections.removeFailed: Ezin izan da konexioa kendu
+settings.connections.updateAll: Eguneratu instantzia guztiak
+settings.connections.updateAllRunning: Instantzia guztiak eguneratzen…
+settings.connections.updateAllDone: Eguneraketak bidalita
+settings.connections.updateAllFailed: Eguneraketa-hedapenak huts egin du
+settings.connections.updateSkippedCloud: Hermes Cloud-ek kudeatzen du
+settings.connections.kindLocal: Lokala
+settings.connections.kindRemote: Urruneko gateway-a
+settings.connections.kindCloud: Hermes Cloud
+settings.connections.kindSsh: SSH
+settings.connections.kindLocalDesc: Aplikazio honek kudeatzen duen Hermes runtime-a.
+settings.connections.kindRemoteDesc: HTTP(S) bidez iristeko moduan dagoen Hermes gateway-a — LAN, Tailscale edo internet.
+settings.connections.kindCloudDesc: Zure Hermes Cloud kontutik aurkitutako ostatatutako instantzia.
+settings.connections.kindSshDesc: SSH bidez iritsitako Hermes instalazioa.
+settings.connections.labelTitle: Izena
+settings.connections.labelDesc: >-
+  Beharrezkoa. Instantzia hau agertzen den leku guztietan erakusten da; bakarra izan behar du (adb. "Homelab", "Laneko
+  portatila").
+settings.connections.labelPlaceholder: Homelab
+settings.connections.urlTitle: Gateway URLa
+settings.connections.sshHostTitle: SSH ostalaria
+settings.connections.headersTitle: Gateway goiburu gehigarriak
+settings.connections.headersDesc: >-
+  Gateway honetara egindako HTTP eta WebSocket eskaera guztiekin bidaltzen dira — Cloudflare Access bezalako
+  sarbide-proxietarako (CF-Access-Client-Id / CF-Access-Client-Secret). Balioak zifratuta gordetzen dira. Hermes-ek
+  kudeatzen dituen goiburuak (Authorization, Cookie, Host…) ez dira kontuan hartzen.
+settings.connections.headerValuePlaceholder: Balioa
+settings.connections.headerValueSaved: Gordeta — utzi hutsik mantentzeko
+settings.connections.headerAdd: Gehitu goiburua
+settings.connections.headerRemove: Kendu
+settings.connections.duplicateLocal: Aplikazio honek jada kudeatzen du tokiko konexio bat — bat bakarra egon daiteke.
+settings.connections.duplicateUrl: Gateway URL honetarako konexio bat jada existitzen da ("{0}").
+settings.connections.duplicateSsh: SSH ostalari honetarako konexio bat jada existitzen da ("{0}").
+settings.connections.sameBackendHint: "\"{0}\"-ren backend bera"
+settings.connections.localAddHint: "Lokala ez dago erabilgarri: kudeatutako konexio lokala jada existitzen da (beti bakarra da)."
+settings.connections.cloudAddHint: >-
+  Aholkua: goiko Hermes Cloud-en saioa hasteak zure agenteak automatikoki aurkitzen ditu — erabili formulario hau
+  ezagutzen duzun instantzia baten URL-a eskuz erregistratzeko soilik.
+settings.connections.save: Gorde konexioa
+settings.connections.saving: Gordetzen…
+settings.connections.cancel: Utzi
+settings.connections.empty: Oraindik ez dago erregistratutako konexiorik.
+settings.managedUpdates.title: Kudeatutako eguneratzeak
+settings.managedUpdates.intro: >-
+  Eguneratu Desktop-ek kudeatutako SSH instalazioak transakzioz: saioak husten dira, urruneko checkout-a eguneratzen da,
+  eta profil bakoitza eragutza-ohar korrelazionatu batekin leheneratzen da.
+settings.managedUpdates.sshConnection: Desktop-ek kudeatutako SSH instalazioa
+settings.managedUpdates.update: Eguneratu
+settings.managedUpdates.updating: Eguneratzen…
+settings.managedUpdates.progress: Saioak husten, urruneko instalazioa eguneratzen eta profilak leheneratzen…
+settings.managedUpdates.updated: Eguneratuta
+settings.managedUpdates.partial: Eguneratuta — leheneratzeak huts egin du
+settings.managedUpdates.refused: Ukatu da
+settings.managedUpdates.failed: Eguneratzeak huts egin du
+settings.managedUpdates.alreadyRunning: Eguneratzea dagoeneko martxan da
+settings.managedUpdates.receipt: Eragutza {0} · {1}
+settings.managedUpdates.receiptVersions: "{0} → {1}"
+settings.managedUpdates.scopesRestored: "Leheneratutako profilak: {0}"
+settings.managedUpdates.scopeNotRestored: "„{0}“ profila ez da leheneratu: {1}"
+settings.gateway.loading: Gateway ezarpenak kargatzen...
+settings.gateway.unavailableTitle: Gateway ezarpenak ez daude erabilgarri
+settings.gateway.unavailableDesc: Mahaigaineko IPC zubiak ez ditu gateway ezarpenak erakusten.
+settings.gateway.title: Gateway konexioa
+settings.gateway.envOverride: env override-a
+settings.gateway.intro: >-
+  Lokala lehenetsia. Erabili urrunekoa aplikazio honek Hermes backend-a beste nonbait gidatu behar duenean. Profil
+  bakoitzeko override-ak behean.
+settings.gateway.envOverrideTitle: env aldagaiek mahaigaineko saio hau kontrolatzen ari dira.
+settings.gateway.envOverrideDesc: Kendu HERMES_DESKTOP_REMOTE_URL eta HERMES_DESKTOP_REMOTE_TOKEN beheko env ezarpena erabiltzeko.
+settings.gateway.modeTitle: Konexio-modua
+settings.gateway.localTitle: Gateway lokala
+settings.gateway.localDesc: Hasi Hermes backend pribatu bat localhost-en. Hau da lehenetsia eta lineaz kanpo funtzionatzen du.
+settings.gateway.remoteTitle: Urruneko gateway-a
+settings.gateway.remoteDesc: Konektatu mahaigaineko shell hau urruneko Hermes backend batera.
+settings.gateway.remoteAuthHint: >-
+  Ostalatutako gateway-ek OAuth edo erabiltzaile-izena eta pasahitza erabiltzen dituzte; auto-ostatatutakoek saio-token
+  bat erabil dezakete.
+settings.gateway.cloudTitle: Hermes Cloud
+settings.gateway.cloudDesc: Hasi saioa behin Hermes Cloud-en eta aukeratu zure kontuko agenteak — ez dago URL-ik itsatsi beharrik.
+settings.gateway.cloudConnectFailed: Ezin izan da agente horrekin konektatu
+settings.gateway.cloudSignInFailed: Hermes Cloud-en saio-hasierak huts egin du
+settings.gateway.remoteUrlTitle: Urruneko URLa
+settings.gateway.remoteUrlDesc: Urruneko dashboard backend-aren oinarrizko URLa. Bide-aurrizkiak onartzen dira, adibidez /hermes.
+settings.gateway.probing: Gateway honek nola autentifikatzen duen egiaztatzen…
+settings.gateway.probeError: Ezin izan da oraindik gateway honetara iritsi. Egiaztatu URLa — autentifikazio-metodoa erantzuten duenean agertuko da.
+settings.gateway.signedIn: Saioa hasita
+settings.gateway.signIn: Hasi saioa
+settings.gateway.signOut: Amaitu saioa
+settings.gateway.signInWith: Hasi saioa {0}-rekin
+settings.gateway.authTitle: Autentifikazioa
+settings.gateway.authSignedInPassword: Gateway honek erabiltzaile-izena eta pasahitza erabiltzen ditu. Saioa hasita duzu; saioa automatikoki freskatzen da.
+settings.gateway.authSignedInOauth: Gateway honek OAuth erabiltzen du. Saioa hasita duzu; saioa automatikoki freskatzen da.
+settings.gateway.authNeedsPassword: >-
+  Gateway honek erabiltzaile-izena eta pasahitza erabiltzen ditu. Hasi saioa mahaigaineko aplikazio hau baimendu ahal
+  izateko.
+settings.gateway.authNeedsOauth: Gateway honek OAuth erabiltzen du. Hasi saioa {0}-rekin mahaigaineko aplikazio hau baimendu ahal izateko.
+settings.gateway.tokenTitle: Saio-tokena
+settings.gateway.tokenDesc: REST eta WebSocket sarbiderako dashboard saio-tokena. Utzi hutsik gordetako tokena mantentzeko.
+settings.gateway.existingToken: "{0} token existitzen da"
+settings.gateway.savedToken: gordeta
+settings.gateway.pasteSessionToken: Itsatsi saio-tokena
+settings.gateway.plainTextConfirmTitle: Gateway tokena testu soilean gorde?
+settings.gateway.plainTextConfirmDesc: >-
+  Ez da OS gako-sorta zerbitzurik aurkitu makina honetan, beraz tokena zifratu gabe gordeko litzateke aplikazioaren
+  konexio-ezarpenen fitxategian, erabiltzaile honen moduan exekutatzen den edozein prozesuk irakur dezakeelarik.
+  Instalatu edo gaitu GNOME Keyring edo KWallet biltegiratze zifraturarako.
+settings.gateway.plainTextConfirmAction: Gorde testu soilean
+settings.gateway.plainTextStoredTitle: Tokena testu soilean gordeta
+settings.gateway.plainTextStoredDesc: >-
+  Biltegiratze segurua ez dago erabilgarri, beraz gordetako tokena zifratu gabe gordetzen da makina honetako
+  aplikazioaren konexio-ezarpenen fitxategian. Instalatu edo gaitu GNOME Keyring edo KWallet zifratzeko.
+settings.gateway.keychainEncryptionTitle: Zifratu gordetako sekretuak sistema eragilearen giltza-biltegian
+settings.gateway.keychainEncryptionDesc: >-
+  Lehenespenez itzalita. Piztuta dagoenean, gateway tokenak eta saio-hasierako kredentzialak zure sistemaren
+  giltza-biltegiarekin zifratzen dira (Keychain Access, GNOME Keyring edo Windows DPAPI) — baliteke sistemak baimena edo
+  pasahitza eskatzea. Itzalita daudenean, zure erabiltzaile-kontuak soilik irakur ditzakeen testu-arrunteko fitxategi
+  gisa gordetzen dira.
+settings.gateway.keychainEncryptionFailed: Ezin izan da sekretuen zifratzea aldatu
+settings.gateway.testRemote: Probatu urrunekoa
+settings.gateway.saveForRestart: Gorde hurrengo berrabiarazterako
+settings.gateway.saveAndReconnect: Gorde eta berriro konektatu
+settings.gateway.diagnostics: Diagnostikoak
+settings.gateway.diagnosticsDesc: Erakutsi desktop.log zure fitxategi-kudeatzailean — baliagarria gateway-a abiarazten huts egiten duenean.
+settings.gateway.openLogs: Ireki erregistroak
+settings.gateway.incompleteTitle: Urruneko gateway-a osatu gabe
+settings.gateway.incompleteSignIn: Sartu urruneko URL bat eta hasi saioa urrunekora aldatu aurretik.
+settings.gateway.incompleteToken: Sartu urruneko URL bat eta saio-token bat urrunekora aldatu aurretik.
+settings.gateway.incompleteSignInTest: Sartu urruneko URL bat eta hasi saioa probatu aurretik.
+settings.gateway.incompleteTokenTest: Sartu urruneko URL bat eta saio-token bat probatu aurretik.
+settings.gateway.enterUrlFirst: Sartu urruneko URL bat lehenengo.
+settings.gateway.restartingTitle: Gateway konexioa berrabiarazten
+settings.gateway.savedTitle: Gateway ezarpenak gordeta
+settings.gateway.restartingMessage: Hermes Desktop berriro konektatuko da gordetako ezarpenak erabiliz — shell-a irekita mantentzen da.
+settings.gateway.savedMessage: Hurrengo berrabiarazterako gordeta.
+settings.gateway.reachableTitle: Urruneko gateway-a iristeko moduan
+settings.gateway.signedOutTitle: Saioa amaitu
+settings.gateway.signedOutMessage: Urruneko gateway saioa garbitu da.
+settings.gateway.failedLoad: Gateway ezarpenak kargatzeak huts egin du
+settings.gateway.signInFailed: Saio-hasierak huts egin du
+settings.gateway.signOutFailed: Saio-amaierak huts egin du
+settings.gateway.testFailed: Urruneko gateway probak huts egin du
+settings.gateway.applyFailed: Ezin izan dira gateway ezarpenak aplikatu
+settings.gateway.saveFailed: Ezin izan dira gateway ezarpenak gorde
+settings.gateway.sshTitle: Konektatu SSH bidez
+settings.gateway.sshDesc: >-
+  Hermes urrutiko makina batean abiarazten da SSH bidez eta tunel bidez aplikazio honetara konektatzen da — ez duzu ezer
+  abiarazi edo kanpotik ireki behar. Ostalarirako gakoetan oinarritutako SSH sarbidea behar da.
+settings.gateway.sshTrustHint: Aurkezten den lehen ostalari gakoa fidagarritzat hartu eta ainguratzen da; geroko aldaketek huts egiten dute.
+settings.gateway.sshHostTitle: Ostalaria
+settings.gateway.sshHostDesc: user@host, edo ~/.ssh/config-eko Host alias bat.
+settings.gateway.sshHostPick: Hautatu ostalari bat…
+settings.gateway.sshHostPickTitle: Ostalaria
+settings.gateway.sshHostPickDesc: ~/.ssh/config-eko Host alias bat, edo Pertsonalizatua bat idazteko.
+settings.gateway.sshHostCustom: Pertsonalizatua (sartu eskuz)…
+settings.gateway.sshUserTitle: Erabiltzailea
+settings.gateway.sshUserDesc: Hutsik = ~/.ssh/config edo zure uneko erabiltzailea.
+settings.gateway.sshUserPlaceholder: ~/.ssh/config-etik
+settings.gateway.sshPortTitle: Ataka
+settings.gateway.sshPortDesc: Hutsik = 22 edo ~/.ssh/config-eko ataka.
+settings.gateway.sshKeyTitle: Identitate-fitxategia
+settings.gateway.sshKeyDesc: Gako pribatuaren bidea. Hutsik = ssh-agent edo ~/.ssh/config.
+settings.gateway.sshHermesPathTitle: Hermes bidea (aukerakoa)
+settings.gateway.sshHermesPathDesc: Urruneko hermes binarioaren bide osoa. Hutsik = detekzio automatikoa.
+settings.gateway.sshHermesPathPlaceholder: detekzio automatikoa
+settings.gateway.sshTestConnection: Probatu SSH
+settings.gateway.sshConnect: Konektatu
+settings.gateway.sshButtonsHint: Gorde-k hurrengo abioan aplikatzen du. Konektatu-k orain berriro konektatzen du.
+settings.gateway.sshReachable: "Iristeko moduan: {0} ({1}) — Hermes aurkitu da"
+settings.gateway.sshIncompleteHost: Sartu SSH ostalari bat konektatu aurretik.
+settings.gateway.sshErrUnreachable: Ezin izan da ostalari horretara iritsi SSH bidez. Egiaztatu ostalaria, ataka eta sarea.
+settings.gateway.sshErrAuth: >-
+  SSH autentifikazioak huts egin du. Kargatu zure gakoa ssh-agent-era (ssh-add) edo ezarri IdentityFile bat
+  ~/.ssh/config-en — Hermes-ek ssh ez-interaktiboki exekutatzen du.
+settings.gateway.sshErrHostKey: >-
+  Ostalariaren gakoa ALDATU da azken konexiotik. Egiaztatu espero zela, gero exekutatu ssh-keygen -R <ostalaria> eta
+  berriro konektatu.
+settings.gateway.sshErrNotInstalled: >-
+  Hermes ez dago urruneko ostalarian instalatuta. Instalatu bertan (curl -fsSL
+  https://hermes-agent.nousresearch.com/install.sh | sh) edo ezarri Hermes bidea.
+settings.gateway.sshErrPlatform: Urruneko plataforma ez onartua. Hermes Desktop SSH moduak Linux, macOS eta Windows urruneko ostalariak onartzen ditu.
+settings.gateway.sshErrTimeout: SSH konexioak denbora-muga gainditu du. Ostalaria iristeko moduan ez egotea edo lotan egon daiteke.
+settings.gateway.sshErrUpdateRequired: Eguneratu Hermes urruneko ostalarian Desktop SSH-rekin konektatu aurretik.
+settings.gateway.sshErrUnknown: SSH konexioak huts egin du.
+settings.keys.loading: API gakoak eta kredentzialak kargatzen...
+settings.keys.failedLoad: API gakoak kargatzeak huts egin du
+settings.keys.empty: Oraindik ez dago ezer konfiguratuta kategoria honetan.
+settings.search.placeholder: Bilatu ezarpen guztiak…
+settings.search.pill: Bilatu
+settings.profileScope.appliesTo: Non aplikatzen den
+settings.profileScope.editsProfile: Orrialde honetako aldaketak "{0}" profilari aplikatzen zaizkio.
+settings.mcp.loading: MCP zerbitzariak kargatzen...
+settings.mcp.invalidJson: MCP JSON baliogabea
+settings.mcp.saveFailed: Gordetzeak huts egin du
+settings.mcp.removeFailed: Kentzeak huts egin du
+settings.mcp.reloadFailed: MCP birkargatzeak huts egin du
+settings.mcp.savedTitle: MCP zerbitzaria gordeta
+settings.mcp.savedMessage: "{0} MCP birkargatu ondoren aplikatzen da."
+settings.mcp.disabled: desgaituta
+settings.mcp.name: Izena
+settings.mcp.serverJson: Zerbitzariaren JSON
+settings.mcp.remove: Kendu
+settings.mcp.test: Probatu konexioa
+settings.mcp.costTokens: ~{0} tok/deialdi
+settings.mcp.usage30d: "{0} erabilera/30e"
+settings.mcp.statusConnecting: Konektatzen…
+settings.mcp.statusNeedsAuth: Autentifikazioa behar du
+settings.mcp.statusError: Errorea
+settings.mcp.statusOff: Itzalita
+settings.mcp.allServers: Zerbitzari guztiak
+settings.mcp.authenticatedTitle: Autentifikatuta
+settings.mcp.authenticatedMessage: "{0}: {1} tresna"
+settings.mcp.authenticate: Autentifikatu
+settings.mcp.noOutput: Oraindik ez dago irteerarik.
+settings.mcp.deepLinkTitle: MCP zerbitzaria gehitu?
+settings.mcp.deepLinkDescription: >-
+  Esteka batek MCP zerbitzari hau Hermes-era gehitzea eskatu du. Berrikusi beheko konfigurazio zehatza — estekatik
+  dator, ez Hermes-etik.
+settings.mcp.deepLinkStdioWarning: >-
+  Zerbitzari honek tokiko prozesu bat exekutatzen du zure makinan, behean erakusten den komandoarekin. Jarraitu soilik
+  bere iturria fidagarria bada.
+settings.mcp.deepLinkConfirm: Gehitu zerbitzaria
+settings.mcp.deepLinkNameInvalid: Izenek 1-64 letra, digitu, puntu, marratxo edo azpimarra erabil ditzakete.
+settings.mcp.deepLinkNameConflict: "{0} izeneko zerbitzari bat jada existitzen da — aukeratu beste izen bat edo utzi."
+settings.mcp.deepLinkErrorTitle: MCP instalazio-esteka baztertuta
+settings.mcp.deepLinkErrorName: Estekaren zerbitzari-izena falta da edo baliogabea da.
+settings.mcp.deepLinkErrorConfig: Estekaren konfigurazioa ez da base64-ko JSON baliogabea.
+settings.mcp.deepLinkErrorShape: Konfigurazioa JSON objektu bat izan behar da, `url` edo `command` testu-eremu batekin.
+settings.mcp.deepLinkErrorUrl: http:// eta https:// zerbitzari URLak soilik onartzen dira.
+settings.mcp.deepLinkErrorTooLarge: Konfigurazio-kargak 32KB-ko muga gainditzen du.
+settings.model.loading: Modeloaren konfigurazioa kargatzen...
+settings.model.appliesDesc: Saio berriei aplikatzen zaie. Erabili konpositoreko modelo-hautatzailea txat aktiboa aldatzeko.
+settings.model.provider: Hornitzailea
+settings.model.model: Modeloa
+settings.model.applying: Aplikatzen...
+settings.model.defaultsLabel: Lehenetsiak
+settings.model.reasoning: Arrazoitzea
+settings.model.reasoningOff: Itzalita
+settings.model.defaultsFailed: Modelo lehenetsiak gordetzeak huts egin du
+settings.model.loadFailed: Ezin izan dira modeloak kargatu
+settings.model.restartRequired: Backend honek kode zaharra exekutatzen du eguneratze baten ondoren. Berrabiarazi kode berria kargatzeko.
+settings.model.restartBackend: Berrabiarazi backend-a
+settings.model.restartingBackend: Backend-a berrabiarazten...
+settings.model.restartFailed: Ezin izan da backend-a berrabiarazi
+settings.model.auxiliaryTitle: Modelo osagarriak
+settings.model.resetAllToMain: Berrezarri guztiak nagusira
+settings.model.auxiliaryDesc: >-
+  Zeregin osagarriak modelo nagusian exekutatzen dira lehenetsita. Esleitu modelo dedikatu bat edozein zeregineri
+  override-a egiteko.
+settings.model.setToMain: Ezarri nagusi gisa
+settings.model.change: Aldatu
+settings.model.autoUseMain: auto · erabili modelo nagusia
+settings.model.providerDefault: (hornitzailearen lehenetsia)
+settings.model.fallbackAdd: Gehitu ordezkoa
+settings.model.fallbackEmpty: Ez dago ordezko modelorik — modelo lehenetsia erabiltzen da huts egiten ez badu behintzat.
+settings.model.notInCatalog: ez dago hornitzaile honen modelo zerrendan — deiak ordezko batera eror daitezke.
+settings.model.tasks.vision.label: Ikusmena
+settings.model.tasks.vision.hint: Irudien analisia
+settings.model.tasks.compression.label: Konpresioa
+settings.model.tasks.compression.hint: Testuinguruaren trinkotzea
+settings.model.tasks.approval.label: Onarpena
+settings.model.tasks.approval.hint: Onarpen adimenduna
+settings.model.tasks.mcp.label: MCP
+settings.model.tasks.mcp.hint: MCP tresnen bideratzea
+settings.model.tasks.title_generation.label: Izenburuen sorrera
+settings.model.tasks.title_generation.hint: Saioen izenburuak
+settings.model.tasks.review.label: Review
+settings.model.tasks.review.hint: /review berrikusle-azpiagentea
+settings.model.tasks.curator.label: Curator
+settings.model.tasks.curator.hint: Skill-erabileraren berrikuspena
+settings.localModels.title: Tokiko modeloak
+settings.localModels.runtimeTitle: Tokiko runtime-a
+settings.localModels.runtimeReady: Prest · {0}
+settings.localModels.serverRunning: Martxan
+settings.localModels.runtimeInstalled: llama.cpp runtime-a instalatuta
+settings.localModels.runtimeInstalledDetail: Build {0}, {1} backend-a. Hermes-ek zerbitzaria zuregatik abiarazi eta kudeatzen du.
+settings.localModels.installTitle: Instalatu tokiko runtime-a
+settings.localModels.installDetail: >-
+  llama.cpp inferentzia-motorra deskargatzen du (ehun bat MB). Deskargatzen dituzun modeloak makina honetan erabat
+  exekutatzen dira — konturik gabe, ezer ez da zure ordenagailutik irteten.
+settings.localModels.installAction: Instalatu runtime-a
+settings.localModels.installing: Runtime-a instalatzen…
+settings.localModels.installFailed: Runtime-aren instalazioak huts egin du
+settings.localModels.hardwareTitle: Makina hau
+settings.localModels.hardwareLoading: Zure hardwarea egiaztatzen…
+settings.localModels.vram: "{0} GPU memoria"
+settings.localModels.ram: "{0} RAM"
+settings.localModels.unifiedMemory: Memoria bateratua
+settings.localModels.modelsTitle: Modeloak
+settings.localModels.recommended: Gomendatua
+settings.localModels.recommendedReason.best-quality-resident: >-
+  Kalitate handieneko modeloa, zure GPUan erabat eta abiadura osoz exekutatzen dena. Hautapenak kalitatea eta hardware
+  honetan aurreikusitako abiadura neurtzen ditu.
+settings.localModels.recommendedReason.speed-gated-quality: >-
+  Kalitate handiagoko modelo bat sartzen da makina honetan, baina motegi erantzungo luke bere memoria-banda-zabalean —
+  hau da azkar mantentzen den modelorik onena.
+settings.localModels.downloaded: Deskargatuta
+settings.localModels.downloadAction: Deskargatu · {0}
+settings.localModels.downloadProgress: "{0} / {1} deskargatzen"
+settings.localModels.downloadDoneToast: "{0} prest dago."
+settings.localModels.installDoneToast: Tokiko runtime-a instalatuta eta prest.
+settings.localModels.quickstartTitle: Exekutatu modelo bat makina honetan
+settings.localModels.quickstartDetail: >-
+  Klik bakarrak dena konfiguratzen du: tokiko motorra, {0} ({1} deskarga) eta zure lehenetsia txat berrietarako. Ezer ez
+  da ordenagailu honetatik irteten.
+settings.localModels.quickstartDetailReady: Klik bakarrak {0} zure lehenetsi bihurtzen du txat berrietarako. Dena makina honetan exekutatzen da.
+settings.localModels.quickstartAction: Konfiguratu niretzat
+settings.localModels.quickstartConfigure: Konfiguratu…
+settings.localModels.quickstartDoneToast: "{0} konfiguratuta dago — txat berriak makina honetan exekutatzen dira."
+settings.localModels.quickstartFailed: Tokiko modeloaren konfigurazioak huts egin du
+settings.localModels.quickstartStageEngine: Motorra
+settings.localModels.quickstartStageModel: Modeloa
+settings.localModels.quickstartStageFinish: Amaitu
+settings.localModels.useAction: Erabili
+settings.localModels.activePill: Lehenetsia
+settings.localModels.updateTitle: Motorraren eguneratzea eskuragarri
+settings.localModels.updateDetail: >-
+  llama.cpp build berriago bat ({0}) prest dago instalatzeko — {1} daukazu. Modeloek lanean jarraitzen dute deskarga
+  bitartean.
+settings.localModels.updateAction: Eguneratu motorra
+settings.localModels.updating: Motorra eguneratzen…
+settings.localModels.upToDateTitle: Motorra eguneratuta
+settings.localModels.upToDateDetail: llama.cpp {0} exekutatzen ({1}) — Hermes-ek bidaltzen duen build berriena.
+settings.localModels.activeDetail: Txat berriek modelo hau erabiltzen dute — lehen mezua bidaltzean kargatzen da
+settings.localModels.activeNotLoaded: Zure lehen mezuan kargatzen da
+settings.localModels.loadedPill: Memorian
+settings.localModels.placementResident: dena GPUan
+settings.localModels.placementSpilled: parte bat RAMen
+settings.localModels.placementResidentTip: GPU memorian erabat exekutatzen da testuinguru-leiho honetan — abiadura osoz.
+settings.localModels.placementSpilledTip: >-
+  Modelo honen zati bat sistemaren RAMetik exekutatzen da — funtzionatzen du, baina motelago. Build trinkoago batek edo
+  testuinguru txikiago batek osorik sartzeko aukera emango luke.
+settings.localModels.loadingPill: Kargatzen…
+settings.localModels.ejectTip: Askatu GPU memoria (hurrengo mezuan berriro kargatzen da)
+settings.localModels.ejected: Modeloa deskargatuta — GPU memoria askatuta.
+settings.localModels.ejectFailed: Ezin izan da modeloa deskargatu
+settings.localModels.stopServer: Itzali
+settings.localModels.startServer: Piztu
+settings.localModels.runtimeRunningDetail: >-
+  Tokiko zerbitzaria martxan dago. Itzaltzeak GPU memoria guztia askatzen du eta txat berriek tokiko modeloak
+  erabiltzeari uzten diote berriro piztu arte.
+settings.localModels.serverStopped: Tokiko zerbitzaria geldituta — GPU memoria askatuta.
+settings.localModels.serverStarted: Tokiko zerbitzaria martxan.
+settings.localModels.serverStopFailed: Ezin izan da tokiko zerbitzaria gelditu
+settings.localModels.serverStartFailed: Ezin izan da tokiko zerbitzaria abiarazi
+settings.localModels.activating: Abiarazten…
+settings.localModels.activateFailed: Ezin izan da {0}-ra aldatu
+settings.localModels.activateDoneToast: Txat berriek {0} erabiltzen dute.
+settings.localModels.downloadFailed: "{0}-ren deskargak huts egin du"
+settings.localModels.pillFitsGpu: Zure GPUan sartzen da
+settings.localModels.pillUsesRam: Sistemaren RAMa erabiltzen du
+settings.localModels.pillTooBig: Handiegia makina honetarako
+settings.localModels.browseTitle: Bilatu modelo gehiago
+settings.localModels.browseHint: >-
+  Bilatu Hugging Face osoan. Hemen deskargatzen dituzun modeloak zure makinara automatikoki egokitzen dira, baina ez
+  ditugu guk probatu.
+settings.localModels.browsePlaceholder: Bilatu modeloak izenaren edo egilearen arabera…
+settings.localModels.browseSearching: Hugging Face-n bilatzen
+settings.localModels.browseListing: Modelo-fitxategiak irakurtzen
+settings.localModels.browseShowFiles: Erakutsi fitxategiak
+settings.localModels.browseRefresh: Freskatu
+settings.localModels.browseDownloads: deskargak
+settings.localModels.browseLikes: gustukoak
+settings.localModels.browseGated: Hugging Face saio-hasiera eskatzen du
+settings.localModels.browseNoGguf: Ez da bateragarria den modelo-fitxategirik aurkitu.
+settings.localModels.browseFitUnknown: Ezezaguna ea sartuko den
+settings.localModels.browseAlreadyDownloaded: Dagoeneko deskargatuta.
+settings.localModels.addedByYou: Zuk gehitutakoa
+settings.localModels.browseDownloadStarted: "{name} deskargatzen"
+settings.localModels.browseDownloadAria: Deskargatu {name}
+settings.localModels.sideloadButton: Gehitu modelo-fitxategia
+settings.localModels.sideloadTitle: Aukeratu GGUF modelo-fitxategi bat
+settings.localModels.sideloadDone: "{name} gehituta."
+settings.localModels.sideloadAlreadyPresent: Dagoeneko zure liburutegian.
+settings.localModels.pillFullContext: "{0} testuinguru osoa"
+settings.localModels.pillFullContextTip: Hasieratik modeloaren testuinguru-leiho osoan exekutatzen da
+settings.localModels.pillUpTo: "{0} testuingururaino"
+settings.localModels.pillGrowsTip: Automatikoki hazten da zure elkarrizketak leku gehiago behar duenean
+settings.localModels.pillVision: Irudiak ikusten ditu
+settings.localModels.deleteAction: Ezabatu modeloa
+settings.localModels.deleteConfirm: "{0} ezabatu diskotik?"
+settings.localModels.deleted: "{0} ezabatuta."
+settings.localModels.deleteFailed: Ezabatzeak huts egin du
+settings.providers.connectAccount: Konektatu kontu bat
+settings.providers.haveApiKey: Ba al duzu API gako bat?
+settings.providers.intro: >-
+  Hasi saioa harpidetza batekin — ez dago API gakorik kopiatu beharrik. Hermes-ek nabigatzaileko saio-hasiera egiten du
+  zuretzat, hemen aplikazioan bertan.
+settings.providers.connected: Konektatuta
+settings.providers.collapse: Tolestu
+settings.providers.connectAnother: Konektatu beste hornitzaile bat
+settings.providers.otherProviders: Beste hornitzaileak
+settings.providers.disconnect: Deskonektatu
+settings.providers.disconnectInTerminal: Deskonektatu (kentze-komandoa terminalean exekutatzen du)
+settings.providers.removeConfirm: Kendu {0}?
+settings.providers.removeExternalGeneric: "{0} bere CLI propioa du — kendu hortik."
+settings.providers.removeKeyManaged: "{0} API gako batetik konfiguratuta dago. Kendu API gakoen ataletik."
+settings.providers.removeTerminalConfirm: Deskonektatu {0}? Honek "{1}" exekutatzen du terminalean kredentziala garbitzeko.
+settings.providers.removeTerminalRunning: "{0} deskonexioa terminalean exekutatzen…"
+settings.providers.removedTitle: Kontua kenduta
+settings.providers.removedMessage: "{0} kendu da."
+settings.providers.failedRemove: Ezin izan da {0} kendu
+settings.providers.noProviderKeys: Ez dago hornitzaileen API gakorik erabilgarri.
+settings.providers.searchKeys: Bilatu hornitzaileak…
+settings.providers.noKeysMatch: Ez dago hornitzailerik zure bilaketarekin bat egiten duenik.
+settings.providers.localEndpoint.title: Lokal / endpoint pertsonalizatua
+settings.providers.localEndpoint.description: Zuzendu Hermes OpenAI-rekin bateragarria den edozein endpoint-era (Zyphra, vLLM, llama.cpp, Ollama, etab.).
+settings.providers.loading: Hornitzaileak kargatzen...
+settings.sessions.loading: Artxibatutako saioak kargatzen…
+settings.sessions.archivedTitle: Artxibatutako saioak
+settings.sessions.archivedIntro: >-
+  Artxibatutako txatak alboko barratik ezkutatzen dira, baina mezu guztiak gordetzen dituzte. Egin Ctrl/⌘-klik bat
+  alboko barran txat bat artxibatzeko.
+settings.sessions.emptyArchivedTitle: Ez dago ezer artxibatuta
+settings.sessions.emptyArchivedDesc: Artxibatu txat bat hemen ezkutatzeko.
+settings.sessions.unarchive: Desartxibatu
+settings.sessions.deletePermanently: Ezabatu betirako
+settings.sessions.messages: "{0} mezu"
+settings.sessions.restored: Berreskuratuta
+settings.sessions.deleteConfirm: Ezabatu betirako "{0}"? Hau ezin da desegin.
+settings.sessions.autoArchiveTitle: Artxibatu automatikoki txat zaharrak
+settings.sessions.autoArchiveDesc: >-
+  Artxibatu automatikoki denbora batean ukitu ez dituzun txatak. Ainguratutako txatak ez dira inoiz artxibatzen, eta
+  ezer ez da ezabatzen — artxibatutako txatak hona mugitzen dira soilik.
+settings.sessions.autoArchiveDaysLabel: Artxibatu ondoren
+settings.sessions.autoArchiveDaysUnit: jardunik gabeko egun
+settings.sessions.autoArchiveFailed: Ezin izan da auto-artxibatzea eguneratu
+settings.sessions.defaultDirTitle: Proiektu-direktorio lehenetsia
+settings.sessions.defaultDirDesc: >-
+  Saio berriak karpeta honetan hasten dira beste bat aukeratu ezean. Utzi ezarri gabe zure etxeko direktorioa
+  erabiltzeko.
+settings.sessions.defaultsTo: "{0}-(e)ra lehenetsita."
+settings.sessions.change: Aldatu
+settings.sessions.choose: Aukeratu
+settings.sessions.clear: Garbitu
+settings.sessions.notSet: Ezarri gabe
+settings.sessions.failedLoad: Ezin izan dira artxibatutako saioak kargatu
+settings.sessions.unarchiveFailed: Desartxibatzeak huts egin du
+settings.sessions.deleteFailed: Ezabatzeak huts egin du
+settings.sessions.updateDirFailed: Ezin izan da direktorio lehenetsia eguneratu
+settings.sessions.clearDirFailed: Ezin izan da direktorio lehenetsia garbitu
+settings.toolsets.loadingConfig: Konfigurazioa kargatzen
+settings.toolsets.savedTitle: Kredentziala gordeta
+settings.toolsets.savedMessage: "{0} eguneratuta."
+settings.toolsets.removedTitle: Kredentziala kenduta
+settings.toolsets.removedMessage: "{0} kenduta."
+settings.toolsets.failedSave: "{0} gordetzeak huts egin du"
+settings.toolsets.failedRemove: "{0} kentzeak huts egin du"
+settings.toolsets.failedReveal: "{0} erakusteak huts egin du"
+settings.toolsets.removeConfirm: Kendu {0} .env-tik?
+settings.toolsets.set: Ezarri
+settings.toolsets.notSet: Ezarri gabe
+settings.toolsets.selectedTitle: Hornitzailea hautatuta
+settings.toolsets.selectedMessage: "{0} aktibo dago orain."
+settings.toolsets.failedSelect: "{0} hautatzeak huts egin du"
+settings.toolsets.failedLoad: Tresnen konfigurazioa kargatzeak huts egin du
+settings.toolsets.noProviderOptions: Toolset honek ez du hornitzaile-aukerarik — gaitu eta zure uneko ezarpenekin funtzionatzen du.
+settings.toolsets.noProviders: Ez dago hornitzailerik toolset honetarako oraintxe bertan.
+settings.toolsets.ready: Prest
+settings.toolsets.needsSignIn: Saioa hasi behar da
+settings.toolsets.needsSetup: Konfigurazioa behar da
+settings.toolsets.activeBackend: Aktiboa
+settings.toolsets.activeBackendHint: Hau da zure backend aktiboa
+settings.toolsets.useBackend: Erabili backend hau
+settings.toolsets.nousIncluded: Nous harpidetzan barne — hasi saioa Nous atarian aktibatzeko.
+settings.toolsets.nousAuthNeededTitle: Hasi saioa Nous atarian
+settings.toolsets.nousAuthNeededMessage: "{0} gordeta dago, baina ez da aktibatuko Nous atarian saioa hasi arte."
+settings.toolsets.nousAuthSignIn: Hasi saioa
+settings.toolsets.nousAuthDoneTitle: Nous ataria konektatuta
+settings.toolsets.nousAuthDoneMessage: Zure harpidetzako backend-ak aktibo daude orain.
+settings.toolsets.nousAuthFailed: Nous atarian saio-hasiera ez da osatu
+settings.toolsets.noApiKeyRequired: Ez da API gakorik behar.
+settings.toolsets.postSetupHint: Backend honek behin-behineko instalazioa behar du ({0}). Makina honetan exekutatzen da — minutu batzuk har ditzake.
+settings.toolsets.postSetupInstalledHint: Instalatuta. Berriro exekutatu konfigurazioa zerbait hautsita badago soilik.
+settings.toolsets.postSetupRun: Exekutatu konfigurazioa
+settings.toolsets.postSetupRerun: Berriro exekutatu konfigurazioa
+settings.toolsets.postSetupInstalled: Instalatuta
+settings.toolsets.postSetupRunning: Instalatzen…
+settings.toolsets.postSetupStarting: Abiarazten…
+settings.toolsets.postSetupCompleteTitle: Konfigurazioa osatuta
+settings.toolsets.postSetupCompleteMessage: "{0} instalatuta."
+settings.toolsets.postSetupErrorTitle: Konfigurazioa erroreekin amaitu da
+settings.toolsets.postSetupErrorMessage: Egiaztatu {0} erregistroa.
+settings.toolsets.postSetupFailed: "{0} konfigurazioa exekutatzeak huts egin du"
+settings.toolsets.webSearchActive: "Bilaketa: {0}"
+settings.toolsets.webExtractActive: "Erauzketa: {0}"
+settings.toolsets.webCapabilityUnset: ezarri gabe
+settings.toolsets.webUseForSearch: Erabili bilaketarako
+settings.toolsets.webUseForExtract: Erabili erauzketarako
+settings.toolsets.webUsedForSearch: Bilaketa-backend-a
+settings.toolsets.webUsedForExtract: Erauzketa-backend-a
+settings.toolsets.webCapabilitySelectedMessage: "{0} web {1}-a kudeatzen du orain."
+settings.toolsets.failedSelectCapability: "{0} ezartzeak huts egin du"
+settings.toolsets.loadingModels: Modelo-katalogoa kargatzen...
+settings.toolsets.modelSectionTitle: Modeloa
+settings.toolsets.modelCount: "{0} modelo"
+settings.toolsets.modelInUse: Erabiltzen
+settings.toolsets.modelDefault: lehenetsia
+settings.toolsets.modelInactiveHint: Hautatu backend hau lehenengo bere modeloa aldatzeko.
+settings.toolsets.modelSelectedTitle: Modeloa hautatuta
+settings.toolsets.modelSelectedMessage: "{0} saio berriei aplikatzen zaie."
+settings.toolsets.failedSelectModel: "{0} hautatzeak huts egin du"
+settings.toolsets.terminalBackend.sectionTitle: Exekuzio-backend-a
+settings.toolsets.terminalBackend.loading: Exekuzio-backend-ak egiaztatzen…
+settings.toolsets.terminalBackend.failedLoad: Ezin izan dira terminal-backend-ak kargatu
+settings.toolsets.terminalBackend.ready: Prest
+settings.toolsets.terminalBackend.needsSetup: Konfigurazioa behar du
+settings.toolsets.terminalBackend.unavailable: Ez dago erabilgarri
+settings.toolsets.terminalBackend.inUse: Erabiltzen
+settings.toolsets.terminalBackend.selectedTitle: Backend-a hautatuta
+settings.toolsets.terminalBackend.selectedMessage: Terminal-komandoak {0} bidez exekutatzen dira orain. Saio berriei aplikatzen zaie.
+settings.toolsets.terminalBackend.failedSelect: "{0} hautatzeak huts egin du"
+settings.toolsets.terminalBackend.needsSetupHint: Backend hau orain hauta dezakezu — komandoek huts egingo dute konfigurazioa osatu arte.
+settings.toolsets.browserRealProfile.label: Erabili nire benetako nabigatzaile-profila
+settings.toolsets.browserRealProfile.description: >-
+  Zure nabigatzaile lehenetsiaren saio-hasierak eta cookie-ak agenteak erabiltzen duen kudeatutako snapshot batera
+  kopiatzen ditu. Zure profil bizia ez da inoiz zuzenean irekitzen. Saio berriei aplikatzen zaie.
+settings.toolsets.browserRealProfile.enabledTitle: Benetako profilarekiko nabigazioa piztuta
+settings.toolsets.browserRealProfile.enabledMessage: Saio berriek zure nabigatzaile-profila lehenetsiaren snapshot batekin nabigatuko dute.
+settings.toolsets.browserRealProfile.disabledTitle: Benetako profilarekiko nabigazioa itzalita
+settings.toolsets.browserRealProfile.disabledMessage: Profilaren snapshot-a ezabatuko da; saio berriek nabigatzaile garbi bat erabiltzen dute.
+settings.toolsets.browserRealProfile.failedSave: Ezin izan da benetako profilaren ezarpena gorde
+settings.toolsets.browserRealProfile.prompt.title: Saioa hasita mantendu zure guneetan
+settings.toolsets.browserRealProfile.prompt.body: Utzi Hermes-i zure nabigatzaile-profila lehenetsiaren snapshot batekin nabigatzen, guneak saioa hasita ireki daitezen.
+settings.toolsets.browserRealProfile.prompt.bulletSnapshot: Cookie-ak eta saio-hasierak kudeatutako snapshot batera kopiatzen dira.
+settings.toolsets.browserRealProfile.prompt.bulletLiveProfile: Zure nabigatzaile-profil bizia ez da inoiz zuzenean irekitzen.
+settings.toolsets.browserRealProfile.prompt.bulletLocal: Ezer ez da ordenagailu honetatik irteten.
+settings.toolsets.browserRealProfile.prompt.dontShowAgain: Ez erakutsi berriro
+settings.toolsets.browserRealProfile.prompt.notNow: Orain ez
+settings.toolsets.browserRealProfile.prompt.enable: Erabili nire profila
+skills.tabSkills: Trebetasunak
+skills.configuringProfile: "Konfiguratzen:"
+skills.tabToolsets: Tresnak
+skills.all: Denak
+skills.searchSkills: Bilatu trebetasunak...
+skills.searchToolsets: Bilatu tresnak...
+skills.refresh: Freskatu trebetasunak
+skills.refreshing: Trebetasunak freskatzen
+skills.loading: Gaitasunak kargatzen...
+skills.noSkillsTitle: Ez da trebetasunik aurkitu
+skills.noSkillsDesc: Saiatu bilaketa zabalago batekin edo beste kategoria batekin.
+skills.noToolsetsTitle: Ez da toolset-ik aurkitu
+skills.noToolsetsDesc: Saiatu bilaketa-kontsulta zabalago batekin.
+skills.noDescription: Ez dago deskribapenik.
+skills.configured: Konfiguratuta
+skills.needsKeys: Gakoak behar ditu
+skills.visionModelHint: >-
+  Ikusmenak zure modelo laguntzaileen konfigurazioa erabiltzen du — irudiak kudeatzeko modeloa bertan hautatzen da, ez
+  hornitzaileka hemen.
+skills.visionModelLink: Aukeratu ikusmen-modeloa Ezarpenak → Modeloak
+skills.toolsetsEnabled: "{0}/{1} toolset gaituta"
+skills.configureToolset: Konfiguratu {0}
+skills.skillsLoadFailed: Trebetasunak kargatzeak huts egin du
+skills.toolsetsRefreshFailed: Toolset-ak freskatzeak huts egin du
+skills.skillEnabled: Trebetasuna gaituta
+skills.skillDisabled: Trebetasuna desgaituta
+skills.toolsetEnabled: Toolset-a gaituta
+skills.toolsetDisabled: Toolset-a desgaituta
+skills.appliesToNewSessions: "{0} saio berriei aplikatzen zaie."
+skills.failedToUpdate: "{0} eguneratzeak huts egin du"
+skills.sortMostUsed: Gehien erabilia
+skills.sortAlpha: A–Z
+skills.sortMostUsedDesc: ↓ Gehien erabilia
+skills.sortLeastUsedAsc: ↑ Gutxien erabilia
+skills.enableAll: Gaitu denak
+skills.disableAll: Desgaitu denak
+skills.disableUnused: Desgaitu erabili gabeak
+skills.bulkUpdated: Eguneratuta {0} elementu saio berri baterako.
+skills.bulkNoChange: Ez dago ezer aldatzeko.
+skills.usageCount: "{0} aldiz erabilita"
+skills.provenance.agent: Ikasia
+skills.provenance.bundled: Integratua
+skills.provenance.hub: Hub-a
+skills.emptyNoneFound: Ez da {0}-ik aurkitu
+skills.emptyNothingMatches: Ez dago ezer "{0}"-(r)ekin bat egiten duenik.
+skills.emptyNoneAvailable: Ez dago {0}-ik oraindik.
+skills.changesApplyNewSessions: Aldaketak saio berriei aplikatzen zaizkie.
+skills.skillUpdated: Trebetasuna eguneratuta
+skills.edit: Editatu
+skills.archive: Artxibatu
+skills.skillArchivedTitle: Trebetasuna artxibatuta
+skills.skillArchivedMessage: Berreskuragarria hermes curator restore bidez.
+skills.officialCatalog: Instalatzeko eskuragarri
+skills.officialPill: Ofiziala
+skills.hub.searchPlaceholder: Bilatu skill hub-ean
+skills.hub.search: Bilatu
+skills.hub.searching: Bilatzen...
+skills.hub.connectingHubs: Skill hub-ekin konektatzen...
+skills.hub.connectedHubs: "Konektatutako hub-ak:"
+skills.hub.featured: Nabarmendutako trebetasunak
+skills.hub.landingHint: Bilatu hub-ean indeksatu ofizialetik, GitHub-etik eta komunitateko iturrietatik instalatzeko trebetasunak arakatzeko.
+skills.hub.noResults: Ez da bat datorren trebetasunik aurkitu hub-ean.
+skills.hub.timedOut: "Denbora-muga: {0}"
+skills.hub.installed: Instalatuta
+skills.hub.install: Instalatu
+skills.hub.installing: Instalatzen...
+skills.hub.uninstall: Desinstalatu
+skills.hub.uninstalling: Desinstalatzen...
+skills.hub.updateAll: Eguneratu instalatutakoak
+skills.hub.updating: Eguneratzen...
+skills.hub.preview: Aurrebista
+skills.hub.scan: Eskaneatu
+skills.hub.scanning: Eskaneatzen...
+skills.hub.close: Itxi
+skills.hub.files: Fitxategiak
+skills.hub.noReadme: Trebetasun honek ez du SKILL.md aurrebistarik.
+skills.hub.trust.builtin: integratua
+skills.hub.trust.trusted: fidagarria
+skills.hub.trust.community: komunitatea
+skills.hub.verdictSafe: Segurua
+skills.hub.verdictCaution: Kontuz
+skills.hub.verdictDangerous: Arriskutsua
+skills.hub.policyAllow: Instalazioa baimenduta
+skills.hub.policyAsk: Berrikusi instalatu aurretik
+skills.hub.policyBlock: Instalazioa politikak blokeatuta
+skills.hub.findings: "{0} aurkikuntza"
+skills.hub.noFindings: Ez dago segurtasun-aurkikuntzarik.
+skills.hub.installStarted: "{0} instalatzen..."
+skills.hub.uninstallStarted: "{0} desinstalatzen..."
+skills.hub.updateStarted: Instalatutako trebetasunak eguneratzen...
+skills.hub.actionFailed: Trebetasun-ekintzak huts egin du
+skills.hub.actionLog: Ekintza-erregistroa
+skills.hub.loadFailed: Skill hub-a kargatzeak huts egin du
+skills.hub.previewFailed: Trebetasunaren aurrebistak huts egin du
+skills.hub.scanFailed: Segurtasun-eskaneatzeak huts egin du
+skills.hub.searchFailed: Hub bilaketak huts egin du
+skills.hub.alreadyInstalled: "\"{0}\" jada instalatuta dago"
+starmap.title: Memoria-grafoa
+starmap.subtitle: "{0} trebetasun {1} kategoriatan"
+starmap.close: Itxi memoria-grafoa
+starmap.refresh: Freskatu
+starmap.memory: Memoria
+starmap.filterAll: Denak
+starmap.filterUsed: Erabiliak
+starmap.filterLearned: Ikasiak
+starmap.viewGraph: Grafoa
+starmap.loadFailed: Ezin izan da memoria-grafoa kargatu
+starmap.loading: Kargatzen…
+starmap.emptyTitle: Oraindik ez da ezer ikasi
+starmap.emptyDesc: Hermes-ek zure lanerako trebetasunak eta memoriak eraikitzen dituen heinean, hemen agertuko dira.
+starmap.share: Partekatu mapa
+starmap.shareHint: >-
+  Kopiatu kodea mapa partekatzeko, edo itsatsi bat kargatzeko. Disposizioa soilik sartzen du, ez zure memoria edo
+  trebetasunen testua.
+starmap.shareTitle: Inportatu / esportatu mapa
+starmap.sharePlaceholder: Itsatsi mapa-kode bat…
+starmap.copy: Kopiatu mapa-kodea
+starmap.copied: Kopiatuta!
+starmap.importMap: Inportatu mapa bat
+starmap.importBtn: Kargatu
+starmap.importEmpty: Itsatsi mapa-kode bat kargatzeko.
+starmap.importSuccess: "{0} nodoko mapa kargatu da."
+starmap.importedBadge: inportatutako mapa
+starmap.resetToMine: Itzuli nire mapara
+agents.close: Itxi agenteak
+agents.title: Spawn zuhaitza
+agents.subtitle: Uneko txandaren azpiagenteen jarduera zuzenean.
+agents.emptyTitle: Ez dago azpiagente bizirik
+agents.emptyDesc: Txanda batek lana delegatzen duenean, azpi-agenteek hemen igortzen dute beren aurrerapena.
+agents.running: Martxan
+agents.failed: Huts egin du
+agents.done: Eginda
+agents.streaming: Zuzenean
+agents.files: Fitxategiak
+agents.moreFiles: +{0} fitxategi gehiago
+agents.delegation: "{0}. delegazioa"
+agents.workers: "{0} langile"
+agents.workersActive: "{0} aktibo"
+agents.agentsCount: "{0} agente"
+agents.activeCount: "{0} aktibo"
+agents.failedCount: "{0} huts eginda"
+agents.toolsCount: "{0} tresna"
+agents.filesCount: "{0} fitxategi"
+agents.updatedAgo: eguneratuta duela {0}
+agents.ageNow: orain
+agents.ageSeconds: duela {0}s
+agents.ageMinutes: duela {0}m
+agents.ageHours: duela {0}h
+agents.ageDays: duela {0}d
+agents.durationSeconds: "{0}s"
+agents.durationMinutes: "{0}m {1}s"
+agents.tokens: "{0} tok"
+commandCenter.close: Itxi komando-zentroa
+commandCenter.paletteTitle: Komando-paleta
+commandCenter.back: Atzera
+commandCenter.searchPlaceholder: Bilatu saioak, ikuspegiak eta ekintzak
+commandCenter.goTo: Joan hona
+commandCenter.goToSession: Joan saiora
+commandCenter.branches: Adarrak
+commandCenter.projects: Proiektuak
+commandCenter.openFolder: Ireki karpeta proiektu gisa…
+commandCenter.openFolderAt: Ireki karpeta proiektu gisa — {0}
+commandCenter.newSessionInProject: Saio berria {0}-en
+commandCenter.commands: Komandoak
+commandCenter.startInBranch: Elkarrizketa berria {0}-en
+commandCenter.commandCenter: Komando-zentroa
+commandCenter.appearance: Itxura
+commandCenter.settings: Ezarpenak
+commandCenter.changeTheme: Aldatu gaia
+commandCenter.changeColorMode: Aldatu kolore-modua…
+commandCenter.pets.title: Maskotak
+commandCenter.pets.placeholder: Bilatu maskotak…
+commandCenter.pets.loading: Petdex galeria kargatzen…
+commandCenter.pets.error: Ezin izan da petdex galeriara iritsi.
+commandCenter.pets.staleBackend: Berrabiarazi Hermes maskotak erabiltzeko — backend-a ezaugarri hau baino zaharragoa da.
+commandCenter.pets.empty: Ez dago bat datorren maskotarik.
+commandCenter.pets.turnOff: Itzali
+commandCenter.pets.turnOn: Piztu
+commandCenter.pets.installed: Instalatuta
+commandCenter.pets.generatedTag: Sortua
+commandCenter.pets.adoptFailed: Ezin izan da maskota hori adoptatu.
+commandCenter.pets.noneAvailable: Ez dago maskotarik erabilgarri — aukeratu bat behean instalatzeko.
+commandCenter.generatePet.title: Sortu maskota bat
+commandCenter.generatePet.placeholder: Deskribatu sortzeko maskota bat…
+commandCenter.generatePet.promptHint: Idatzi deskribapen bat, gero sakatu Sartu lau itxura zirriborratzeko.
+commandCenter.generatePet.readyHint: Sakatu Sartu zure deskribapenetik lau itxura zirriborratzeko.
+commandCenter.generatePet.generate: Sortu
+commandCenter.generatePet.generating: Sortzen…
+commandCenter.generatePet.retry: Saiatu berriro
+commandCenter.generatePet.hatch: Eklosionatu
+commandCenter.generatePet.spawning: Sortzen…
+commandCenter.generatePet.hatching: Zure maskota eklosionatzen…
+commandCenter.generatePet.hatchingSub: Bizirik jartzen…
+commandCenter.generatePet.hatched: Eklosionatu da!
+commandCenter.generatePet.hatchRow: "{2}-tik {1}. fotograma zirriborratzen…"
+commandCenter.generatePet.hatchComposing: Osaera egiten…
+commandCenter.generatePet.hatchSaving: Ia prest…
+commandCenter.generatePet.namePlaceholder: Izendatu maskota
+commandCenter.generatePet.staleBackend: Eguneratu Hermes maskotak sortzeko.
+commandCenter.generatePet.backgroundHint: Itxi dezakezu — Hermes-ek jakinaraziko dizu amaitzean.
+commandCenter.generatePet.slowProviderHint: Honek minutu batzuk har ditzake
+commandCenter.generatePet.remix: Birmoldatu
+commandCenter.generatePet.remixConfirmTitle: Birmoldatu itxura hau?
+commandCenter.generatePet.remixConfirmBody: Honek zirriborro-sorta berri bat sortzen du hau abiapuntu gisa erabiliz. Minutu batzuk har ditzake.
+commandCenter.generatePet.genericError: Sorrerak huts egin du — saiatu berriro edo aukeratu iradokizun bat.
+commandCenter.generatePet.referenceImageTooLarge: Erreferentzia-irudia handiegia da. Erabili 16 MB azpitik dagoen bat.
+commandCenter.generatePet.referenceImageInvalid: Ezin izan da erreferentzia-irudi hori irakurri. Saiatu PNG, JPG, WebP edo GIF batekin.
+commandCenter.generatePet.adopt: Adoptatu
+commandCenter.generatePet.startOver: Hasi berriro
+commandCenter.installTheme.title: Instalatu gaia…
+commandCenter.installTheme.pageTitle: Instalatu gaia
+commandCenter.installTheme.placeholder: Bilatu VS Code Marketplace-ean...
+commandCenter.installTheme.loading: Marketplace-a bilatzen...
+commandCenter.installTheme.error: Ezin izan da Marketplace-ra iritsi.
+commandCenter.installTheme.empty: Ez dago bat datorren gairik.
+commandCenter.installTheme.install: Instalatu
+commandCenter.installTheme.installing: Instalatzen...
+commandCenter.installTheme.installed: Instalatuta
+commandCenter.installTheme.installs: "{0} instalazio"
+commandCenter.settingsFields: Ezarpenen eremuak
+commandCenter.mcpServers: MCP zerbitzariak
+commandCenter.archivedChats: Artxibatutako txatak
+commandCenter.sections.maintenance: Mantentzea
+commandCenter.sections.sessions: Saioak
+commandCenter.sections.system: Sistema
+commandCenter.sections.usage: Erabilera
+commandCenter.nav.newChat.title: Saio berria
+commandCenter.nav.newChat.detail: Hasi saio berri bat
+commandCenter.nav.settings.title: Ezarpenak
+commandCenter.nav.settings.detail: Konfiguratu Hermes mahaigainekoa
+commandCenter.nav.messaging.title: Mezularitza
+commandCenter.nav.messaging.detail: Konfiguratu Telegram, Slack, Discord eta gehiago
+commandCenter.nav.artifacts.title: Artifact-ak
+commandCenter.nav.artifacts.detail: Arakatu sortutako irteerak
+commandCenter.sectionEntries.sessions.title: Saioen panela
+commandCenter.sectionEntries.sessions.detail: Bilatu, ainguratu eta kudeatu saioak
+commandCenter.sectionEntries.system.title: Sistemaren panela
+commandCenter.sectionEntries.system.detail: Gateway egoera, erregistroak, berrabiaraztea/eguneraketa
+commandCenter.sectionEntries.usage.title: Erabileraren panela
+commandCenter.sectionEntries.usage.detail: Token, kostu eta skill jarduera
+commandCenter.providerNavigate: Nabigatu
+commandCenter.providerSessions: Saioak
+commandCenter.refresh: Freskatu
+commandCenter.refreshing: Freskatzen...
+commandCenter.noResults: Ez da bat datorren emaitzarik aurkitu.
+commandCenter.pinSession: Ainguratu saioa
+commandCenter.unpinSession: Desainguratu saioa
+commandCenter.exportSession: Esportatu saioa
+commandCenter.deleteSession: Ezabatu saioa
+commandCenter.noSessions: Oraindik ez dago saiorik.
+commandCenter.gatewayRunning: Mezularitza-gateway-a martxan
+commandCenter.gatewayStopped: Mezularitza-gateway-a geldituta
+commandCenter.hermesActiveSessions: Hermes {0} · {1} saio aktibo
+commandCenter.restartGateway: Berrabiarazi gateway-a
+commandCenter.openBrowser: Ireki nabigatzailea
+commandCenter.gatewayRestartFailed: Gateway-aren berrabiarazteak huts egin du.
+commandCenter.updateHermes: Eguneratu Hermes
+commandCenter.reloadWindow: Kargatu leihoa berriro
+commandCenter.actionRunning: martxan
+commandCenter.actionDone: eginda
+commandCenter.actionFailed: huts egin du
+commandCenter.actionStartedWaiting: Ekintza hasita, egoeraren zain...
+commandCenter.loadingStatus: Egoera kargatzen...
+commandCenter.recentLogs: Azken erregistroak
+commandCenter.noLogs: Oraindik ez da erregistrorik kargatu.
+commandCenter.days: "{0}e"
+commandCenter.statSessions: Saioak
+commandCenter.statApiCalls: API deiak
+commandCenter.statTokens: Tokenak sartu/irten
+commandCenter.statCost: Gutxi gorabeherako kostua
+commandCenter.actualCost: benetako {0}
+commandCenter.loadingUsage: Erabilera kargatzen...
+commandCenter.noUsage: Ez dago erabilerarik azken {0} egunetan.
+commandCenter.retry: Saiatu berriro
+commandCenter.dailyTokens: Eguneroko tokenak
+commandCenter.input: sarrera
+commandCenter.output: irteera
+commandCenter.noDailyActivity: Ez dago eguneroko jarduerarik.
+commandCenter.topModels: Modelo nagusiak
+commandCenter.noModelUsage: Oraindik ez dago modelo-erabilerarik.
+commandCenter.topSkills: Skill nagusiak
+commandCenter.noSkillActivity: Oraindik ez dago skill-jarduerarik.
+commandCenter.actions: "{0} ekintza"
+commandCenter.logFile: Erregistro-fitxategia
+commandCenter.logLevel: Maila
+commandCenter.logSearchPlaceholder: Iragazi erregistro-lerroak...
+commandCenter.maintenance.runOps: Diagnostikoak
+commandCenter.maintenance.doctor: Exekutatu doctor-a
+commandCenter.maintenance.doctorDesc: Egiaztatu instalazioa, konfigurazioa eta hornitzaileak
+commandCenter.maintenance.securityAudit: Segurtasun-auditoria
+commandCenter.maintenance.securityAuditDesc: Eskaneatu konfigurazioa eta trebetasunak ezarpen arriskutsuen bila
+commandCenter.maintenance.backup: Sortu segurtasun-kopia
+commandCenter.maintenance.backupDesc: Konprimatu konfigurazioa, memoriak, trebetasunak eta saioak
+commandCenter.maintenance.debugShare: Debug partekatzea
+commandCenter.maintenance.debugShareDesc: Igo txosten zentsuratua + erregistroak, partekatzeko loturak lortzeko (6 orduan ezabatzen dira)
+commandCenter.maintenance.debugShareRunning: Debug txostena igotzen...
+commandCenter.maintenance.debugShareFailed: Debug partekatzeak huts egin du
+commandCenter.maintenance.copyLink: Kopiatu lotura
+commandCenter.maintenance.linkCopied: Lotura kopiatuta
+commandCenter.maintenance.curator: Skill Curator
+commandCenter.maintenance.curatorDesc: Atzeko planoko berrikuspena, agentek sortutako skill zaharkituak artxibatzen dituena
+commandCenter.maintenance.curatorPaused: Pausatuta
+commandCenter.maintenance.curatorActive: Aktiboa
+commandCenter.maintenance.curatorDisabled: Desgaituta
+commandCenter.maintenance.curatorLastRun: Azken exekuzioa {0}
+commandCenter.maintenance.curatorNeverRan: Inoiz ez da exekutatu
+commandCenter.maintenance.pause: Pausatu
+commandCenter.maintenance.resume: Jarraitu
+commandCenter.maintenance.runNow: Exekutatu orain
+commandCenter.maintenance.memoryData: Memoria-datuak
+commandCenter.maintenance.memoryFile: Agentearen memoria (MEMORY.md)
+commandCenter.maintenance.userFile: Erabiltzaile-profila (USER.md)
+commandCenter.maintenance.bytes: "{0}"
+commandCenter.maintenance.empty: hutsik
+commandCenter.maintenance.resetMemory: Berrezarri memoria
+commandCenter.maintenance.resetUser: Berrezarri profila
+commandCenter.maintenance.resetAll: Berrezarri biak
+commandCenter.maintenance.resetConfirm: Ezabatu {0}? Hau ezin da desegin.
+commandCenter.maintenance.resetDone: "Ezabatuta: {0}."
+commandCenter.maintenance.resetFailed: Memoriaren berrezarpenak huts egin du
+commandCenter.maintenance.actionStarted: "{0} hasita — erregistroa jarraitzen..."
+commandCenter.maintenance.actionFailed: "{0} ezin izan da abiarazi"
+commandCenter.maintenance.running: Martxan...
+commandCenter.maintenance.viewLog: Ekintza-erregistroa
+messaging.search: Bilatu mezularitza...
+messaging.loading: Mezularitza-plataformak kargatzen...
+messaging.loadFailed: Mezularitza-plataformak kargatzeak huts egin du
+messaging.states.connected: Konektatuta
+messaging.states.connecting: Konektatzen
+messaging.states.disabled: Desgaituta
+messaging.states.fatal: Errorea
+messaging.states.gateway_stopped: Mezularitza-gateway-a geldituta
+messaging.states.not_configured: Konfigurazioa behar du
+messaging.states.pending_restart: Berrabiarazi behar da
+messaging.states.retrying: Berriro saiatzen
+messaging.states.startup_failed: Abioak huts egin du
+messaging.unknown: Ezezaguna
+messaging.hintPendingRestart: Berrabiarazi gateway-a egoera-barran aldaketa aplikatzeko.
+messaging.hintGatewayStopped: Hasi gateway-a egoera-barran konektatzeko.
+messaging.credentialsSet: Kredentzialak ezarrita
+messaging.needsSetup: Konfigurazioa behar du
+messaging.gatewayStopped: Mezularitza-gateway-a geldituta
+messaging.getCredentials: Lortu zure kredentzialak
+messaging.openSetupGuide: Ireki konfigurazio-gida
+messaging.required: Beharrezkoa
+messaging.recommended: Gomendatua
+messaging.advanced: Aurreratua ({0})
+messaging.noTokenNeeded: Plataforma honek ez du tokenik behar hemen. Erabili goiko konfigurazio-gida, gero gaitu behean.
+messaging.enabled: Gaituta
+messaging.disabled: Desgaituta
+messaging.unsavedChanges: Gorde gabeko aldaketak
+messaging.saving: Gordetzen...
+messaging.saveChanges: Gorde aldaketak
+messaging.saved: Gordeta
+messaging.replaceValue: Ordeztu uneko balioa
+messaging.openDocs: Ireki dokumentazioa
+messaging.clearField: Garbitu {0}
+messaging.enableAria: Gaitu {0}
+messaging.disableAria: Desgaitu {0}
+messaging.platformEnabled: "{0} gaituta"
+messaging.platformDisabled: "{0} desgaituta"
+messaging.restartToApply: Aldaketa honek gateway-a berrabiarazi ondoren du eragina.
+messaging.setupSaved: "{0} konfigurazioa gordeta"
+messaging.restartToReconnect: Kredentzial berriek gateway-a berrabiarazi ondoren dute eragina.
+messaging.keyCleared: "{0} garbituta"
+messaging.setupUpdated: "{0} konfigurazioa eguneratu da."
+messaging.failedUpdate: "{0} eguneratzeak huts egin du"
+messaging.failedSave: "{0} gordetzeak huts egin du"
+messaging.failedClear: "{0} garbitzeak huts egin du"
+messaging.pendingRequests: Itxaroten dauden eskaerak ({0})
+messaging.pendingAria: "{0} itxaroten dauden parekatze-eskaera"
+messaging.approvedUsers: Onartutako erabiltzaileak ({0})
+messaging.approve: Onartu
+messaging.approving: Onartzen...
+messaging.revoke: Kendu baimena
+messaging.revoking: Baimena kentzen...
+messaging.revokeAria: Kendu {0}-ren baimena
+messaging.revokeTitle: Kendu sarbidea
+messaging.revokeDesc: "{0}-k sarbidea galduko du eta ez da ezagutuko bere hurrengo mezuarekin."
+messaging.approvedUser: "{0} onartuta"
+messaging.approvedHint: Automatikoki ezagutzen da bere hurrengo mezuarekin.
+messaging.revokedUser: "{0}-ren baimena kenduta"
+messaging.failedApprove: "{0} onartzeak huts egin du"
+messaging.failedRevoke: "{0}-ri baimena kentzeak huts egin du"
+messaging.pairingLockedOut: Onarpen-porrot gehiegi — plataforma hau blokeatuta dago. Saiatu berriro geroago.
+messaging.fieldCopy.TELEGRAM_BOT_TOKEN.label: Bot tokena
+messaging.fieldCopy.TELEGRAM_BOT_TOKEN.help: Sortu bot bat @BotFather-ekin, gero itsatsi ematen dizun tokena.
+messaging.fieldCopy.TELEGRAM_BOT_TOKEN.placeholder: Itsatsi Telegram bot tokena
+messaging.fieldCopy.TELEGRAM_ALLOWED_USERS.label: Baimendutako Telegram erabiltzaile-IDak
+messaging.fieldCopy.TELEGRAM_ALLOWED_USERS.help: >-
+  Gomendatua. @userinfobot-etik lortutako ID zenbakiak, komaz bereizita. Hau gabe, edonork bidal ditzake mezuak zure
+  bot-ari.
+messaging.fieldCopy.TELEGRAM_PROXY.label: Proxy URLa
+messaging.fieldCopy.TELEGRAM_PROXY.help: Telegram blokeatuta dagoen sareetan soilik behar da.
+messaging.fieldCopy.DISCORD_BOT_TOKEN.label: Bot tokena
+messaging.fieldCopy.DISCORD_BOT_TOKEN.help: Sortu aplikazio bat Discord Developer Portal-en, gehitu bot bat, gero itsatsi bere tokena.
+messaging.fieldCopy.DISCORD_ALLOWED_USERS.label: Baimendutako Discord erabiltzaile-IDak
+messaging.fieldCopy.DISCORD_ALLOWED_USERS.help: Gomendatua. Discord erabiltzaile-IDak, komaz bereizita.
+messaging.fieldCopy.DISCORD_REPLY_TO_MODE.label: Erantzun-estiloa
+messaging.fieldCopy.DISCORD_REPLY_TO_MODE.help: first, all edo off.
+messaging.fieldCopy.DISCORD_ALLOW_ALL_USERS.label: Baimendu Discord erabiltzaile guztiak
+messaging.fieldCopy.DISCORD_ALLOW_ALL_USERS.help: Garapenerako soilik. Egia denean, edonork bidal ditzake mezuak botari baimen-zerrendarik gabe.
+messaging.fieldCopy.DISCORD_HOME_CHANNEL.label: Etxeko kanalaren IDa
+messaging.fieldCopy.DISCORD_HOME_CHANNEL.help: Botak mezu proaktiboak bidaltzen dituen kanala (cron irteera, abisuak).
+messaging.fieldCopy.DISCORD_HOME_CHANNEL_NAME.label: Etxeko kanalaren izena
+messaging.fieldCopy.DISCORD_HOME_CHANNEL_NAME.help: Etxeko kanalaren erakusteko izena erregistroetan eta egoera-irteeran.
+messaging.fieldCopy.BLUEBUBBLES_ALLOW_ALL_USERS.label: Baimendu iMessage erabiltzaile guztiak
+messaging.fieldCopy.BLUEBUBBLES_ALLOW_ALL_USERS.help: Egia denean, saihestu BlueBubbles baimen-zerrenda.
+messaging.fieldCopy.MATTERMOST_ALLOW_ALL_USERS.label: Baimendu Mattermost erabiltzaile guztiak
+messaging.fieldCopy.MATTERMOST_HOME_CHANNEL.label: Etxeko kanala
+messaging.fieldCopy.QQ_ALLOW_ALL_USERS.label: Baimendu QQ erabiltzaile guztiak
+messaging.fieldCopy.QQBOT_HOME_CHANNEL.label: QQ etxeko kanala
+messaging.fieldCopy.QQBOT_HOME_CHANNEL.help: Cron banaketarako kanal edo talde lehenetsia.
+messaging.fieldCopy.QQBOT_HOME_CHANNEL_NAME.label: QQ etxeko kanalaren izena
+messaging.fieldCopy.SLACK_BOT_TOKEN.label: Slack bot tokena
+messaging.fieldCopy.SLACK_BOT_TOKEN.help: Erabili OAuth & Permissions-eko bot tokena zure Slack aplikazioa instalatu ondoren.
+messaging.fieldCopy.SLACK_BOT_TOKEN.placeholder: Itsatsi Slack bot tokena
+messaging.fieldCopy.SLACK_APP_TOKEN.label: Slack app tokena
+messaging.fieldCopy.SLACK_APP_TOKEN.help: Erabili Socket Mode-rako behar den aplikazio-mailako tokena.
+messaging.fieldCopy.SLACK_APP_TOKEN.placeholder: Itsatsi Slack app tokena
+messaging.fieldCopy.SLACK_ALLOWED_USERS.label: Baimendutako Slack erabiltzaile-IDak
+messaging.fieldCopy.SLACK_ALLOWED_USERS.help: Gomendatua. Slack erabiltzaile-IDak, komaz bereizita.
+messaging.fieldCopy.MATTERMOST_URL.label: Zerbitzariaren URLa
+messaging.fieldCopy.MATTERMOST_URL.placeholder: https://mattermost.example.com
+messaging.fieldCopy.MATTERMOST_TOKEN.label: Bot tokena
+messaging.fieldCopy.MATTERMOST_ALLOWED_USERS.label: Baimendutako erabiltzaile-IDak
+messaging.fieldCopy.MATTERMOST_ALLOWED_USERS.help: Gomendatua. Mattermost erabiltzaile-IDak, komaz bereizita.
+messaging.fieldCopy.MATRIX_HOMESERVER.label: Homeserver URLa
+messaging.fieldCopy.MATRIX_HOMESERVER.placeholder: https://matrix.org
+messaging.fieldCopy.MATRIX_ACCESS_TOKEN.label: Sarbide-tokena
+messaging.fieldCopy.MATRIX_USER_ID.label: Bot erabiltzaile-IDa
+messaging.fieldCopy.MATRIX_USER_ID.placeholder: "@hermes:example.org"
+messaging.fieldCopy.MATRIX_ALLOWED_USERS.label: Baimendutako Matrix erabiltzaile-IDak
+messaging.fieldCopy.MATRIX_ALLOWED_USERS.help: Gomendatua. Erabiltzaile-IDak @erabiltzaile:zerbitzari formatuan, komaz bereizita.
+messaging.fieldCopy.SIGNAL_HTTP_URL.label: Signal bridge URLa
+messaging.fieldCopy.SIGNAL_HTTP_URL.placeholder: http://127.0.0.1:8080
+messaging.fieldCopy.SIGNAL_HTTP_URL.help: Martxan dagoen signal-cli REST bridge baten URLa.
+messaging.fieldCopy.SIGNAL_ACCOUNT.label: Telefono-zenbakia
+messaging.fieldCopy.SIGNAL_ACCOUNT.help: Zure signal-cli bridge-an erregistratutako zenbakia.
+messaging.fieldCopy.SIGNAL_ALLOWED_USERS.label: Baimendutako Signal erabiltzaileak
+messaging.fieldCopy.SIGNAL_ALLOWED_USERS.help: Gomendatua. Signal identifikatzaileak, komaz bereizita.
+messaging.fieldCopy.WHATSAPP_ENABLED.label: Gaitu WhatsApp bridge-a
+messaging.fieldCopy.WHATSAPP_ENABLED.help: Beheko etengailuak automatikoki ezartzen du. Ez ukitu ez badakizu behar duzula.
+messaging.fieldCopy.WHATSAPP_MODE.label: Bridge modua
+messaging.fieldCopy.WHATSAPP_ALLOWED_USERS.label: Baimendutako WhatsApp erabiltzaileak
+messaging.fieldCopy.WHATSAPP_ALLOWED_USERS.help: Gomendatua. Telefono-zenbakiak edo WhatsApp IDak, komaz bereizita.
+webhooks.search: Bilatu webhook-ak...
+webhooks.loading: Webhook-ak kargatzen...
+webhooks.loadFailed: Webhook-ak kargatzeak huts egin du
+webhooks.subscriptions: Harpidetzak ({0})
+webhooks.hint: >-
+  Harpidetza-aldaketak berehala kargatzen dira hartzailea martxan dagoenean. Harpidetza desgaituek sarrerako gertaerak
+  baztertzen dituzte.
+webhooks.empty: Oraindik ez dago webhook-harpidetzarik.
+webhooks.disabledTitle: Webhook hartzailea desgaituta
+webhooks.disabledBody: >-
+  Webhook-ak gateway plataforma propioa dute. Gaitu hemen sarrerako HTTP gertaerak onartzeko; txat-kanalak soilik behar
+  dira harpidetza batek Telegram, Discord, Slack edo beste kanal batera banatzen duenean.
+webhooks.enable: Gaitu webhook-ak
+webhooks.enabling: Gaitzen...
+webhooks.enabled: "Gaituta: \"{0}\""
+webhooks.disabled: "Desgaituta: \"{0}\""
+webhooks.enableRow: Gaitu
+webhooks.disableRow: Desgaitu
+webhooks.delete: Ezabatu
+webhooks.deleting: Ezabatzen...
+webhooks.deleted: Webhook-a ezabatuta
+webhooks.deleteTitle: Ezabatu webhook-a
+webhooks.deleteDescPrefix: "Honek betirako kenduko du "
+webhooks.deleteDescSuffix: . Hau ezin da desegin.
+webhooks.deleteFailed: "\"{0}\" ezabatzeak huts egin du"
+webhooks.newSubscription: Harpidetza berria
+webhooks.restarting: Gateway-a berrabiarazten...
+webhooks.restartNeeded: Webhook-ak gaituta daude, baina gateway-a berrabiarazi behar da oraindik hartzailea martxan jarri aurretik.
+webhooks.restartGateway: Berrabiarazi gateway-a
+webhooks.restartingGateway: Berrabiarazten...
+webhooks.restartFailed: Gateway-aren berrabiarazteak huts egin du{0}
+webhooks.enabledRestarting: Webhook-ak gaituta; gateway-a berrabiarazten...
+webhooks.all: (denak)
+webhooks.deliverOnly: soilik banatu
+webhooks.createdTitle: Harpidetza sortuta
+webhooks.createdSecretHint: Kopiatu sekretua orain — behin bakarrik erakusten da.
+webhooks.webhookUrl: Webhook URLa
+webhooks.secretOnce: Sekretua (behin bakarrik erakusten da)
+webhooks.done: Eginda
+webhooks.fieldName: Izena
+webhooks.fieldNamePlaceholder: adb. github-push
+webhooks.fieldDescription: Deskribapena
+webhooks.fieldDescriptionPlaceholder: Webhook honek zer egiten duen (aukerakoa)
+webhooks.fieldEvents: Gertaerak
+webhooks.fieldEventsPlaceholder: komaz bereizita, utzi hutsik denetarako
+webhooks.fieldSkills: Trebetasunak
+webhooks.fieldSkillsPlaceholder: komaz bereizitako skill-izenak (aukerakoa)
+webhooks.fieldDeliver: Non banatu
+webhooks.fieldDeliverOnly: Banatu payload-a soilik
+webhooks.fieldPrompt: Prompt-a
+webhooks.fieldPromptPlaceholder: Webhook hau pizten denean agentearentzako argibideak (aukerakoa)
+webhooks.nameRequired: Izena behar da
+webhooks.create: Sortu
+webhooks.creating: Sortzen...
+webhooks.created: Sortuta
+webhooks.createFailed: "Sorkuntzak huts egin du: {0}"
+webhooks.copy: Kopiatu
+webhooks.deliverOptions.log: Erregistroa
+webhooks.deliverOptions.telegram: Telegram
+webhooks.deliverOptions.discord: Discord
+webhooks.deliverOptions.slack: Slack
+webhooks.deliverOptions.email: Posta elektronikoa
+webhooks.deliverOptions.github_comment: GitHub iruzkina
+profiles.close: Itxi profilak
+profiles.nameHint: Letra xeheak, zifrak, marratxoak eta azpimarrak. Letra edo zifra batekin hasi behar du.
+profiles.title: Profilak
+profiles.count: "{0} profil"
+profiles.search: Bilatu profilak...
+profiles.loading: Profilak kargatzen...
+profiles.newProfile: Profil berria
+profiles.importProfile: Inportatu profila…
+profiles.exportProfile: Esportatu profila…
+profiles.imported: Profila inportatuta
+profiles.exported: Profila esportatuta
+profiles.failedImport: Profila inportatzeak huts egin du
+profiles.failedExport: Profila esportatzeak huts egin du
+profiles.allProfiles: Profil guztiak
+profiles.showAllProfiles: Erakutsi profil guztiak
+profiles.switchToProfile: Aldatu {0}-ra
+profiles.switchToConnection: Aldatu {0}-ra
+profiles.switchConnectionFailed: Ezin izan da {0}-(e)kin konektatu
+profiles.manageProfiles: Kudeatu profilak…
+profiles.connectGateway: Kudeatu gateway-ak…
+profiles.fleet.allOnGateway: Profil guztiak gateway honetan
+profiles.fleet.gateway: "{0}-ko profilak"
+profiles.fleet.gatewayUnreachable: "{0} · iristezina"
+profiles.fleet.onGateway: "{0} · {1}"
+profiles.fleet.switchTo: Aldatu {0}-ra {1}-n
+profiles.fleet.deleteOn: " {0}-n"
+profiles.remoteOverride.menuItem: Konektatu urruneko ostalari batera…
+profiles.remoteOverride.badge: "{0}-n exekutatzen da"
+profiles.remoteOverride.title: Konektatu {0} urruneko ostalari batera
+profiles.remoteOverride.description: Profil honetako saioak seinalatzen diozun urruneko Hermes-en exekutatuko dira, ordenagailu honen ordez.
+profiles.remoteOverride.urlLabel: Urruneko helbidea
+profiles.remoteOverride.urlPlaceholder: https://hermes.example.com
+profiles.remoteOverride.urlInvalid: Sartu http:// edo https:// hasierako helbide oso bat
+profiles.remoteOverride.tokenLabel: Sarbide-tokena
+profiles.remoteOverride.tokenPlaceholder: Itsatsi urruneko saioaren tokena
+profiles.remoteOverride.tokenSavedHint: Token bat jada gordeta dago. Utzi hutsik mantentzeko.
+profiles.remoteOverride.plainTextOptIn: >-
+  Ordenagailu honek ez du gakoen biltegiratze segururik, beraz tokena zifratu gabe gordeko litzateke diskoan. Gorde hala
+  ere.
+profiles.remoteOverride.collisionWarning: "\"{0}\" izeneko gateway bat jada badago Ezarpenetan. Profil-konexio hau bereizia da eta ez du hura aldatuko."
+profiles.remoteOverride.confirmTitle: Konektatu profil hau urruneko ostalari batera?
+profiles.remoteOverride.confirmNote: >-
+  {0}-ko txat berriak {1}-n exekutatuko dira. Ordenagailu hark komandoak exekutatu eta fitxategiak irakurriko ditu han,
+  ez honetan. Konektatu soilik konfiantzazko ostalari batera.
+profiles.remoteOverride.confirmBack: Atzera
+profiles.remoteOverride.connect: Konektatu
+profiles.remoteOverride.connecting: Konektatzen…
+profiles.remoteOverride.disconnect: Kendu urruneko konexioa
+profiles.remoteOverride.savedTitle: Profila konektatuta
+profiles.remoteOverride.savedMessage: "{0} orain {1}-n exekutatzen da"
+profiles.remoteOverride.removedTitle: Urruneko konexioa kenduta
+profiles.remoteOverride.removedMessage: "{0} orain ordenagailu honetan exekutatzen da"
+profiles.remoteOverride.removeFailed: Ezin izan da urruneko konexioa kendu
+profiles.remoteOverride.authFailedTitle: Urruneko ostalariak gordetako tokena baztertu du
+profiles.remoteOverride.authFailedMessage: "{1}-ek {0}-rako gordetako tokena ukatu du. Baliteke urruneko aldean aldatu izana."
+profiles.remoteOverride.updateToken: Sartu token berria…
+profiles.actions: Ekintzak
+profiles.color: Kolorea…
+profiles.colorFor: Kolorea
+profiles.setColor: Ezarri {0} kolorea
+profiles.autoColor: Automatikoa
+profiles.noProfiles: Oraindik ez dago profilerik.
+profiles.selectPrompt: Hautatu profil bat bere xehetasunak ikusteko.
+profiles.refresh: Freskatu profilak
+profiles.refreshing: Profilak freskatzen
+profiles.default: lehenetsia
+profiles.skills: "{0} skill"
+profiles.env: env
+profiles.defaultBadge: Lehenetsia
+profiles.rename: Berrizendatu
+profiles.renameMenu: Berrizendatu…
+profiles.exportMenu: Esportatu…
+profiles.editSoul: Editatu SOUL.md…
+profiles.copySetup: Kopiatu konfigurazioa
+profiles.copying: Kopiatzen...
+profiles.modelLabel: Modeloa
+profiles.skillsLabel: Trebetasunak
+profiles.notSet: Ezarri gabe
+profiles.soulDesc: Profil honetan txertatutako sistema-prompt-a eta pertsonala.
+profiles.soulOptional: aukerakoa
+profiles.soulPlaceholder: |-
+  Profil honen sistema-prompt-a / pertsonala.
+  Utzi hutsik {0} lehenetsia mantentzeko.
+profiles.soulPlaceholderCloned: klonatua
+profiles.soulPlaceholderEmpty: hutsik
+profiles.unsavedChanges: Gorde gabeko aldaketak
+profiles.loadingSoul: SOUL.md kargatzen...
+profiles.emptySoul: SOUL.md hutsik — hasi pertsonala idazten...
+profiles.saving: Gordetzen...
+profiles.saveSoul: Gorde SOUL.md
+profiles.deleteTitle: Ezabatu profila?
+profiles.deleteDescPrefix: "Honek "
+profiles.deleteDescMid: " ezabatu eta bere "
+profiles.deleteDescSuffix: " direktorioa kenduko ditu. Hau ezin da desegin."
+profiles.deleting: Ezabatzen...
+profiles.createDesc: "Profilak Hermes ingurune independenteak dira: konfigurazio, skill eta SOUL.md bereiziak."
+profiles.nameLabel: Izena
+profiles.cloneFrom: Klonatu hemendik
+profiles.cloneFromNone: Bat ere ez (hutsik)
+profiles.cloneFromDesc: Hautatutako iturburu-profilaren konfigurazioa, skill-ak eta SOUL.md kopiatzen ditu.
+profiles.cloneFromDefault: Klonatu lehenetsitik
+profiles.cloneFromDefaultDesc: Kopiatu konfigurazioa, skill-ak eta SOUL.md zure profil lehenetsitik.
+profiles.invalidName: Izen baliogabea. {0}
+profiles.nameRequired: Izena beharrezkoa da.
+profiles.creating: Sortzen...
+profiles.createAction: Sortu profila
+profiles.renameTitle: Berrizendatu profila
+profiles.renameDescPrefix: "Berrizendatzeak profilaren direktorioa eta "
+profiles.renameDescSuffix: "-ko wrapper script-ak eguneratzen ditu."
+profiles.newNameLabel: Izen berria
+profiles.displayNameTitle: Izena eman agente honi
+profiles.displayNameDesc: Aplikazio osoan erakusten den bistaratze-izena ezartzen du. Barneko profil IDa "default" izaten jarraitzen du.
+profiles.displayNameLabel: Bistaratze-izena
+profiles.renaming: Berrizendatzen...
+profiles.created: Profila sortuta
+profiles.renamed: Profila berrizendatuta
+profiles.deleted: Profila ezabatuta
+profiles.setupCopied: Konfigurazio-komandoa kopiatuta
+profiles.soulSaved: SOUL.md gordeta
+profiles.failedLoad: Profilak kargatzeak huts egin du
+profiles.failedDelete: Profila ezabatzeak huts egin du
+profiles.failedCopy: Konfigurazio-komandoa kopiatzeak huts egin du
+profiles.failedLoadSoul: SOUL.md kargatzeak huts egin du
+profiles.failedSaveSoul: SOUL.md gordetzeak huts egin du
+profiles.failedCreate: Profila sortzeak huts egin du
+profiles.failedRename: Profila berrizendatzeak huts egin du
+cron.close: Itxi cron-a
+cron.title: Programatutako lanak
+cron.count: "{0} lan"
+cron.search: Bilatu cron lanak...
+cron.loading: Cron lanak kargatzen...
+cron.states.enabled: gaituta
+cron.states.scheduled: programatuta
+cron.states.running: martxan
+cron.states.paused: pausatuta
+cron.states.disabled: desgaituta
+cron.states.error: errorea
+cron.states.completed: osatuta
+cron.deliveryLabels.local: Mahaigain hau
+cron.deliveryLabels.telegram: Telegram
+cron.deliveryLabels.discord: Discord
+cron.deliveryLabels.slack: Slack
+cron.deliveryLabels.email: Posta elektronikoa
+cron.scheduleLabels.daily: Egunero
+cron.scheduleLabels.weekdays: Astelehenetik ostiralera
+cron.scheduleLabels.weekly: Astero
+cron.scheduleLabels.monthly: Hilero
+cron.scheduleLabels.hourly: Orduro
+cron.scheduleLabels.every-15-minutes: 15 minuturo
+cron.scheduleLabels.custom: Pertsonalizatua
+cron.scheduleHints.daily: Egunero 9:00etan
+cron.scheduleHints.weekdays: Astelehenetik ostiralera 9:00etan
+cron.scheduleHints.weekly: Astelehenero 9:00etan
+cron.scheduleHints.monthly: Hilaren lehen egunean 9:00etan
+cron.scheduleHints.hourly: Ordu bakoitzaren hasieran
+cron.scheduleHints.every-15-minutes: 15 minuturo
+cron.scheduleHints.custom: Cron sintaxia edo hizkuntza naturala
+cron.days.0: Igandea
+cron.days.1: Astelehena
+cron.days.2: Asteartea
+cron.days.3: Asteazkena
+cron.days.4: Osteguna
+cron.days.5: Ostirala
+cron.days.6: Larunbata
+cron.days.7: Igandea
+cron.dayFallback: "{0}. eguna"
+cron.everyDayAt: Egunero {0}-tan
+cron.weekdaysAt: Astelehenetik ostiralera {0}-tan
+cron.everyDayOfWeekAt: "{0}ero {1}-tan"
+cron.monthlyOnDayAt: Hilero {0}. egunean {1}-tan
+cron.topOfHour: Ordu bakoitzaren hasieran
+cron.everyHourAt: Orduro :{0}-tan
+cron.newCron: Cron berria
+cron.emptyDescNew: >-
+  Programatu prompt bat cron adierazpen batean exekutatzeko. Hermes-ek exekutatu eta emaitzak aukeratzen duzun helmugara
+  bidaliko ditu.
+cron.emptyDescSearch: Saiatu bilaketa-kontsulta zabalago batekin.
+cron.emptyTitleNew: Oraindik ez dago programatutako lanik
+cron.emptyTitleSearch: Ez dago bat-etorririk
+cron.last: "Azkena:"
+cron.next: "Hurrengoa:"
+cron.noRuns: Oraindik ez dago exekuziorik
+cron.manage: Kudeatu
+cron.showRuns: Erakutsi exekuzioak
+cron.hideRuns: Ezkutatu exekuzioak
+cron.runHistory: Exekuzio-historia
+cron.actionsTitle: Cron lanaren ekintzak
+cron.resume: Jarraitu cron-a
+cron.pause: Pausatu cron-a
+cron.resumeTitle: Jarraitu
+cron.pauseTitle: Pausatu
+cron.triggerNow: Piztu orain
+cron.edit: Editatu cron-a
+cron.deleteTitle: Ezabatu cron lana?
+cron.deleteDescPrefix: "Honek "
+cron.deleteDescSuffix: " betirako ezabatuko du eta berehala geldituko da exekutatzen."
+cron.deleting: Ezabatzen...
+cron.resumed: Cron-a jarraitu da
+cron.paused: Cron-a pausatu da
+cron.triggered: Cron-a piztu da
+cron.deleted: Cron-a ezabatu da
+cron.created: Cron-a sortu da
+cron.updated: Cron-a eguneratu da
+cron.failedLoad: Cron lanak kargatzeak huts egin du
+cron.failedUpdate: Cron lana eguneratzeak huts egin du
+cron.failedTrigger: Cron lana pizteak huts egin du
+cron.failedDelete: Cron lana ezabatzeak huts egin du
+cron.failedSave: Cron lana gordetzeak huts egin du
+cron.editTitle: Editatu cron lana
+cron.createTitle: Cron lan berria
+cron.editDesc: Eguneratu ordutegia, prompt-a edo banaketa-helmuga. Aldaketak hurrengo exekuzioan aplikatzen dira.
+cron.createDesc: Programatu prompt bat automatikoki exekutatzeko. Erabili cron sintaxia edo esaldi naturala, adibidez "15 minuturo".
+cron.nameLabel: Izena
+cron.namePlaceholder: Goizeko laburpena
+cron.promptLabel: Prompt-a
+cron.promptPlaceholder: Laburbildu irakurri gabeko Slack harizpiak eta bidali postaz goiko 5ak...
+cron.frequencyLabel: Maiztasuna
+cron.deliverLabel: Non banatu
+cron.deliverNeedsHomeChannel: ezarri etxeko kanal bat lehenengo
+cron.modelLabel: Modeloa
+cron.modelDefault: Lehenetsia (modelo globala)
+cron.customScheduleLabel: Ordutegi pertsonalizatua
+cron.customPlaceholder: 0 9 * * * edo astelehenetik ostiralera 9:00etan
+cron.customHint: Cron adierazpena, edo "orduro" edo "astelehenetik ostiralera 9:00etan" bezalako esaldiak.
+cron.optional: Aukerakoa
+cron.promptRequired: Prompt-a beharrezkoa da.
+cron.promptScheduleRequired: Prompt-a eta ordutegia beharrezkoak dira.
+cron.scheduleRequired: Ordutegia beharrezkoa da.
+cron.scriptOnlyEditHint: "Script-ak soilik lan (AI prompt-ik gabe). Lanaren IDa:"
+cron.saveChanges: Gorde aldaketak
+cron.createAction: Sortu cron-a
+cron.tabs.jobs: Lanak
+cron.tabs.blueprints: Blueprint-ak
+cron.blueprints.tab: Blueprint-ak
+cron.blueprints.startFrom: Hasi hemendik
+cron.blueprints.custom: Pertsonalizatua
+cron.blueprints.subtitle: Prest egindako automatizazioak
+cron.blueprints.dialogDesc: Bete xehetasunak eta programatu.
+cron.blueprints.scheduleIt: Programatu
+cron.blueprints.scheduling: Programatzen...
+cron.blueprints.scheduled: Blueprint-a programatuta
+cron.blueprints.loading: Blueprint-ak kargatzen...
+cron.blueprints.failedLoad: Blueprint-ak kargatzeak huts egin du
+cron.blueprints.emptyTitle: Ez dago blueprint erabilgarririk
+cron.blueprints.emptyDesc: Ez dago automatizazio-blueprint-ik backend honetan.
+artifacts.search: Bilatu artifact-ak...
+artifacts.refresh: Freskatu artifact-ak
+artifacts.refreshing: Artifact-ak freskatzen
+artifacts.indexing: Azken saioen artifact-ak indexatzen
+artifacts.tabAll: Denak
+artifacts.tabImages: Irudiak
+artifacts.tabFiles: Fitxategiak
+artifacts.tabLinks: Loturak
+artifacts.noArtifactsTitle: Ez da artifact-ik aurkitu
+artifacts.noArtifactsDesc: Sortutako irudiak eta fitxategi-irteerak hemen agertuko dira saioek ekoizten dituzten heinean.
+artifacts.failedLoad: Artifact-ak kargatzeak huts egin du
+artifacts.openFailed: Irekitzeak huts egin du
+artifacts.itemsImage: irudiak
+artifacts.itemsLink: loturak
+artifacts.itemsFile: fitxategiak
+artifacts.itemsGeneric: elementuak
+artifacts.zero: "0"
+artifacts.rangeOf: "{2}-tik {0}-{1}"
+artifacts.goToPage: Joan {0} {1}. orrira
+artifacts.colTitleLink: Loturaren izenburua
+artifacts.colTitleFile: Izena
+artifacts.colTitleDefault: Izenburua / izena
+artifacts.colLocationLink: URLa
+artifacts.colLocationFile: Bidea
+artifacts.colLocationDefault: Kokapena
+artifacts.colSession: Saioa
+artifacts.kindImage: irudia
+artifacts.kindFile: fitxategia
+artifacts.kindLink: lotura
+artifacts.chat: Txata
+artifacts.copyUrl: Kopiatu URLa
+artifacts.copyPath: Kopiatu bidea
+artifactCard.kind.code: Kodea
+artifactCard.kind.html: Orri interaktiboa
+artifactCard.kind.svg: Grafikoa
+artifactCard.generating: Sortzen… {0} lerro
+artifactCard.versionBadge: "{0} bertsio"
+artifactCard.open: Ireki
+artifactPreview.versionOf: "{1}-tik v{0}"
+artifactPreview.olderVersion: Bertsio zaharragoa
+artifactPreview.newerVersion: Bertsio berriagoa
+artifactPreview.latest: Azkena
+artifactPreview.copyContent: Kopiatu edukia
+artifactPreview.download: Deskargatu
+artifactPreview.openInBrowser: Ireki nabigatzailean
+artifactPreview.openInBrowserFailed: Ezin izan da nabigatzailean ireki
+artifactPreview.missingTitle: Artifact-a ez dago erabilgarri
+artifactPreview.missingBody: Artifact hau ez dago jada erregistro lokalean.
+sidebar.nav.new-session: Saio berria
+sidebar.nav.messaging: Mezularitza
+sidebar.nav.artifacts: Artifact-ak
+sidebar.nav.cron: Programatutako lanak
+sidebar.searchAria: Bilatu saioak
+sidebar.searchPlaceholder: Bilatu saioak…
+sidebar.clearSearch: Garbitu bilaketa
+sidebar.noMatch: Ez dago saiorik "{0}"-(r)ekin bat egiten duenik.
+sidebar.results: Emaitzak
+sidebar.pinned: Ainguratuta
+sidebar.sessions: Saioak
+sidebar.cronJobs: Cron lanak
+sidebar.groupAriaGrouped: Erakutsi saioak zerrenda bakar gisa
+sidebar.groupAriaUngrouped: Taldekatu saioak lan-eremuaren arabera
+sidebar.showProjects: Erakutsi proiektuak
+sidebar.showSessions: Erakutsi saioak
+sidebar.groupTitleGrouped: Desegin saioen taldekatzea
+sidebar.groupTitleUngrouped: Taldekatu lan-eremuaren arabera
+sidebar.allPinned: Hemen dena ainguratuta dago. Desainguratu txat bat azkenetan erakusteko.
+sidebar.shiftClickHint: Shift-klik bat txat batean ainguratzeko
+sidebar.noWorkspace: Ez dago lan-eremurik
+sidebar.projectEmpty: Oraindik ez dago saiorik
+sidebar.noSessions: Oraindik ez dago saiorik
+sidebar.noFilterMatches: Ez dago saiorik iragazki hauekin bat egiten duenik
+sidebar.projects.sectionLabel: Proiektuak
+sidebar.projects.home: Hasiera
+sidebar.projects.newButton: Proiektu berria
+sidebar.projects.createTitle: Proiektu berria
+sidebar.projects.createDesc: Izena eman lan-eremu bati eta gehitu karpeta bat edo gehiago.
+sidebar.projects.renameTitle: Berrizendatu proiektua
+sidebar.projects.addFolderTitle: Gehitu karpeta
+sidebar.projects.namePlaceholder: adb. Skunkworks
+sidebar.projects.foldersLabel: Karpetak
+sidebar.projects.ideaLabel: Ideia
+sidebar.projects.ideaPlaceholder: Zertarako da proiektu hau? (IDEA.md-n gordetzen da)
+sidebar.projects.ideaGenerate: Sortu ideia
+sidebar.projects.ideaGenerating: Sortzen…
+sidebar.projects.ideaShuffle: Nahastu txantiloiak
+sidebar.projects.noFolders: Oraindik ez da karpetarik gehitu.
+sidebar.projects.addFolder: Gehitu karpeta
+sidebar.projects.primaryBadge: nagusia
+sidebar.projects.removeFolder: Kendu
+sidebar.projects.create: Sortu
+sidebar.projects.menu: Ekintzak
+sidebar.projects.menuRename: Berrizendatu
+sidebar.projects.menuAppearance: Itxura
+sidebar.projects.noColor: Kolore gabe
+sidebar.projects.menuAddFolder: Gehitu karpeta
+sidebar.projects.menuSetActive: Ezarri aktibo
+sidebar.projects.menuDelete: Ezabatu
+sidebar.projects.moveToProject: Mugitu proiektura
+sidebar.projects.movedTo: "{0}-ra mugituta"
+sidebar.projects.moveFailed: Ezin izan da saioa mugitu
+sidebar.projects.moveNoFolder: Proiektu horrek ez du saioa mugitzeko karpetarik
+sidebar.projects.moveNoProjects: Ez dago beste proiekturik
+sidebar.projects.reveal: Erakutsi karpetan
+sidebar.projects.copyPath: Kopiatu bidea
+sidebar.projects.removeFromSidebar: Ezkutatu alboko barratik
+sidebar.projects.worktreeStaleBackend: Eguneratu Hermes backend-a lan-zuhaitzak urruneko konexio honetan sortzeko — git worktree APIa baino zaharragoa da.
+sidebar.projects.worktreeProjectLabel: Proiektua
+sidebar.projects.worktreeProjectPlaceholder: Bilatu proiektuak…
+sidebar.projects.worktreeProjectNone: Ez dago karpetadun proiekturik
+sidebar.projects.branchTrackRemote: urrunekoa jarraitu
+sidebar.projects.createFailed: Ezin izan da proiektua sortu
+sidebar.projects.staleBackend: >-
+  Eguneratu Hermes backend-a proiektuak sortzeko — zure backend-a mahaigaineko aplikazio hau baino zaharragoa da
+  (Ezarpenak → Eguneraketak → Backend-a).
+sidebar.projects.deleteConfirm: >-
+  Honek gordetako proiektua kentzen du Hermes-etik. Fitxategiak, git biltegiak eta lan-zuhaitzak ukitu gabe geratzen
+  dira.
+sidebar.projects.startWork: Lan-zuhaitz berria
+sidebar.projects.newWorktreeTitle: Lan-zuhaitz berria
+sidebar.projects.newWorktreeDesc: Izena eman lan-zuhaitz honen adarrari.
+sidebar.projects.branchPlaceholder: adb. nire-ezaugarria
+sidebar.projects.baseBranchPlaceholder: Bilatu adarrak…
+sidebar.projects.baseBranchNone: Ez da adarrik aurkitu
+sidebar.projects.startWorkFailed: Ezin izan da lan-zuhaitza sortu
+sidebar.projects.convertBranch: Bihurtu adar bat…
+sidebar.projects.convertBranchTitle: Bihurtu adar bat
+sidebar.projects.convertBranchDesc: Ireki ateratako adarrak, edo sortu lan-zuhaitz bat adar aske baterako.
+sidebar.projects.convertBranchPlaceholder: Bilatu adarrak…
+sidebar.projects.convertBranchInstead: Bihurtu lehendik dagoen adar bat
+sidebar.projects.branchOpenExisting: ireki
+sidebar.projects.branchSwitchHome: aldatu hasiera
+sidebar.projects.branchCreateWorktree: lan-zuhaitz berria
+sidebar.projects.branchesLoading: Adarrak kargatzen…
+sidebar.projects.noBranches: Ez da adarrik aurkitu
+sidebar.projects.removeWorktree: Kendu lan-zuhaitza
+sidebar.projects.removeWorktreeFailed: Ezin izan da lan-zuhaitza kendu (gorde gabeko aldaketak?)
+sidebar.projects.removeWorktreeConfirm: >-
+  Kendu git-etik (lan-zuhaitzaren direktorioa ezabatzen du; adarra geratzen da), edo ezkutatu ilara alboko barratik eta
+  utzi lan-zuhaitza diskoan.
+sidebar.projects.removeWorktreeDirty: >-
+  Lan-zuhaitz honek gorde gabeko aldaketak ditu. Indarrez kendu (aldaketa horiek baztertzen ditu), edo ezkutatu ilara
+  eta mantendu diskoan.
+sidebar.projects.forceRemove: Indarrez kendu
+sidebar.projects.enter: Ireki {0}
+sidebar.projects.reorder: Berrantolatu {0}
+sidebar.projects.back: Proiektu guztiak
+sidebar.newSessionIn: Saio berria {0}-en
+sidebar.showMoreIn: Erakutsi {0} gehiago {1}-en
+sidebar.loading: Kargatzen…
+sidebar.loadMore: Kargatu gehiago
+sidebar.loadCount: Kargatu {0} gehiago
+sidebar.messageCount: "{0} mezu"
+sidebar.toolCallCount: "{0} tresna-dei"
+sidebar.row.pin: Ainguratu
+sidebar.row.unpin: Desainguratu
+sidebar.row.copyId: Kopiatu IDa
+sidebar.row.export: Esportatu
+sidebar.row.branchFrom: Adarra
+sidebar.row.rename: Berrizendatu
+sidebar.row.archive: Artxibatu
+sidebar.row.newWindow: Leiho berria
+sidebar.row.hideTabBar: Ezkutatu fitxa-barra
+sidebar.row.openInNewTab: Ireki fitxa berrian
+sidebar.row.openInSplit: Ireki zatituta
+sidebar.row.copyIdFailed: Ezin izan da saioaren IDa kopiatu
+sidebar.row.sessionActions: Saioaren ekintzak
+sidebar.row.sessionRunning: Saioa martxan
+sidebar.row.needsInput: Zure sarrera behar du
+sidebar.row.waitingForAnswer: Zure erantzunaren zain
+sidebar.row.finishedUnread: Amaituta — irakurri gabe
+sidebar.row.backgroundRunning: Atzeko zeregina martxan
+sidebar.row.draftSession: Zirriborroa — oraindik ezer ez bidalita
+sidebar.row.handoffOrigin: "{0}-tik eman da"
+sidebar.row.markUnread: Markatu irakurri gabe gisa
+sidebar.row.markRead: Markatu irakurrita gisa
+sidebar.row.unreadFailed: Ezin izan da irakurketa-egoera eguneratu
+sidebar.row.openInTerminal: Ireki terminalean
+sidebar.row.ownedByProfile: "Profila: {0}"
+sidebar.row.renamed: Berrizendatuta
+sidebar.row.renameFailed: Berrizendatzeak huts egin du
+sidebar.row.renameTitle: Berrizendatu saioa
+sidebar.row.renameDesc: Utzi hutsik garbitzeko.
+sidebar.row.untitledPlaceholder: Izenik gabeko saioa
+sidebar.row.deleteTitle: Ezabatu saioa?
+sidebar.row.deleteDesc: Honek "{0}" betirako ezabatuko du. Hau ezin da desegin.
+sidebar.row.deleting: Ezabatzen…
+sidebar.row.deleted: Saioa ezabatuta
+sidebar.row.messageCount: "{0} mezu"
+sidebar.row.todoProgress: Zereginak osatuta
+sidebar.row.untitledChat: "{0}. txata"
+sidebar.row.ageNow: orain
+sidebar.row.ageDay: e
+sidebar.row.ageHour: o
+sidebar.row.ageMin: m
+sidebar.dateDivider.today: Gaur lehenago
+sidebar.dateDivider.yesterday: Atzo
+sidebar.dateDivider.thisWeek: Aste honetan lehenago
+sidebar.dateDivider.lastWeek: Iazko astean
+sidebar.dateDivider.thisMonth: Hilabete honetan lehenago
+sidebar.statusDivider.working: Lanean
+sidebar.statusDivider.done: Eginda
+sidebar.markAllRead: Markatu guztiak irakurrita
+composer.message: Mezua
+composer.placeholderStarting: Hermes abiarazten...
+composer.placeholderReconnecting: Hermes-era berriro konektatzen…
+composer.placeholderFollowUp: Bidali jarraipena
+composer.startVoice: Hasi ahots-elkarrizketa
+composer.openDirective: Ireki
+composer.queueMessage: Ilaran jarri mezua
+composer.steer: Bideratu uneko exekuzioa
+composer.stop: Gelditu
+composer.send: Bidali
+composer.speaking: Hizketan
+composer.transcribing: Transkribatzen
+composer.thinking: Pentsatzen
+composer.muted: Isilarazita
+composer.listening: Entzuten
+composer.muteMic: Isilarazi mikrofonoa
+composer.unmuteMic: Kendu isilarazi mikrofonotik
+composer.stopListening: Gelditu entzutea eta bidali
+composer.stopShort: Gelditu
+composer.endConversation: Amaitu ahots-elkarrizketa
+composer.endShort: Amaitu
+composer.voiceControls: Ahotsa
+composer.stopDictation: Gelditu diktaketa
+composer.transcribingDictation: Diktaketa transkribatzen
+composer.voiceDictation: Ahots-diktaketa
+composer.speakReplies: Irakurri erantzunak ozenki
+composer.stopSpeakingReplies: Gelditu erantzunak ozenki irakurtzea
+composer.wakeWordListening: "Esnatze-hitza: \"{0}\" — entzuten"
+composer.wakeWordOff: "Esnatze-hitza: \"{0}\" — itzalita"
+composer.wakeWordPausedVoice: "Esnatze-hitza: \"{0}\" — etenda ahots-txat-ean"
+composer.lookupLoading: Bilatzen…
+composer.lookupNoMatches: Bat ere ez.
+composer.lookupTry: Probatu
+composer.lookupOr: edo
+composer.commonCommands: Komando arruntak
+composer.hotkeys: Lasterbideak
+composer.helpFooter: panel osoa irekitzen du · backspace-k baztertzen du
+composer.commandDescs./help: komando eta lasterbideen zerrenda osoa
+composer.commandDescs./clear: saio berri bat hasi
+composer.commandDescs./resume: aurreko saio bat berreskuratu
+composer.commandDescs./details: transkripzioaren xehetasun-maila kontrolatu
+composer.commandDescs./copy: hautapena edo azken asistentziaren mezua kopiatu
+composer.commandDescs./quit: hermes-etik irten
+composer.hotkeyDescs.composer.mention: fitxategiak, karpetak, URL-ak, git-a erreferentziatu
+composer.hotkeyDescs.composer.slash: slash komandoen paleta
+composer.hotkeyDescs.composer.help: laguntza azkar hau (ezabatu baztertzeko)
+composer.hotkeyDescs.composer.sendNewline: bidali · Shift+Enter lerro berrirako
+composer.hotkeyDescs.composer.sendQueued: bidali ilaran dagoen hurrengo txanda
+composer.hotkeyDescs.keybinds.openPanel: teklatu-lasterbide guztiak
+composer.hotkeyDescs.composer.cancel: popover-a itxi · exekuzioa bertan behera utzi
+composer.hotkeyDescs.composer.history: popover-a / historia txandakatu
+composer.attachUrlTitle: Erantsi URL bat
+composer.attachUrlDesc: Hermes-ek orria eskuratuko du eta txanda honetarako testuinguru gisa sartuko du.
+composer.urlPlaceholder: https://example.com/post
+composer.urlHintPre: "Sartu URL osoa, adibidez "
+composer.attach: Erantsi
+composer.queued: "{0} Ilaran"
+composer.queuedPaused: "{0} Ilaran — etenda"
+composer.attachmentOnly: Eranskin-soilik txanda
+composer.emptyTurn: Txanda hutsa
+composer.attachments: "{0} eranskin"
+composer.editingInComposer: Composer-ean editatzen
+composer.editingQueuedInComposer: Composer-ean ilaran dagoen txanda editatzen
+composer.queueEdit: Editatu
+composer.queueSteer: Gidatu — bideratu uneko txanda orain
+composer.queueSendNext: Hurrengoa
+composer.queueSend: Bidali
+composer.queueDelete: Ezabatu
+composer.queueResume: Jarraitu
+composer.queueResumeTip: Stop-ek geldiarazi du — bidaltzen jarraitu ilaran dauden txandekin
+composer.queueStuckTitle: Ilaratutako mezua ez da bidali
+composer.queueStuckBody: Ilaratutako txanda bat ez da behin eta berriz bidaltzea lortu. Oraindik ilaran dago — saiatu berriro bidaltzen.
+composer.previewUnavailable: Aurrebista ez dago erabilgarri
+composer.previewLabel: "{0}ren aurrebista"
+composer.couldNotPreview: Ezin izan da {0} aurrebista egin
+composer.removeAttachment: Kendu {0}
+composer.dictating: Diktatzen
+composer.preparingAudio: Audioa prestatzen
+composer.speakingResponse: Erantzuna hizketan
+composer.readingAloud: Ozenki irakurtzen
+composer.themeSuggestions: Mahaigaineko gai-iradokizunak
+composer.noMatchingThemes: Bat datorren gairik ez.
+composer.themeTryPre: "Probatu "
+composer.themeTryPost: .
+composer.attachLabel: Erantsi
+composer.files: Fitxategiak…
+composer.folder: Karpeta…
+composer.images: Irudiak…
+composer.pasteImage: Itsatsi irudia
+composer.url: URL…
+composer.promptSnippets: Prompt-zatiak…
+composer.tipPre: "Aholkua: idatzi "
+composer.tipPost: " fitxategiak barruan erreferentziatzeko."
+composer.snippetsTitle: Prompt-zatiak
+composer.snippetsDesc: Aukeratu hasierako prompt bat composer-ean jartzeko.
+composer.dropFiles: Jaregin fitxategiak eransteko
+composer.dropSession: Jaregin txat hau lotzeko
+composer.snippets.codeReview.label: Kodearen berrikuspena
+composer.snippets.codeReview.description: Aztertu uneko aldaketa erregresio, baztertutako ertz-kasuen eta falta diren testen bila.
+composer.snippets.codeReview.text: Berrikusi hau bug, erregresio eta falta diren testen bila.
+composer.snippets.implementationPlan.label: Inplementazio-plana
+composer.snippets.implementationPlan.description: Zabaldu ikuspegi bat kodea ukitu baino lehen, diff-a fokatuta egon dadin.
+composer.snippets.implementationPlan.text: Egin iezadazu inplementazio-plan labur bat kodea aldatu baino lehen.
+composer.snippets.explainThis.label: Azaldu hau
+composer.snippets.explainThis.description: Azaldu hautatutako kodeak nola funtzionatzen duen eta lotu funtsezko fitxategietara.
+composer.snippets.explainThis.text: Azaldu iezadazu nola funtzionatzen duen hau eta erakutsi funtsezko fitxategiak.
+statusStack.agents: Agenteak
+statusStack.background: "{0} Atzean"
+statusStack.goalActive: Helburua aktibo
+statusStack.goalDone: Helburua eginda
+statusStack.goalPaused: Helburua etenda
+statusStack.goalWaiting: Helburua zain
+statusStack.subagents: "{0} azpiagente"
+statusStack.todos: Zereginak {0}/{1}
+statusStack.running: Martxan
+statusStack.stop: Gelditu
+statusStack.dismiss: Baztertu
+statusStack.exit: irten {0}
+statusStack.coding.title: Lan-zuhaitza
+statusStack.coding.noBranch: Adarrik gabe
+statusStack.coding.detached: askatuta
+statusStack.coding.clean: Garbi
+statusStack.coding.changed: "{0} aldatuta"
+statusStack.coding.ahead: "{0} aurretik"
+statusStack.coding.behind: "{0} atzetik"
+statusStack.coding.review: Berrikusi
+statusStack.coding.close: Itxi
+statusStack.coding.openChanges: Ireki aldaketak
+statusStack.coding.openFile: Ireki fitxategia
+statusStack.coding.stage: Stage-ra bota
+statusStack.coding.unstage: Unstage-a
+statusStack.coding.stageAll: Stage-ra bota denak
+statusStack.coding.viewAsTree: Ikusi zuhaitz gisa
+statusStack.coding.viewAsList: Ikusi zerrenda gisa
+statusStack.coding.revert: Berreskuratu
+statusStack.coding.revertAll: Berreskuratu denak
+statusStack.coding.revertConfirm: Baztertu fitxategi honen aldaketak eta itzuli komitatutako egoerara? Honek ez du atzera bueltarik.
+statusStack.coding.revertAllConfirm: Baztertu aldaketa guztiak eta itzuli fitxategiak komitatutako egoerara? Honek ez du atzera bueltarik.
+statusStack.coding.staged: Staged
+statusStack.coding.noChanges: Aldaketarik gabe
+statusStack.coding.notRepo: Ez da git biltegi bat
+statusStack.coding.noDiff: Erakusteko diff-ik ez
+statusStack.coding.scopeUncommitted: Komitatugabea
+statusStack.coding.scopeBranch: Adarra
+statusStack.coding.scopeLastTurn: Azken txanda
+statusStack.coding.commit: Commit
+statusStack.coding.commitAndPush: Commit eta push
+statusStack.coding.commitPlaceholder: Mezua ({0} kommitatzeko)
+statusStack.coding.generateCommitMessage: Sortu commit mezua
+statusStack.coding.stopGenerating: Gelditu sortzen
+statusStack.coding.createPr: Sortu PR
+statusStack.coding.openPr: Ireki PR
+statusStack.coding.ghMissing: Instalatu GitHub CLI (gh) eta hasi saioa PR-ak irekitzeko
+statusStack.coding.agentShip: Eskatu Hermes-i PR-a irekitzeko
+statusStack.coding.agentShipUnavailable: Aldaketa hauek dituen txata ez dago pantailan.
+statusStack.coding.agentShipPrompt: >-
+  Berrikusi uneko aldaketak, komitatu itzazu conventional-commit mezu argi batekin, bultzatu adarra eta ireki pull
+  request bat.
+statusStack.coding.newBranch: Adar berria
+statusStack.coding.branchOffFrom: "{0}-tik adar berria"
+statusStack.coding.switchTo: Aldatu {0}-ra
+statusStack.coding.switchFailed: Ezin izan da {0}-ra aldatu
+statusStack.coding.worktrees: Lan-zuhaitzak
+updates.stages.idle: Prestatzen…
+updates.stages.prepare: Prestatzen…
+updates.stages.fetch: Deskargatzen…
+updates.stages.pull: Ia prest…
+updates.stages.pydeps: Amaitzen…
+updates.stages.update: Hermes eguneratzen…
+updates.stages.rebuild: Mahaigaineko aplikazioa berreraikitzen…
+updates.stages.restart: Hermes berrabiarazten…
+updates.stages.done: Eguneraketa osatuta
+updates.stages.manual: Eguneratu terminaletik
+updates.stages.guiSkew: Eguneratu mahaigaineko aplikazioa
+updates.stages.error: Eguneraketa etenda
+updates.checking: Eguneraketen bila…
+updates.checkFailedTitle: Ezin izan dira eguneraketak egiaztatu
+updates.tryAgain: Saiatu berriro
+updates.notAvailableTitle: Ez dago eguneraketarik
+updates.unsupportedMessage: Hermes-en bertsio honek ezin du bere burua eguneratu aplikaziotik bertatik.
+updates.connectionRetry: Egiaztatu konexioa eta saiatu berriro.
+updates.latestBody: Azken bertsioa erabiltzen ari zara.
+updates.latestBodyBackend: Backend-a azken bertsioan dabil.
+updates.allSetTitle: Dena prest
+updates.availableTitle: Eguneraketa berria eskuragarri
+updates.availableBody: Hermes-en bertsio berri bat instalatzeko prest dago.
+updates.availableTitleBackend: Backend-aren eguneraketa eskuragarri
+updates.availableBodyBackend: Konektatutako Hermes backend-aren bertsio berriago bat instalatzeko prest dago.
+updates.availableBodyNoChangelog: Bertsio berriago bat prest dago. Ohar-liburuak ez daude erabilgarri instalazio-mota honetarako.
+updates.updateNow: Eguneratu orain
+updates.maybeLater: Geroago agian
+updates.moreChanges: + {0} aldaketa gehiago sartuta.
+updates.manualTitle: Eguneratu terminaletik
+updates.manualBody: "Hermes komando-lerrotik instalatu zenuen, beraz eguneraketak ere han exekutatzen dira. Itsatsi hau terminalean:"
+updates.manualPickedUp: Hermes-ek bertsio berria hartuko du hurrengoko abiaraztean.
+updates.guiSkewTitle: Eguneratu mahaigaineko aplikazioa
+updates.guiSkewBody: >-
+  Backend-a eguneratu da, baina mahaigaineko aplikazio-pakete hau ez da aldatu. Eguneratu edo berriro instalatu Hermes
+  mahaigaineko aplikazioa (zure AppImage / .deb / .rpm) bat etortzeko.
+updates.copy: Kopiatu
+updates.copied: Kopiatuta
+updates.done: Eginda
+updates.applyingBody: >-
+  Hermes eguneratzaileak bere leihoan hartzen du kontrola eta Hermes automatikoki irekitzen du amaitu ondoren. Mesedez,
+  ez ireki Hermes zeuk eguneratzen ari den bitartean.
+updates.applyingBodyBackend: >-
+  Urruneko backend-a eguneraketa aplikatzen ari da eta berrabiaraziko da. Hermes automatikoki konektatzen da berriro
+  itzultzen denean.
+updates.applyingClose: Leiho hau itxiko da eguneraketa exekutatzen den bitartean, eta gero Hermes-ek bere kasa irekitzen du.
+updates.errorTitle: Eguneraketa ez da amaitu
+updates.errorBody: Lasai — ez da ezer galdu. Orain saia zaitezke berriro.
+updates.blockerTitle: Itxi tokiko aurrebistak Hermes eguneratzeko?
+updates.blockerBody: >-
+  Hermes-ek tokiko aurrebista hauek gelditu behar ditu eguneratu aurretik. Honek ez du zure fitxategiak aldatu edo
+  ezabatuko.
+updates.foreignBlockerTitle: Itxi beste prozesu batzuk Hermes eguneratzeko
+updates.foreignBlockerBody: >-
+  Hermes-ek ezin ditu prozesu hauek segurtasunez itxi automatikoki. Itxi bakoitza duen aplikazioa, terminala edo
+  zerbitzua, eta gero saiatu eguneraketa berriro.
+updates.mixedBlockerBody: >-
+  Hermes-ek behean zerrendatutako tokiko aurrebistak itxi ditzake. Beste prozesuak eskuz itxi behar dira eguneraketak
+  jarraitu ahal izateko.
+updates.closePreviewsAndUpdate: Itxi aurrebistak eta eguneratu
+updates.closePreviewsAndCheckAgain: Itxi aurrebistak eta egiaztatu berriro
+updates.localPreview: Tokiko aurrebista
+updates.portLabel: "{0} ataka"
+updates.pidLabel: "{0} PID"
+updates.technicalDetails: Xehetasun teknikoak
+updates.clientAlsoBehindTitle: Mahaigaineko aplikazioa atzeratuta dago
+updates.clientAlsoBehindMessage: >-
+  Backend-a eguneratuta dago, baina mahaigaineko aplikazio hau oraindik bertsio zaharrago batean dago. Eguneratu azken
+  konponketak jasotzeko.
+updates.clientAlsoBehindAction: Eguneratu mahaigaineko aplikazioa
+updates.everythingDispatched: Eguneraketa bidalita
+updates.everythingSkipped: Saltatuta
+updates.everythingRowFailed: Eguneraketak huts egin du
+updates.everythingFanoutFailedTitle: Ezin izan dira beste instantziak eguneratu
+updates.notNow: Orain ez
+updates.applyStatus.preparing: Backend-a eguneratzen…
+updates.applyStatus.pulling: Backend-a eguneratzen…
+updates.applyStatus.restarting: Backend-a berrabiarazten eguneraketa kargatzeko…
+updates.applyStatus.notAvailable: Ez dago eguneraketarik backend honetarako.
+updates.applyStatus.failed: Backend-aren eguneraketak huts egin du.
+updates.applyStatus.noReturn: Backend-a ez da berriro martxan jarri. Eguneraketa agian ez da osatu — egiaztatu backend-aren ostalaria.
+install.stageStates.pending: Zain
+install.stageStates.running: Instalatzen
+install.stageStates.succeeded: Eginda
+install.stageStates.skipped: Saltatuta
+install.stageStates.failed: Huts egin du
+install.oneTimeTitle: Hermes-ek behin bakarrik instalatu behar du
+install.unsupportedDesc: >-
+  Lehen abiarazteko instalazio automatikoa ez dago eskuragarri {0}-en oraindik. Ireki terminala eta exekutatu beheko
+  komandoa; ondoren berriro abiarazi aplikazio hau. Hurrengo abiarazteetan urrats hau saltatuko da.
+install.installCommand: Instalazio-komandoa
+install.copyCommand: Kopiatu komandoa
+install.viewDocs: Ikusi instalazio-dokumentazioa
+install.installTo: Hemen instalatuko da
+install.retryAfterRun: Exekutatu dut -- saiatu berriro
+install.setupChoiceTitle: Konfiguratu Hermes Desktop
+install.setupChoiceDesc: >-
+  Konektatu aplikazio hau jada exekutatzen duzun Hermes gateway batera, edo instalatu Hermes lokalean ordenagailu
+  honetan.
+install.connectExistingTitle: Konektatu lehendik dagoen Hermes-era
+install.connectExistingShort: Konektatu lehendik dagoena
+install.connectExistingDesc: Erabili urruneko backend bat saio-token batekin edo nabigatzailean saioa hasita. Ez da instalazio lokalik abiatuko.
+install.installLocalTitle: Instalatu Hermes lokalean
+install.installLocalDesc: Deskargatu Hermes, sortu bere Python ingurunea eta exekutatu backend-a ordenagailu honetan.
+install.localStartUnavailable: Ezin izan da instalazio lokala abiarazi. Berrabiarazi Hermes Desktop eta saiatu berriro.
+install.remoteSetupTitle: Konektatu lehendik dagoen Hermes-era
+install.remoteSetupDesc: Sartu zure gateway-aren URLa. Hermes Desktop-ek detektatuko du token bat edo nabigatzaileko saio-hasiera behar duen.
+install.remoteUrlTitle: Gateway-aren URLa
+install.remoteUrlDesc: Erabili Hermes gateway-aren oinarrizko URLa; https:// barne urrunekoa denean.
+install.remoteUrlPlaceholder: https://gateway.example.com/hermes
+install.probing: Gateway-aren autentifikazioa detektatzen...
+install.probeError: Ezin izan da Hermes gateway horretara iritsi.
+install.identityProvider: zure identitate-hornitzailea
+install.authTitle: Autentifikazioa
+install.authNeedsOauth: Hasi saioa {0}-rekin gateway hau probatu aurretik.
+install.authSignedIn: Nabigatzailean saioa hasi da.
+install.connected: Konektatuta
+install.signIn: Hasi saioa
+install.signInWith: Hasi saioa {0}-rekin
+install.enterUrlFirst: Sartu gateway-aren URL bat lehenengo.
+install.signInIncomplete: Saioa hasteko leihoa itxi da autentifikazioa amaitu aurretik.
+install.tokenTitle: Saio-tokena
+install.tokenDesc: Itsatsi saio-tokena urruneko gateway-aren .env fitxategitik.
+install.pasteSessionToken: Itsatsi saio-tokena
+install.incompleteSignInTest: Hasi saioa OAuth-ek babestutako gateway hau probatu aurretik.
+install.incompleteTokenTest: Sartu saio-token bat gateway hau probatu aurretik.
+install.testConnection: Probatu konexioa
+install.applyRemote: Aplikatu eta berriro konektatu
+install.backToSetup: Atzera
+install.failedTitle: Instalazioak huts egin du
+install.settingUpTitle: Hermes Agent konfiguratzen
+install.finishingTitle: Amaitzen
+install.failedDesc: >-
+  Instalazio-urratsetako batek huts egin du. Windows-en hau gerta daiteke beste Hermes CLI edo mahaigaineko instantzia
+  bat martxan badago. Gelditu exekutatzen ari diren Hermes instantziak eta gero saiatu berriro. Egiaztatu beheko
+  xehetasunak edo mahaigaineko log-a transkripzio osoa lortzeko.
+install.activeDesc: >-
+  Behin bakarrik egiten den konfigurazioa da. Hermes instalatzaileak menpekotasunak deskargatzen eta zure makina
+  konfiguratzen ari da. Hurrengo abiarazteetan urrats hau saltatuko da.
+install.progress: "{0} / {1} urrats eginda"
+install.currentStage: " -- orain: {0}"
+install.fetchingManifest: Instalatzailearen manifestua eskuratzen...
+install.error: Errorea
+install.hideOutput: Ezkutatu instalatzailearen irteera
+install.showOutput: Erakutsi instalatzailearen irteera
+install.lines: "{0} lerro"
+install.noOutput: Oraindik ez dago irteerarik.
+install.cancelling: Bertan behera uzten…
+install.cancelInstall: Utzi instalazioa
+install.transcriptSaved: Transkripzio osoa hemen gorde da
+install.copiedOutput: Kopiatuta!
+install.copyOutput: Kopiatu irteera
+install.reloadRetry: Berriro kargatu eta saiatu berriro
+onboarding.headerTitle: Konfigura dezagun Hermes Agent
+onboarding.headerDesc: Konektatu modelo-hornitzaile bat txateatzen hasteko. Aukera gehienek klik bakar bat behar dute.
+onboarding.preparingInstall: Hermes instalazioa amaitzen ari da. Normalean minutu bat baino gutxiago behar du lehen exekuzioan.
+onboarding.starting: Hermes abiarazten…
+onboarding.lookingUpProviders: Hornitzaileak bilatzen...
+onboarding.collapse: Tolestu
+onboarding.otherProviders: Beste hornitzaileak
+onboarding.haveApiKey: API gakoa daukat
+onboarding.chooseLater: Hornitzailea geroago aukeratuko dut
+onboarding.recommended: Gomendatua
+onboarding.connected: Konektatuta
+onboarding.featuredPitch: Harpidetza bakar bat, 300+ fronte-modelo — Hermes exekutatzeko modu gomendatua
+onboarding.fireworksPitch: Modelo-API zuzena — Fireworks-ek ostatatutako fronte-modeloak
+onboarding.localModelsTitle: Exekutatu modeloak lokalean
+onboarding.localModelsPitch: Ez da konturik behar — deskargatu modelo bat eta exekutatu makina honetan
+onboarding.openRouterPitch: Gako bat, ehunka modelo — aukera sendoa
+onboarding.apiKeyOptions.fireworks.short: modelo-API zuzena
+onboarding.apiKeyOptions.fireworks.description: Fireworks AI-k ostatatutako modeloetara sarbide zuzena.
+onboarding.apiKeyOptions.openrouter.short: gako bat, modelo asko
+onboarding.apiKeyOptions.openrouter.description: Gako bakar baten atzean ehunka modelo ditu. Aukera ona instalazio berrietarako.
+onboarding.apiKeyOptions.openai.short: GPT motako modeloak
+onboarding.apiKeyOptions.openai.description: OpenAI modeloetara sarbide zuzena.
+onboarding.apiKeyOptions.gemini.short: Gemini modeloak
+onboarding.apiKeyOptions.gemini.description: Google Gemini modeloetara sarbide zuzena.
+onboarding.apiKeyOptions.xai.short: Grok modeloak
+onboarding.apiKeyOptions.xai.description: xAI Grok modeloetara sarbide zuzena.
+onboarding.apiKeyOptions.local.short: auto-ostatatua
+onboarding.apiKeyOptions.local.description: Zuzendu Hermes OpenAI-rekin bateragarria den endpoint lokal edo auto-ostatatu batera (vLLM, llama.cpp, Ollama, etab.).
+onboarding.backToSignIn: Itzuli saio-hasierara
+onboarding.getKey: Lortu gako bat
+onboarding.replaceCurrent: Ordeztu uneko balioa
+onboarding.pasteApiKey: Itsatsi API gakoa
+onboarding.localApiKeyPlaceholder: API gakoa (aukerakoa — zure endpoint-ak behar badu soilik)
+onboarding.couldNotSave: Ezin izan da kredentziala gorde.
+onboarding.connecting: Konektatzen
+onboarding.update: Eguneratu
+onboarding.flowSubtitles.pkce: Zure nabigatzailea irekitzen du saioa hasteko, eta gero hemen jarraitzen du
+onboarding.flowSubtitles.device_code: Egiaztapen-orri bat irekitzen du zure nabigatzailean — Hermes automatikoki konektatzen da
+onboarding.flowSubtitles.external: Hasi saioa behin zure terminalean, eta gero itzuli txateatzera
+onboarding.startingSignIn: Saio-hasiera abiarazten {0}-rentzat...
+onboarding.verifyingCode: Zure kodea egiaztatzen {0}-rekin...
+onboarding.connectedProvider: "{0} konektatuta"
+onboarding.connectedPicking: "{0} konektatuta. Lehenetsitako modeloa aukeratzen..."
+onboarding.signInFailed: Saio-hasierak huts egin du. Saiatu berriro.
+onboarding.signInExpired: >-
+  Baimena itxarotean saio-hasiera iraungi da. Honek normalean esan nahi du saio-hasiera orria irekitako fitxan gelditu
+  dela (zerbitzari-aldeko arazoa) — amaitu saioa han, eta saiatu berriro. Behin eta berriz huts egiten badu, erabili API
+  gako bat edo CLI ordezkoa.
+onboarding.pickDifferentProvider: Aukeratu beste hornitzaile bat
+onboarding.signInWith: Hasi saioa {0}-rekin
+onboarding.openedBrowser: "{0} ireki dugu zure nabigatzailean."
+onboarding.authorizeThere: Baimendu Hermes han.
+onboarding.copyAuthCode: Kopiatu baimen-kodea eta itsatsi behean.
+onboarding.pasteAuthCode: Itsatsi baimen-kodea
+onboarding.reopenAuthPage: Ireki berriro baimen-orria
+onboarding.waitingAuthorize: Baimendu arte itxaroten...
+onboarding.externalPending: >-
+  {0}-k bere CLI bidez egiten du saioa. Exekutatu komando hau terminal batean, eta gero itzuli eta aukeratu "Saioa hasi
+  dut":
+onboarding.signedIn: Saioa hasi dut
+onboarding.deviceCodeOpened: "{0} ireki dugu zure nabigatzailean. Sartu kode hau han:"
+onboarding.reopenVerification: Ireki berriro egiaztapen-orria
+onboarding.copy: Kopiatu
+onboarding.defaultModel: Lehenetsitako modeloa
+onboarding.freeTier: Doako maila
+onboarding.pro: Pro
+onboarding.free: Doan
+onboarding.price: "{0} sarrera / {1} irteera Mtok bakoitzeko"
+onboarding.change: Aldatu
+onboarding.startChatting: Hasi
+onboarding.docs: "{0} dokumentazioa"
+modelPicker.title: Aldatu modeloa
+modelPicker.current: "unekoa:"
+modelPicker.unknown: (ezezaguna)
+modelPicker.search: Iragazi hornitzaileak eta modeloak...
+modelPicker.noModels: Ez da modelorik aurkitu.
+modelPicker.addProvider: Gehitu hornitzailea
+modelPicker.loadFailed: Ezin izan dira modeloak kargatu
+modelPicker.loadingIntoMemory: Memorian kargatzen
+modelPicker.downloading: Deskargatzen
+modelPicker.localDownloadsHeading: Lokala
+modelPicker.noAuthenticatedProviders: Ez dago autentifikatutako hornitzailerik.
+modelPicker.pro: Pro
+modelPicker.proNeedsSubscription: Pro modeloek Nous harpidetza ordaindua behar dute.
+modelPicker.free: Doan
+modelPicker.freeTier: Doako maila
+modelPicker.priceTitle: Sarrera / irteera prezioa milioi token bakoitzeko
+modelPicker.wasPrice: Zena
+modelVisibility.title: Modeloak
+modelVisibility.search: Bilatu modeloak
+modelVisibility.noAuthenticatedProviders: Ez dago autentifikatutako hornitzailerik.
+modelVisibility.addProvider: Gehitu hornitzailea…
+shell.windowControls: Leiho-kontrolak
+shell.paneControls: Panel-kontrolak
+shell.appControls: Aplikazio-kontrolak
+shell.modelMenu.search: Bilatu modeloak
+shell.modelMenu.noModels: Ez da modelorik aurkitu
+shell.modelMenu.editModels: Editatu modeloak…
+shell.modelMenu.refreshModels: Freskatu modeloak
+shell.modelMenu.fast: Azkarra
+shell.modelOptions.noOptions: Ez dago aukerarik modelo honentzat
+shell.modelOptions.options: Aukerak
+shell.modelOptions.thinking: Pentsatzen
+shell.modelOptions.fast: Azkarra
+shell.modelOptions.effort: Ahalegina
+shell.modelOptions.minimal: Minimoa
+shell.modelOptions.low: Baxua
+shell.modelOptions.medium: Ertaina
+shell.modelOptions.high: Altua
+shell.modelOptions.xhigh: Oso altua
+shell.modelOptions.max: Max
+shell.modelOptions.ultra: Ultra
+shell.modelOptions.updateFailed: Modelo-aukeren eguneraketak huts egin du
+shell.modelOptions.fastFailed: Azkar moduaren eguneraketak huts egin du
+shell.gatewayMenu.gateway: Gateway
+shell.gatewayMenu.connected: Konektatuta
+shell.gatewayMenu.connecting: Konektatzen
+shell.gatewayMenu.offline: Lineaz kanpo
+shell.gatewayMenu.inferenceReady: Inferentzia prest
+shell.gatewayMenu.inferenceNotReady: Inferentzia ez dago prest
+shell.gatewayMenu.checkingInference: Inferentzia egiaztatzen
+shell.gatewayMenu.disconnected: Deskonektatuta
+shell.gatewayMenu.reconnectGateway: Berriro konektatu gateway-a
+shell.gatewayMenu.openSystem: Ireki sistema-panela
+shell.gatewayMenu.connection: "Konexioa: {0}"
+shell.gatewayMenu.recentActivity: Azken jarduera
+shell.gatewayMenu.viewAllLogs: Ikusi log guztiak →
+shell.gatewayMenu.messagingPlatforms: Mezu-plataformak
+shell.approvalMode.title: Onarpen-modua
+shell.approvalMode.ariaLabel: "Onarpen-modua: {0}"
+shell.approvalMode.manual: Eskuzkoa
+shell.approvalMode.manualDescription: Galdetu onarpena eskatzen duten ekintzen aurretik
+shell.approvalMode.smart: Adimentsua
+shell.approvalMode.smartDescription: Ekintzak automatikoki ebaluatu eta behar denean galdetu
+shell.approvalMode.off: Itzalita
+shell.approvalMode.offDescription: Exekutatu onarpen-galdetegirik gabe
+shell.statusbar.unknown: ezezaguna
+shell.statusbar.restart: berrabiarazi
+shell.statusbar.update: eguneratu
+shell.statusbar.updateInProgress: Eguneraketa martxan
+shell.statusbar.commitsBehind: "{0} commit atzeratuta {1}-rekiko"
+shell.statusbar.desktopVersion: Hermes Desktop v{0}
+shell.statusbar.backendVersion: Backend v{0}
+shell.statusbar.clientLabel: bezeroa v{0}
+shell.statusbar.connectionSsh: "SSH: {0}"
+shell.statusbar.connectionRemote: "Urrunekoa: {0}"
+shell.statusbar.connectionCloud: "Cloud: {0}"
+shell.statusbar.connectionCloudTooltip: Hermes Cloud · {0}
+shell.statusbar.connectionSshTooltip: SSH · {0}
+shell.statusbar.connectionRemoteTooltip: Urrunekoa · {0}
+shell.statusbar.backendLabel: backend v{0}
+shell.statusbar.commit: commit {0}
+shell.statusbar.branch: branch {0}
+shell.statusbar.closeCommandCenter: Itxi komando-zentroa
+shell.statusbar.openCommandCenter: Ireki komando-zentroa
+shell.statusbar.showTerminal: Erakutsi terminala
+shell.statusbar.hideTerminal: Ezkutatu terminala
+shell.statusbar.gateway: Gateway
+shell.statusbar.gatewayReady: prest
+shell.statusbar.gatewayNeedsSetup: konfiguratu behar da
+shell.statusbar.gatewayUnavailable: inferentzia ez dago erabilgarri
+shell.statusbar.gatewayChecking: egiaztatzen
+shell.statusbar.gatewayConnecting: konektatzen
+shell.statusbar.gatewayOffline: lineaz kanpo
+shell.statusbar.gatewayRestarting: berrabiarazten…
+shell.statusbar.gatewayTitle: Gateway
+shell.statusbar.customizeTitle: Erakutsi egoera-barran
+shell.statusbar.resetStatusbar: Berrezarri lehenetsietara
+shell.statusbar.hideStatusbar: Ezkutatu egoera-barra
+shell.statusbar.toggleApprovalMode: Onarpenak
+shell.statusbar.toggleBackendVersion: Backend-aren bertsioa
+shell.statusbar.toggleCommandCenter: Komando-zentroa
+shell.statusbar.toggleContextUsage: Testuinguru-neurgailua
+shell.statusbar.toggleRunningTimer: Txanda-erlojua
+shell.statusbar.toggleSessionTimer: Saio-erlojua
+shell.statusbar.toggleTerminal: Terminala
+shell.statusbar.toggleVersion: Bertsioa eta eguneraketak
+shell.statusbar.toggleWorkspace: Lan-eremua
+shell.statusbar.agents: Agenteak
+shell.statusbar.closeAgents: Itxi agenteak
+shell.statusbar.openAgents: Ireki agenteak
+shell.statusbar.subagents: "{0} Azpiagente"
+shell.statusbar.failed: "{0} huts eginda"
+shell.statusbar.running: "{0} martxan"
+shell.statusbar.cron: Cron
+shell.statusbar.openCron: Ireki cron lanak
+shell.statusbar.webhooks: Webhooks
+shell.statusbar.openWebhooks: Ireki webhooks
+shell.statusbar.starmap: Memoria-grafoa
+shell.statusbar.openStarmap: Ireki memoria-grafoa
+shell.statusbar.turnRunning: Martxan
+shell.statusbar.contextUsage: Testuinguru-erabilera
+shell.statusbar.systemResources.title: Sistemaren baliabideak
+shell.statusbar.systemResources.loading: Baliabideak…
+shell.statusbar.systemResources.gpuUtilization: GPU erabilera
+shell.statusbar.systemResources.gpuMemory: GPU memoria
+shell.statusbar.systemResources.ram: RAM
+shell.statusbar.systemResources.unifiedNote: Memoria bateratua — GPUak eta sistemak partekatzen dute multzo hau.
+shell.statusbar.systemResources.toggle: Sistemaren baliabideak
+shell.statusbar.contextUsagePanel.categories.conversation: Elkarrizketa
+shell.statusbar.contextUsagePanel.categories.mcp: MCP
+shell.statusbar.contextUsagePanel.categories.memory: Memoria
+shell.statusbar.contextUsagePanel.categories.rules: Arauak
+shell.statusbar.contextUsagePanel.categories.skills: Skills
+shell.statusbar.contextUsagePanel.categories.subagent_definitions: Azpiagenteen definizioak
+shell.statusbar.contextUsagePanel.categories.system_prompt: Sistemaren prompt-a
+shell.statusbar.contextUsagePanel.categories.tool_definitions: Tresna-definizioak
+shell.statusbar.contextUsagePanel.empty: Oraindik ez dago testuinguru-daturik
+shell.statusbar.contextUsagePanel.loading: Banaketa kargatzen…
+shell.statusbar.contextUsagePanel.percentFull: "{0}% beteta"
+shell.statusbar.contextUsagePanel.title: Testuinguru-erabilera
+shell.statusbar.contextUsagePanel.tokenSummary: "{0} / {1} Token"
+shell.statusbar.yoloOn: YOLO piztuta — komando arriskutsuak automatikoki onartzen. Shift+klik etengailu globala.
+shell.statusbar.yoloOff: YOLO itzalita. Shift+klik etengailu globala.
+shell.statusbar.modelNone: bat ere ez
+shell.statusbar.noModel: modelorik gabe
+shell.statusbar.switchModel: Aldatu modeloa
+shell.statusbar.openModelPicker: Ireki modelo-hautatzailea
+shell.statusbar.modelPinned: zuk ainguratua; txat berriek hau erabiltzen dute ezarpenen lehenetsiaren ordez
+shell.statusbar.modelTitle: "Modeloa · {0}: {1}"
+shell.statusbar.providerModelTitle: "{0} · {1}"
+rightSidebar.aria: Eskuineko alboko barra
+rightSidebar.panelsAria: Eskuineko alboko barraren panelak
+rightSidebar.files: Fitxategi-sistema
+rightSidebar.terminal: Terminala
+rightSidebar.noFolderSelected: Ez da karpetarik hautatu
+rightSidebar.changeCwdTitle: Aldatu lan-direktorioa
+rightSidebar.remotePickerTitle: Aukeratu urruneko karpeta
+rightSidebar.remotePickerDescription: Arakatu karpetak konektatutako backend-ean.
+rightSidebar.remotePickerSelect: Hautatu karpeta
+rightSidebar.folderTip: "{0}"
+rightSidebar.openFolder: Ireki karpeta
+rightSidebar.refreshTree: Freskatu zuhaitza
+rightSidebar.collapseAll: Tolestu karpeta guztiak
+rightSidebar.previewUnavailable: Aurrebista ez dago erabilgarri
+rightSidebar.couldNotPreview: Ezin izan da {0} aurrebista ikusi
+rightSidebar.noProjectTitle: Proiekturik ez
+rightSidebar.noProjectBody: Ireki projektu bat fitxategiak arakatu eta aldaketak berrikusteko.
+rightSidebar.noProjectOpen: Ez dago proiekturik irekita
+rightSidebar.noDiffs: Ez dago diff-ik
+rightSidebar.unreadableTitle: Irakurgaitza
+rightSidebar.unreadableBody: Ezin izan da karpeta hau irakurri ({0}).
+rightSidebar.emptyTitle: Hutsik
+rightSidebar.emptyBody: Karpeta hau hutsik dago.
+rightSidebar.treeErrorTitle: Zuhaitz-errorea
+rightSidebar.treeErrorBody: Fitxategi-zuhaitzak errore bat izan du karpeta hau errendatzean.
+rightSidebar.tryAgain: Saiatu berriro
+rightSidebar.loadingTree: Fitxategi-zuhaitza kargatzen
+rightSidebar.loadingFiles: Fitxategiak kargatzen
+rightSidebar.terminalHide: Ezkutatu terminala
+rightSidebar.terminalsAria: Terminalak
+rightSidebar.terminalNew: Terminal berria
+rightSidebar.terminalCloseOthers: Itxi besteak
+rightSidebar.terminalCloseAll: Itxi guztiak
+rightSidebar.addToChat: Gehitu txatera
+preview.tab: Aurrebista
+preview.closePane: Itxi aurrebista-panela
+preview.loading: Aurrebista kargatzen
+preview.unavailable: Aurrebista ez dago erabilgarri
+preview.opening: Irekitzen...
+preview.hide: Ezkutatu
+preview.openPreview: Ireki aurrebista
+preview.openInBrowser: Ireki nabigatzailean
+preview.openInExternal: Ireki kanpoko aplikazioan
+preview.popIn: Bildu
+preview.popOut: Askatu
+preview.linkHint: ⌘/Ctrl-klik aurrebista-panelarentzat
+preview.sourceLineTitle: Klik hautatzeko · shift-klik zabaltzeko · arrastratu konpositorean
+preview.source: ITURRIA
+preview.renderedPreview: AURRERBISTA
+preview.diff: DIFF
+preview.unknownSize: tamaina ezezaguna
+preview.binaryTitle: Fitxategi bitarra dela dirudi
+preview.binaryBody: "{0} aurrebistan ikusteak testu irakurgaitza erakutsi dezake."
+preview.largeTitle: Fitxategi hau handia da
+preview.largeBody: "{0} {1}-koa da. Hermes-ek lehenengo 512 KB bakarrik erakutsiko ditu."
+preview.previewAnyway: Aurrebista ikusi hala ere
+preview.truncated: Lehenengo 512 KB erakusten.
+preview.noInlineTitle: Ez dago barneko aurrebistarik
+preview.edit: Editatu
+preview.editing: Editatzen
+preview.unsavedChanges: Gorde gabeko aldaketak
+preview.saveFailed: "Ezin izan da gorde: {0}"
+preview.diskChangedTitle: Fitxategia diskoan aldatu da
+preview.diskChangedBody: >-
+  Fitxategi hau aldatu da ireki zenuenetik. Gainidatzi zure bertsioarekin, edo baztertu zure aldaketak eta berriro
+  kargatu?
+preview.overwrite: Gainidatzi
+preview.discardReload: Baztertu eta berriro kargatu
+preview.console.deselect: Deshautatu sarrera
+preview.console.select: Hautatu sarrera
+preview.console.copyFailed: Ezin izan da kontsolaren irteera kopiatu
+preview.console.copyEntry: Kopiatu sarrera hau
+preview.console.sendEntry: Bidali sarrera hau txatera
+preview.console.messages: "{0} kontsolako mezu"
+preview.console.resize: Aldatu aurrebista-kontsolaren tamaina
+preview.console.title: Aurrebista-kontsola
+preview.console.selected: "{0} hautatuta"
+preview.console.sendToChat: Bidali txatera
+preview.console.copySelected: Kopiatu hautatutakoa arbelean
+preview.console.copyAll: Kopiatu dena arbelean
+preview.console.copy: Kopiatu
+preview.console.clear: Garbitu
+preview.console.empty: Oraindik ez dago kontsolako mezurik.
+preview.console.promptHeader: "Aurrebista-kontsola:"
+preview.console.sentTitle: Txatera bidalita
+preview.console.sentMessage: "{0} log-sarrera konpositoreari gehituta"
+preview.web.appFailedToBoot: Aurrebista-aplikazioak huts egin du abiaraztean
+preview.web.serverNotFound: Ez da zerbitzaria aurkitu
+preview.web.remoteLoopback: >-
+  Helbide honek zure agentea exekutatzen duen makinarantz apuntatzen du, ez honetara. Nabigatzaile-panelak orriak
+  lokalean kargatzen ditu, beraz urruneko dev zerbitzari batek ataka-aurreratzea edo helbide iristeko moduko bat behar
+  du.
+preview.web.failedToLoad: Aurrebista ezin izan da kargatu
+preview.web.tryAgain: Saiatu berriro
+preview.web.restarting: Hermes berrabiarazten ari da...
+preview.web.askRestart: Eskatu Hermes-i zerbitzaria berrabiarazteko
+preview.web.lookingRestart: Hermes zerbitzari baten bila dabil berrabiarazteko ({0})
+preview.web.restartingTitle: Aurrebista-zerbitzaria berrabiarazten
+preview.web.restartingMessage: Hermes atzealdean lanean ari da. Begiratu aurrebista-kontsola aurrerapena ikusteko.
+preview.web.startRestartFailed: "Ezin izan da zerbitzariaren berrabiaraztea hasi: {0}"
+preview.web.restartFailed: Zerbitzariaren berrabiarazteak huts egin du
+preview.web.hideConsole: Ezkutatu aurrebista-kontsola
+preview.web.showConsole: Erakutsi aurrebista-kontsola
+preview.web.hideDevTools: Ezkutatu aurrebistaren DevTools
+preview.web.openDevTools: Ireki aurrebistaren DevTools
+preview.web.goBack: Atzera
+preview.web.goForward: Aurrera
+preview.web.reload: Kargatu orria berriro
+preview.web.address: Helbidea
+preview.web.addressPlaceholder: Sartu helbidea
+preview.web.blankPageBody: Idatzi helbide bat goian arakatzeko, edo eskatu Hermes-i orri bat irekitzeko.
+preview.web.failedRestarting: "Zerbitzariaren berrabiarazteak huts egin du: {0}"
+preview.web.unknownError: errore ezezaguna
+preview.web.restartedTitle: Aurrebista-zerbitzaria berrabiarazita
+preview.web.reloadingNow: Aurrebista orain kargatzen.
+preview.web.restartFailedTitle: Aurrebistaren berrabiarazteak huts egin du
+preview.web.restartFailedMessage: Hermes-ek ezin izan du zerbitzaria berrabiarazi.
+preview.web.stillWorking: >-
+  Hermes oraindik lanean ari da, baina ez da berrabiaraztearen emaitzarik iritsi. Zerbitzariaren komandoa aurreko
+  planoan exekutatzen ari izan daiteke.
+preview.web.workspaceReloading: Lan-eremua aldatu da, aurrebista kargatzen
+preview.web.fileChanged: "Fitxategia aldatu da, aurrebista kargatzen: {0}"
+preview.web.filesChanged: "{0} fitxategi-aldaketa, aurrebista kargatzen: {1}"
+preview.web.watchFailed: "Ezin izan da aurrebista-fitxategia zaintzen hasi: {0}"
+preview.web.moduleMimeDescription: >-
+  Modulu-scriptak MIME mota okerrarekin zerbitzatzen ari dira. Horrek normalean esan nahi du fitxategi-zerbitzari
+  estatiko batek Vite/React aplikazio bat zerbitzatzen ari dela projektuaren dev zerbitzariaren ordez.
+preview.web.unreachableDescription: Ezin izan da aurrebista-orrira iritsi.
+preview.web.openTarget: Ireki {0}
+preview.web.annotate: Markatu
+preview.web.annotateOn: Gelditu markatzen
+preview.web.annotateNeedPage: Ireki orri bat lehenengo aplikazioko nabigatzailean.
+preview.web.annotateFailed: Ezin izan da ohar-modua abiarazi
+preview.web.commenting: Iruzkintzen
+preview.web.addComments: Gehitu {0} iruzkin
+preview.web.commentPlaceholder: Gehitu iruzkin bat...
+preview.web.commentTitle: "{0}. iruzkina"
+preview.web.saveComment: Gorde
+preview.web.cancelComment: Utzi
+preview.web.fallbackTitle: Aurrebista
+zones.showTabStrip: Erakutsi fitxak
+zones.hideTabStrip: Ezkutatu fitxak
+zones.showStripTab: Erakutsi {0}
+zones.hideStripTab: Ezkutatu {0}
+zones.lastTabKeptTitle: Azken fitxa geratzen da
+zones.lastTabKeptBody: Zona honek gutxienez fitxa ikusgarri bat behar du. Erakutsi beste fitxa bat lehenengo, edo tolestu alboko barra osoa.
+zones.toggleStripTab: Txandakatu {0} fitxa
+zones.minimize: Txikitu
+zones.reload: Kargatu berriro
+zones.restore: Berrezarri
+zones.closeRunningTitle: Itxi martxan dagoen fitxa?
+zones.closeRunningBody: >-
+  Txat hau oraindik lanean ari da (edo zure sarreraren zain). Fitxa ixteak ezkutatu egiten du — saioak bere aurrerapena
+  gordetzen du eta alboko barratik berriro ireki daiteke.
+zones.closeRunningConfirm: Itxi fitxa
+zones.closeOthers: Itxi besteak
+zones.closeToRight: Itxi eskuinekoak
+zones.closeAll: Itxi guztiak
+zones.newSessionTab: Saio-fitxa berria
+zones.newTab: Fitxa berria
+zones.pluginDisabled: "\"{0}\" plugina desgaituta"
+zones.pluginDisabledBody: Gaitu berriro Ezarpenak → Pluginak atalean panela itzultzeko.
+zones.missingPane: "panela falta da: {0}"
+zones.editTitle: Diseinuak
+zones.editHint: Aukeratu diseinu bat, edo arrastratu panelak zona artean. Egin eskuineko klik zona batean zatitzeko.
+zones.reset: Berrezarri
+zones.templates: Txantiloiak
+zones.custom: Pertsonalizatua
+zones.newGridLayout: Sare-diseinu berria
+zones.saveCurrentAs: Gorde uneko antolaketa txantiloi gisa
+zones.nameLayoutPlaceholder: Izendatu diseinu hau…
+zones.deletePreset: Ezabatu {0}
+zones.zoneEditorTitle: Zona-editorea
+zones.editorHintPre: "klik zatitzeko · "
+zones.editorHintPost: " lerroa iraultzen du · arrastratu zona artean batzeko · arrastratu partekatutako ertzak tamaina aldatzeko"
+zones.templateColumns: Zutabeak
+zones.templateRows: Errenkadak
+zones.templateGrid: Sarea
+zones.templatePriority: Lehentasuna
+zones.zoneTag: zona {0}
+zones.mergeZones: Batu {0} zona
+zones.customZoneName: "{0} zonako pertsonalizatua"
+zones.layoutNamePlaceholder: Diseinuaren izena ({0})
+zones.saveApply: Gorde eta aplikatu
+zones.notExpressible: antolaketa hau elkarri lotuta dago (pinwheel) — ezin da oraindik habiaratutako zatiketa gisa adierazi
+zones.zoneCount: "{0} zona"
+zones.tabCount: "{0} fitxa"
+contextMenu.link.openInApp: Ireki aplikazioko nabigatzailean
+contextMenu.link.openExternal: Ireki kanpoko nabigatzailean
+contextMenu.link.copyUrl: Kopiatu URLa
+contextMenu.link.copyResolvedUrl: Kopiatu ebatzitako URLa
+contextMenu.image.copyImage: Kopiatu irudia
+contextMenu.image.copyImageAddress: Kopiatu irudiaren helbidea
+contextMenu.image.saveImageAs: Gorde irudia honela…
+contextMenu.edit.cut: Ebaki
+contextMenu.edit.paste: Itsatsi
+contextMenu.edit.selectAll: Hautatu dena
+contextMenu.edit.addToDictionary: Gehitu hiztegian
+contextMenu.page.copyPageUrl: Kopiatu orriaren URLa
+contextMenu.page.inspectElement: Ikuskatu elementua
+assistant.thread.loadingSession: Saioa kargatzen
+assistant.thread.showEarlier: Erakutsi lehenagoko mezuak
+assistant.thread.loadingResponse: Hermes erantzun bat kargatzen ari da
+assistant.thread.loadingLocalModel: "{0} memorian kargatzen"
+assistant.thread.processingPrompt: Prompt-a prozesatzen
+assistant.thread.resumeWhenBackgroundDone: "{0} atzeko lan amaitzean jarraituko du"
+assistant.thread.thinking: Pentsatzen
+assistant.thread.thought: Pentsamendua
+assistant.thread.thoughtBriefly: Labur pentsatu du
+assistant.thread.thoughtFor: Pentsatzen eman du {0}
+assistant.thread.today: Gaur, {0}
+assistant.thread.yesterday: Atzo, {0}
+assistant.thread.copy: Kopiatu
+assistant.thread.refresh: Freskatu
+assistant.thread.moreActions: Ekintza gehiago
+assistant.thread.branchNewChat: Adarkatu txat berri batean
+assistant.thread.dismissError: Baztertu errorea
+assistant.thread.errorLayers.auth: Autentifikazio-errorea
+assistant.thread.errorLayers.billing: Kredituak agortuta
+assistant.thread.errorLayers.disk: Diskoa beteta
+assistant.thread.errorLayers.endpoint: Endpoint pertsonalizatuaren errorea
+assistant.thread.errorLayers.gateway: Gateway errorea
+assistant.thread.errorLayers.generic: Txandak huts egin du
+assistant.thread.errorLayers.provider: Hornitzailearen errorea
+assistant.thread.errorLayers.runtime: Tokiko runtime-aren errorea
+assistant.thread.errorLayers.streaming: Streaming konexioaren errorea
+assistant.thread.errorRetry: Saiatu berriro
+assistant.thread.errorSwitchProvider: Aldatu hornitzailea
+assistant.thread.errorOpenLogs: Ireki erregistroak
+assistant.thread.errorOpenLogsFailed: Ezin izan da erregistroen karpeta ireki
+assistant.thread.errorOpenDesktopLogs: Ireki Desktop erregistroak
+assistant.thread.errorSendDiagnostics: Bidali diagnostikoak
+assistant.thread.readAloudFailed: Ozen irakurtzeak huts egin du
+assistant.thread.preparingAudio: Audioa prestatzen...
+assistant.thread.stopReading: Gelditu irakurketa
+assistant.thread.readAloud: Irakurri ozen
+assistant.thread.editMessage: Editatu mezua
+assistant.thread.expandMessage: Zabaldu mezua
+assistant.thread.scrollToBottom: Korritu beheraino
+assistant.thread.stop: Gelditu
+assistant.thread.restorePrevious: Berrezarri aurreko checkpoint-a
+assistant.thread.restoreCheckpoint: Berrezarri checkpoint-a
+assistant.thread.restoreFromHere: Berrezarri checkpoint-a — berriro exekutatu prompt honetatik
+assistant.thread.restoreTitle: Berrezarri checkpoint honetara?
+assistant.thread.restoreBody: Prompt honen ondorengo guztia elkarrizketatik kentzen da, eta prompt-a hemendik berriro exekutatzen da.
+assistant.thread.restoreConfirm: Berrezarri eta berriro exekutatu
+assistant.thread.restoreNext: Berrezarri hurrengo checkpoint-a
+assistant.thread.goForward: Aurrera joan
+assistant.thread.sendEdited: Bidali editatutako mezua
+assistant.thread.attachingFile: Erantsitzen…
+assistant.thread.turnDuration: Txanda honek {0} iraun du
+assistant.thread.react: Erreakzionatu
+assistant.thread.filesChanged: "{0} fitxategi aldatu dira"
+assistant.thread.reviewChanges: Berrikusi
+assistant.approval.gatewayDisconnected: Hermes gateway ez dago konektatuta
+assistant.approval.sendFailed: Ezin izan da onarpen-erantzuna bidali
+assistant.approval.run: Exekutatu
+assistant.approval.command: Komandoa
+assistant.approval.moreOptions: Onarpen-aukera gehiago
+assistant.approval.allowSession: Baimendu saio hau
+assistant.approval.alwaysAllowMenu: Beti baimendu…
+assistant.approval.jumpToApproval: Onarpena behar da
+assistant.approval.reject: Ukatu
+assistant.approval.alwaysTitle: Beti baimendu komando hau?
+assistant.approval.alwaysDescription: >-
+  Horrek "{0}" patroia zure baimen-zerrenda iraunkorrean gehitzen du (~/.hermes/config.yaml). Hermes-ek ez du berriro
+  galdetuko honelako komandoetarako — saio honetan ezta etorkizunekoetan ere.
+assistant.approval.alwaysAllow: Beti baimendu
+assistant.clarify.notReady: Argibide-eskaera ez dago prest oraindik
+assistant.clarify.gatewayDisconnected: Hermes gateway ez dago konektatuta
+assistant.clarify.sendFailed: Ezin izan da argibide-erantzuna bidali
+assistant.clarify.loadingQuestion: Galdera kargatzen…
+assistant.clarify.other: Beste bat (idatzi zure erantzuna)
+assistant.clarify.placeholder: Idatzi zure erantzuna…
+assistant.clarify.skip: Saltatu
+assistant.clarify.skipped: Saltatuta
+assistant.clarify.confirmAndContinueLabel: Berretsi eta jarraitu
+assistant.clarify.questionProgress: "{0} / {1} erantzunda"
+assistant.mcpSetup.installTitle: Gehitu MCP zerbitzariak
+assistant.mcpSetup.enableTitle: Gaitu MCP zerbitzariak
+assistant.mcpSetup.authorizeTitle: Baimendu MCP zerbitzariak
+assistant.mcpSetup.installAction: Instalatu
+assistant.mcpSetup.enableAction: Gaitu
+assistant.mcpSetup.authorizeAction: Baimendu
+assistant.mcpSetup.installed: "{0} instalatuta"
+assistant.mcpSetup.enabled: "{0} gaituta"
+assistant.mcpSetup.authorized: "{0} baimenduta"
+assistant.mcpSetup.failed: "{0}-ren konfigurazioak huts egin du"
+assistant.mcpSetup.toolCount: "{0} tresna"
+assistant.mcpSetup.envRequired: Bete beharrezko kredentzialak lehenengo
+assistant.mcpSetup.sendFailed: Ezin izan da MCP konfigurazio-erantzuna bidali
+assistant.mcpSetup.reloadFailed: Zerbitzaria gordeta, baina MCP tresnak birkargatzeak huts egin du — hurrengo saioan kargatzen dira
+assistant.mcpSetup.gatewayDisconnected: Hermes gateway ez dago konektatuta
+assistant.tool.copyCode: Kopiatu kodea
+assistant.tool.renderingImage: Irudia errendatzen
+assistant.tool.copyOutput: Kopiatu irteera
+assistant.tool.copyCommand: Kopiatu komandoa
+assistant.tool.copyContent: Kopiatu edukia
+assistant.tool.copyUrl: Kopiatu URLa
+assistant.tool.copyResults: Kopiatu emaitzak
+assistant.tool.copyQuery: Kopiatu kontsulta
+assistant.tool.copyFile: Kopiatu fitxategia
+assistant.tool.copyPath: Kopiatu bidea
+assistant.tool.outputAlt: Tresnaren irteera
+assistant.tool.rawResponse: Erantzun gordina
+assistant.tool.copyActivity: Kopiatu jarduera
+assistant.tool.recoveredOne: Berreskuratuta urrats 1 huts egin ostean
+assistant.tool.recoveredMany: "{0} urrats huts egin ostean berreskuratuta"
+assistant.tool.failedOne: Urrats batek huts egin du
+assistant.tool.failedMany: "{0} urratsek huts eginda"
+assistant.tool.statusRunning: Martxan
+assistant.tool.statusError: Errorea
+assistant.tool.statusRecovered: Berreskuratuta
+assistant.tool.statusDone: Eginda
+assistant.tool.memoryWriteNoted: Memoria-idazketa oharrean jasota
+assistant.tool.actions.read: Irakurri
+assistant.tool.actions.reading: Irakurtzen
+assistant.tool.actions.opened: Irekita
+assistant.tool.actions.opening: Irekitzen
+assistant.tool.actions.failedToOpen: Ezin izan da ireki
+assistant.tool.actions.searched: Bilatuta
+assistant.tool.actions.searching: Bilatzen
+assistant.tool.actions.ran: Exekutatuta
+assistant.tool.actions.running: Exekutatzen
+assistant.tool.actions.ranCode: Kodea exekutatuta
+assistant.tool.actions.runningCode: Script-a exekutatzen
+assistant.tool.prefixes.browser: Nabigatzailea
+assistant.tool.prefixes.web: Web
+assistant.tool.titleTemplates.actionCommand: "{0} {1}"
+assistant.tool.titleTemplates.actionQuoted: "{0} “{1}”"
+assistant.tool.titleTemplates.actionTarget: "{0} {1}"
+assistant.tool.titleTemplates.prefixedDone: "{0} {1}"
+assistant.tool.titles.browser_click.done: Orri-elementua klikatuta
+assistant.tool.titles.browser_click.pending: Orri-elementua klikatzen
+assistant.tool.titles.browser_click.pendingAction: Klikatzen
+assistant.tool.titles.browser_fill.done: Formulario-eremua beteta
+assistant.tool.titles.browser_fill.pending: Formulario-eremua betetzen
+assistant.tool.titles.browser_fill.pendingAction: Betetzen
+assistant.tool.titles.browser_navigate.done: Orria irekita
+assistant.tool.titles.browser_navigate.pending: Orria irekitzen
+assistant.tool.titles.browser_navigate.pendingAction: Irekitzen
+assistant.tool.titles.browser_snapshot.done: Orriaren snapshot-a hartuta
+assistant.tool.titles.browser_snapshot.pending: Orriaren snapshot-a hartzen
+assistant.tool.titles.browser_snapshot.pendingAction: Hartzen
+assistant.tool.titles.browser_take_screenshot.done: Pantaila-argazkia aterata
+assistant.tool.titles.browser_take_screenshot.pending: Pantaila-argazkia ateratzen
+assistant.tool.titles.browser_take_screenshot.pendingAction: Ateratzen
+assistant.tool.titles.browser_type.done: Orrian idatzita
+assistant.tool.titles.browser_type.pending: Orrian idazten
+assistant.tool.titles.browser_type.pendingAction: Idazten
+assistant.tool.titles.clarify.done: Galdera bat eginda
+assistant.tool.titles.clarify.pending: Galdera bat egiten
+assistant.tool.titles.clarify.pendingAction: Galdetzen
+assistant.tool.titles.cronjob.done: Cron lana
+assistant.tool.titles.cronjob.pending: Cron lana programatzen
+assistant.tool.titles.cronjob.pendingAction: Programatzen
+assistant.tool.titles.edit_file.done: Fitxategia editatuta
+assistant.tool.titles.edit_file.pending: Fitxategia editatzen
+assistant.tool.titles.edit_file.pendingAction: Editatzen
+assistant.tool.titles.execute_code.done: Kodea exekutatuta
+assistant.tool.titles.execute_code.pending: Script-a exekutatzen
+assistant.tool.titles.execute_code.pendingAction: Script-a exekutatzen
+assistant.tool.titles.image_generate.done: Irudia sortuta
+assistant.tool.titles.image_generate.pending: Irudia sortzen
+assistant.tool.titles.image_generate.pendingAction: Sortzen
+assistant.tool.titles.list_files.done: Fitxategiak zerrendatuta
+assistant.tool.titles.list_files.pending: Fitxategiak zerrendatzen
+assistant.tool.titles.list_files.pendingAction: Zerrendatzen
+assistant.tool.titles.memory.done: Memorian gordeta
+assistant.tool.titles.memory.pending: Memorian gordetzen
+assistant.tool.titles.memory.pendingAction: Gordetzen
+assistant.tool.titles.patch.done: Fitxategia patch-eginda
+assistant.tool.titles.patch.pending: Fitxategia patch-egiten
+assistant.tool.titles.patch.pendingAction: Patch-egiten
+assistant.tool.titles.read_file.done: Fitxategia irakurrita
+assistant.tool.titles.read_file.pending: Fitxategia irakurtzen
+assistant.tool.titles.read_file.pendingAction: Irakurtzen
+assistant.tool.titles.search_files.done: Fitxategiak bilatuta
+assistant.tool.titles.search_files.pending: Fitxategiak bilatzen
+assistant.tool.titles.search_files.pendingAction: Bilatzen
+assistant.tool.titles.session_search_recall.done: Saio-historia bilatuta
+assistant.tool.titles.session_search_recall.pending: Saio-historia bilatzen
+assistant.tool.titles.session_search_recall.pendingAction: Bilatzen
+assistant.tool.titles.terminal.done: Komandoa exekutatuta
+assistant.tool.titles.terminal.pending: Komandoa exekutatzen
+assistant.tool.titles.terminal.pendingAction: Exekutatzen
+assistant.tool.titles.todo.done: TODOak eguneratuta
+assistant.tool.titles.todo.pending: TODOak eguneratzen
+assistant.tool.titles.todo.pendingAction: Eguneratzen
+assistant.tool.titles.vision_analyze.done: Irudia aztertuta
+assistant.tool.titles.vision_analyze.pending: Irudia aztertzen
+assistant.tool.titles.vision_analyze.pendingAction: Aztertzen
+assistant.tool.titles.web_extract.done: Web-orria irakurrita
+assistant.tool.titles.web_extract.pending: Web-orria irakurtzen
+assistant.tool.titles.web_extract.pendingAction: Irakurtzen
+assistant.tool.titles.web_search.done: Weba bilatuta
+assistant.tool.titles.web_search.pending: Weba bilatzen
+assistant.tool.titles.web_search.pendingAction: Bilatzen
+assistant.tool.titles.write_file.done: Fitxategia editatuta
+assistant.tool.titles.write_file.pending: Fitxategia editatzen
+assistant.tool.titles.write_file.pendingAction: Editatzen
+prompts.gatewayDisconnected: Hermes gateway ez dago konektatuta
+prompts.sudoSendFailed: Ezin izan da sudo pasahitza bidali
+prompts.secretSendFailed: Ezin izan da sekretua bidali
+prompts.sudoTitle: Administratzailearen pasahitza
+prompts.sudoDesc: >-
+  Hermes-ek zure sudo pasahitza behar du komando pribilegiatu bat exekutatzeko. Zure agente lokalari soilik bidaltzen
+  zaio.
+prompts.sudoPlaceholder: sudo pasahitza
+prompts.secretTitle: Sekretua behar da
+prompts.secretDesc: Hermes-ek kredentzial bat behar du jarraitzeko.
+prompts.secretPlaceholder: sekretuaren balioa
+desktop.audioReadFailed: Ezin izan da grabatutako audioa irakurri
+desktop.sessionUnavailable: Saioa ez dago erabilgarri
+desktop.createSessionFailed: Ezin izan da saio berri bat sortu
+desktop.promptFailed: Prompt-ak huts egin du
+desktop.providerCredentialRequired: Gehitu hornitzaile-kredentzial bat lehen mezua bidali aurretik.
+desktop.emptySlashCommand: slash komando hutsa
+desktop.desktopCommands: Mahaigaineko komandoak
+desktop.skillCommandsAvailable: "{0} skill komando erabilgarri."
+desktop.warningLine: "abisua: {0}"
+desktop.yoloArmed: YOLO aktibatuta txat honetarako
+desktop.yoloOff: YOLO itzalita
+desktop.yoloTitle: YOLO
+desktop.yoloToggleFailed: Ezin izan da YOLO txandakatu
+desktop.profileStatus: "Profila: {0}. Erabili /profile <izena> edo \"Saio berria\" hautatzailea beste profil batean txat bat hasteko."
+desktop.unknownProfile: Profil ezezaguna
+desktop.noProfileNamed: "Ez dago \"{0}\" izeneko profilerik. Erabilgarri: {1}"
+desktop.newChatsProfile: Txat berriek {0} profila erabiliko dute.
+desktop.setProfileFailed: Ezin izan da profila ezarri
+desktop.sttDisabled: Ahotsetik testura desgaituta dago ezarpenetan.
+desktop.stopFailed: Gelditzeak huts egin du
+desktop.regenerateFailed: Berriro sortzeak huts egin du
+desktop.editFailed: Editatzeak huts egin du
+desktop.editTurnUnavailable: Txanda hau ez dago jada zerbitzariaren historian (konprimitua izan daiteke).
+desktop.resumeFailed: Jarraitzeak huts egin du
+desktop.readOnlyTranscriptTitle: Irakurtzeko soilik irekia
+desktop.readOnlyTranscriptBody: >-
+  Konektatutako backend-ek ez du oraindik txat zahar hau bere egiten, beraz irakurketa soilerako transkripzio gisa ireki
+  da. Bere historia osorik dago; bidalketa desgaituta dago backend-ek bere egiten duen arte.
+desktop.readOnlyTranscriptSendBlocked: Txat hau irakurketa soilerako transkripzio gisa irekita dago — bidalketa desgaituta dago.
+desktop.resumeStrandedTitle: Ezin izan da saio hau kargatu
+desktop.resumeStrandedBody: >-
+  Saio honetarako konexioak huts egin du eta berriro saiakera automatikoak amore eman du. Egiaztatu gateway-a martxan
+  dagoela, eta gero saiatu berriro.
+desktop.resumeRetry: Saiatu berriro
+desktop.nothingToBranch: Ez dago adarkatzeko ezer
+desktop.branchNeedsChat: Hasi edo jarraitu txat bat adarkatu aurretik.
+desktop.sessionBusy: Saioa lanpetuta
+desktop.branchStopCurrent: Gelditu uneko txanda txat hau adarkatu aurretik.
+desktop.branchNoText: Mezu honek ez du testurik adarkatzeko.
+desktop.branchTitle: "Zirriborroa: #{0} adarra"
+desktop.branchFailed: Adarkatzeak huts egin du
+desktop.deleteFailed: Ezabatzeak huts egin du
+desktop.archived: Artxibatuta
+desktop.archiveFailed: Artxibatzeak huts egin du
+desktop.cwdChangeFailed: Lan-direktorioaren aldaketak huts egin du
+desktop.cwdStagedTitle: Lan-direktorioa prestatuta
+desktop.cwdStagedMessage: Berrabiarazi mahaigaineko backend-a cwd aldaketak saio aktibo honetan aplikatzeko.
+desktop.modelSwitchFailed: Modelo-aldaketak huts egin du
+desktop.hydrationSyncing: "{0} sinkronizatzen…"
+desktop.sessionExported: Saioa esportatuta
+desktop.sessionExportFailed: Ezin izan da saioa esportatu
+desktop.imageSaved: Irudia gordeta
+desktop.downloadStarted: Deskarga hasita
+desktop.restartToUseSaveImage: Berrabiarazi Hermes Desktop "Gorde irudia" erabiltzeko.
+desktop.restartToSaveImages: Berrabiarazi Hermes Desktop irudiak gordetzeko
+desktop.imageDownloadFailed: Irudiaren deskargak huts egin du
+desktop.openImage: Ireki irudia
+desktop.downloadImage: Deskargatu irudia
+desktop.savingImage: Irudia gordetzen
+desktop.imagePreviewFailed: Irudiaren aurrebistak huts egin du
+desktop.imageAttach: Irudia erantsi
+desktop.imageWriteFailed: Ezin izan da irudia diskoan idatzi.
+desktop.imageAttachFailed: Irudiaren eransketak huts egin du
+desktop.attachImages: Erantsi irudiak
+desktop.clipboard: Arbela
+desktop.noClipboardImage: Ez da irudirik aurkitu arbelean
+desktop.clipboardPasteFailed: Arbelaren itsaspenak huts egin du
+desktop.dropFiles: Fitxategiak bota
+desktop.handoff.pickPlatform: Aukeratu helmuga
+desktop.handoff.success: "{0}-ra pasatuta. Edozein unetan hemen jarraitu dezakezu."
+desktop.handoff.systemNote: ↻ {0}-ra pasatuta — hemen jarraitu dezakezu edozein unetan.
+desktop.handoff.failed: "Handoff-ak huts egin du: {0}"
+desktop.handoff.timedOut: Denbora-muga igaro da gateway-aren zain. Martxan al dago `hermes gateway`?
+tips.close: Ez erakutsi aholku hau berriro
+tips.items.new-session.title: Hasi hutsetik
+tips.items.new-session.text: Txat berriak bere testuinguru, terminal eta lan-direktorio propioa ditu.
+tips.items.skills.title: Behin irakatsi
+tips.items.skills.text: Skill-ak Hermes-ek lana eskatzen duenean kargatzen dituen argibide-karpetak dira.
+tips.items.messaging.title: Hermes zure mahaitik kanpo
+tips.items.messaging.text: Konektatu Telegram, Discord, Slack eta gehiago — agente bera, memoria bera.
+tips.items.artifacts.title: Hermes-ek egindako guztia
+tips.items.artifacts.text: Saio guztietako irudiak, fitxategiak eta estekak, leku batean indexatuta.
+tips.items.cron.title: Bere kabuz exekutatzen den lana
+tips.items.cron.text: Programatu prompt bat orduro, gauean, edo cron adierazpen batekin.
+tips.items.command-palette.title: Kutxa bat denetarako
+tips.items.command-palette.text: Saioak, ezarpenak, skill-ak eta komandoak paletari erantzuten diote.
+tips.items.profiles.title: Profilak bereiziak dira
+tips.items.profiles.text: Bakoitza bere Hermes da — bere gakoak, bere memoria, bere saioak.
+tips.items.composer-mentions.title: Erantsi eta agindu
+tips.items.composer-mentions.text: Idatzi @ fitxategi bat elkarrizketara ekartzeko, / komando bat exekutatzeko.
+tips.items.right-pane.title: Lan-panela
+tips.items.right-pane.text: Fitxategiak, terminala, review-a eta aplikazioko nabigatzailea eskuinaldea partekatzen dute.
+errors.genericFailure: Zerbait gaizki joan da
+errors.boundaryTitle: Zerbait hautsi da interfazean
+errors.boundaryDesc: Ikuspegiak ustekabeko errore bat izan du. Zure txatak eta ezarpenak seguru daude.
+errors.reloadWindow: Kargatu leihoa berriro
+errors.openLogs: Ireki log-ak
+ui.search.clear: Garbitu bilaketa
+ui.pagination.label: paginazioa
+ui.pagination.previous: Aurrekoa
+ui.pagination.previousAria: Joan aurreko orrira
+ui.pagination.next: Hurrengoa
+ui.pagination.nextAria: Joan hurrengo orrira
+ui.sidebar.title: Alboko barra
+ui.sidebar.description: Alboko barra mugikorra erakusten du.

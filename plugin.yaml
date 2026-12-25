@@ -1,0 +1,7 @@
+name: hermes-lang-eu
+version: 0.1.0
+description: Euskara language pack for Hermes Agent — migrated core and Desktop translations
+provides_locales:
+  - id: eu
+    endonym: Euskara
+    rtl: false
