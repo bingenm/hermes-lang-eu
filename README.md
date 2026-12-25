@@ -58,9 +58,37 @@ endonym *Euskara*.
 ## Layout
 
 ```
-plugin.yaml               # manifest: provides_locales [eu], endonym Euskara
-locales/eu.yaml           # core surface  (dotted keys, flat)
-locales/eu.desktop.yaml   # desktop surface (dotted keys, flat)
+plugin.yaml                 # manifest: provides_locales [eu], endonym Euskara
+locales/eu.yaml             # core surface  (dotted keys)
+locales/eu.desktop.yaml     # desktop surface (dotted keys)
+reference/en.desktop.json   # English source text per Desktop key (reference only)
+reference/en.core.json      # English source text per core key (reference only)
+tools/missing.py            # list untranslated keys with their English text
+```
+
+## Continuing the translation
+
+Work one section at a time. List the untranslated keys of a surface with their
+English source:
+
+```bash
+PYTHONPATH=~/.hermes/hermes-agent python3 tools/missing.py desktop assistant.
+PYTHONPATH=~/.hermes/hermes-agent python3 tools/missing.py core
+```
+
+Add the Basque strings to `locales/eu.desktop.yaml` (or `locales/eu.yaml`) —
+same dotted key, plain string, keep `{0}`/`{1}` placeholders — and validate:
+
+```bash
+hermes plugins validate .
+```
+
+Deploy to a running install (no restart needed with the overlay copy; the
+plugin copy keeps the Euskara endonym):
+
+```bash
+cp locales/eu.yaml locales/eu.desktop.yaml ~/.hermes/locales/
+cp locales/eu.yaml locales/eu.desktop.yaml ~/.hermes/plugins/hermes-lang-eu/locales/
 ```
 
 ## Notes
@@ -69,7 +97,8 @@ locales/eu.desktop.yaml   # desktop surface (dotted keys, flat)
   Values are plain strings; function-valued English entries use positional
   `{0}`, `{1}`, … placeholders.
 - Basque number agreement: counts use the singular form (`${count} mezu`).
-- Translation glossary and review workflow live in the maintainer's notes.
+- `reference/` is generated from upstream Hermes (`reference/README.md` notes
+  the commit); regenerate it when upstream adds keys.
 
 ## License
 
