@@ -60,12 +60,16 @@ endonym *Euskara*.
 ```
 plugin.yaml                 # manifest: provides_locales [eu], endonym Euskara
 locales/eu.yaml             # core surface  (dotted keys)
-locales/eu.desktop.yaml     # desktop surface (dotted keys)
-reference/en.desktop.json   # English source text per Desktop key (reference only)
+locales/eu.desktop.yaml     # desktop text surface (dotted keys)
+structured/eu.desktop.json  # array/object/function-array Basque overrides
+desktop/plugin.js           # generated structured Desktop locale registration
+reference/en.desktop.json   # English text source per Desktop key
+reference/en.desktop.structured.json # English value kinds for structured keys
 reference/en.core.json      # English source text per core key (reference only)
 tools/missing.py            # list untranslated keys with their English text
-tools/gen-reference-desktop.mjs  # rebuild reference/en.desktop.json from a checkout
-tools/gen-reference-core.py      # rebuild reference/en.core.json from a checkout
+tools/gen-reference-desktop.mjs  # rebuild Desktop English references
+tools/gen-desktop-plugin.mjs     # rebuild desktop/plugin.js from structured JSON
+tools/gen-reference-core.py      # rebuild core English reference
 ```
 
 ## Continuing the translation
@@ -99,7 +103,30 @@ plugin copy keeps the Euskara endonym):
 ```bash
 cp locales/eu.yaml locales/eu.desktop.yaml ~/.hermes/locales/
 cp locales/eu.yaml locales/eu.desktop.yaml ~/.hermes/plugins/hermes-lang-eu/locales/
+
+# Structured array/object values: standalone Desktop plugin (avoids a duplicate
+# unified desktop half when the standalone copy is present).
+mkdir -p ~/.hermes/desktop-plugins/hermes-lang-eu
+cp desktop/plugin.js ~/.hermes/desktop-plugins/hermes-lang-eu/plugin.js
 ```
+
+### Array/funtzio-baleak
+
+YAML katalogoa testu-baleetarako da: array, objektu eta array-a itzultzen
+duten funtzio-baleak ez dira string bakar batean concatenatu behar. Horien
+itzulpenak `structured/eu.desktop.json`-n gorde (`type`: `array`, `function-array`
+edo `function-object`) eta plugin-a berregin:
+
+```bash
+node tools/gen-desktop-plugin.mjs
+node --check desktop/plugin.js
+```
+
+`tools/gen-reference-desktop.mjs` ere `reference/en.desktop.structured.json`
+sortzen du balio-motak mantentzeko; `tools/missing.py` testu- eta egitura-gakoak
+batera kontatzen ditu. `tools/gen-desktop-plugin.mjs` array-kopurua, gakoak eta
+`{0}` placeholder-ak erreferentziarekin egiaztatzen ditu. Ez kopiatu
+array-baleak YAML-ra komaz concatenatuta.
 
 ## Notes
 

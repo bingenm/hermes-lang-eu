@@ -39,6 +39,7 @@ function defaultRepo() {
 
 const source = resolve(arg('--repo') ?? defaultRepo())
 const out = resolve(arg('--out') ?? join(here, '..', 'reference/en.desktop.json'))
+const structuredOut = resolve(arg('--structured-out') ?? join(dirname(out), 'en.desktop.structured.json'))
 const app = join(source, 'apps/desktop')
 if (!existsSync(join(app, 'src/i18n/en.ts'))) {
   console.error(`No apps/desktop/src/i18n/en.ts under ${source} — pass --repo PATH`)
@@ -107,8 +108,35 @@ const redesign = await load('redesign-copy-keys.ts')
 const tree = { ...mod.en, redesign: redesign.redesignCopyEnglish() }
 
 const messages = {}
+const structured = {}
+const isRecord = value => value !== null && typeof value === 'object' && !Array.isArray(value)
+
+// Keep value kinds instead of flattening arrays/functions into ambiguous text.
+// String-returning functions remain ordinary positional-text overrides; arrays,
+// array-returning functions, objects and other non-text leaves go to the
+// structured reference consumed by the Desktop plugin generator.
+function describe(value) {
+  if (typeof value === 'string') return { kind: 'string', value }
+  if (typeof value === 'function') {
+    const parameters = Array.from({ length: value.length }, (_, index) => `{${index}}`)
+    try {
+      return { kind: 'function', parameters, result: describe(value(...parameters)) }
+    } catch (error) {
+      return { kind: 'function', parameters, error: String(error) }
+    }
+  }
+  if (Array.isArray(value)) return { kind: 'array', items: value.map(describe) }
+  if (isRecord(value)) {
+    return {
+      kind: 'object',
+      entries: Object.fromEntries(Object.entries(value).map(([key, child]) => [key, describe(child)]))
+    }
+  }
+  return { kind: typeof value, value: String(value) }
+}
+
 function flatten(node, prefix) {
-  if (node && typeof node === 'object' && !Array.isArray(node)) {
+  if (isRecord(node)) {
     for (const [key, value] of Object.entries(node)) flatten(value, prefix ? `${prefix}.${key}` : key)
     return
   }
@@ -117,18 +145,21 @@ function flatten(node, prefix) {
     return
   }
   if (typeof node === 'function') {
-    const args = Array.from({ length: node.length }, (_, i) => `{${i}}`)
-    try {
-      messages[prefix] = String(node(...args))
-    } catch {
-      messages[prefix] = '[function]'
+    const description = describe(node)
+    if (description.result?.kind === 'string') {
+      messages[prefix] = description.result.value
+    } else {
+      structured[prefix] = description
     }
     return
   }
-  messages[prefix] = String(node)
+  structured[prefix] = describe(node)
 }
 flatten(tree, '')
 const sorted = Object.fromEntries(Object.keys(messages).sort().map((key) => [key, messages[key]]))
+const sortedStructured = Object.fromEntries(Object.keys(structured).sort().map((key) => [key, structured[key]]))
 mkdirSync(dirname(out), { recursive: true })
 writeFileSync(out, JSON.stringify(sorted, null, 2) + '\n')
-console.log(`wrote ${out} (${Object.keys(sorted).length} keys) from ${source}`)
+mkdirSync(dirname(structuredOut), { recursive: true })
+writeFileSync(structuredOut, JSON.stringify(sortedStructured, null, 2) + '\n')
+console.log(`wrote ${out} (${Object.keys(sorted).length} text keys) and ${structuredOut} (${Object.keys(sortedStructured).length} structured keys) from ${source}`)

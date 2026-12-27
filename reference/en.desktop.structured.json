@@ -1,0 +1,149 @@
+{
+  "composer.followUpPlaceholders": {
+    "kind": "array",
+    "items": [
+      {
+        "kind": "string",
+        "value": "Send a follow-up"
+      },
+      {
+        "kind": "string",
+        "value": "Add more context"
+      },
+      {
+        "kind": "string",
+        "value": "Refine the request"
+      },
+      {
+        "kind": "string",
+        "value": "What's next?"
+      },
+      {
+        "kind": "string",
+        "value": "Keep it going"
+      },
+      {
+        "kind": "string",
+        "value": "Push it further"
+      },
+      {
+        "kind": "string",
+        "value": "Adjust or continue"
+      }
+    ]
+  },
+  "composer.newSessionPlaceholders": {
+    "kind": "array",
+    "items": [
+      {
+        "kind": "string",
+        "value": "What are we building?"
+      },
+      {
+        "kind": "string",
+        "value": "Give Hermes a task"
+      },
+      {
+        "kind": "string",
+        "value": "What's on your mind?"
+      },
+      {
+        "kind": "string",
+        "value": "Describe what you need"
+      },
+      {
+        "kind": "string",
+        "value": "What should we tackle?"
+      },
+      {
+        "kind": "string",
+        "value": "Ask anything"
+      },
+      {
+        "kind": "string",
+        "value": "Start with a goal"
+      }
+    ]
+  },
+  "composer.portalPlaceholders": {
+    "kind": "array",
+    "items": [
+      {
+        "kind": "function",
+        "parameters": [
+          "{0}"
+        ],
+        "result": {
+          "kind": "string",
+          "value": "Ask {0} anything"
+        }
+      },
+      {
+        "kind": "function",
+        "parameters": [
+          "{0}"
+        ],
+        "result": {
+          "kind": "string",
+          "value": "Give {0} a task"
+        }
+      },
+      {
+        "kind": "function",
+        "parameters": [
+          "{0}"
+        ],
+        "result": {
+          "kind": "string",
+          "value": "Automate something with {0}"
+        }
+      }
+    ]
+  },
+  "intro.custom": {
+    "kind": "function",
+    "parameters": [],
+    "result": {
+      "kind": "array",
+      "items": []
+    }
+  },
+  "settings.backup.pitchPoints": {
+    "kind": "array",
+    "items": [
+      {
+        "kind": "string",
+        "value": "Always on: your agents keep working, answering and running scheduled jobs when this computer is asleep or off."
+      },
+      {
+        "kind": "string",
+        "value": "Seamless on the mobile app: chat with the same agents, history included, from your phone."
+      },
+      {
+        "kind": "string",
+        "value": "Same agents everywhere: Desktop, web and mobile all talk to one place."
+      },
+      {
+        "kind": "string",
+        "value": "Your computer stays as it is: this copies your agents, it doesn't move them away."
+      }
+    ]
+  },
+  "sidebar.projects.branchOff": {
+    "kind": "function",
+    "parameters": [],
+    "result": {
+      "kind": "object",
+      "entries": {
+        "after": {
+          "kind": "string",
+          "value": ""
+        },
+        "before": {
+          "kind": "string",
+          "value": "branch off "
+        }
+      }
+    }
+  }
+}

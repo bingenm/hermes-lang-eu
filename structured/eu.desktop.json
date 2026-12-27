@@ -1,0 +1,55 @@
+{
+  "settings.backup.pitchPoints": {
+    "type": "array",
+    "value": [
+      "Beti piztuta: zure agenteek lanean jarraitzen dute, erantzuten eta programatutako lanak exekutatzen, ordenagailu hau lo edo itzalita dagoenean.",
+      "Mugikor-aplikazioan trabarik gabe: txateatu agente berberekin, historia barne, zure telefonoarekin.",
+      "Agente berberak toki guztietan: Desktop, web eta mugikorra lekua berarekin konektatzen dira.",
+      "Zure ordenagailua bere horretan geratzen da: honek zure agenteak kopiatzen ditu, ez ditu lekuz aldatzen."
+    ]
+  },
+  "composer.newSessionPlaceholders": {
+    "type": "array",
+    "value": [
+      "Zer ari gara eraikitzen?",
+      "Eman zeregin bat Hermes-i",
+      "Zer duzu buruan?",
+      "Deskribatu behar duzuna",
+      "Zer landu beharko genuke?",
+      "Galdetu edozein gauza",
+      "Hasi helburu batekin"
+    ]
+  },
+  "composer.followUpPlaceholders": {
+    "type": "array",
+    "value": [
+      "Bidali jarraipena",
+      "Eman testuinguru gehiago",
+      "Zehaztu eskaera",
+      "Zer da hurrena?",
+      "Jarraitu horrela",
+      "Aurreratu gehiago",
+      "Aldatu edo jarraitu"
+    ]
+  },
+  "composer.portalPlaceholders": {
+    "type": "array",
+    "value": [
+      "Galdetu {0}-(r)i edozer",
+      "Eman {0}-(r)i lanen bat",
+      "Automatizatu zerbait {0}-(r)ekin"
+    ]
+  },
+  "intro.custom": {
+    "type": "function-array",
+    "value": []
+  },
+  "sidebar.projects.branchOff": {
+    "type": "function-object",
+    "value": {
+      "before": "branch off ",
+      "after": ""
+    },
+    "review": "Euskarazko testua Bingenek berrikusi behar du"
+  }
+}
