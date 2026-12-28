@@ -104,7 +104,7 @@ gateway.compress.failed: "Konpresioak huts egin du: {error}"
 gateway.debug.upload_failed: "✗ Ezin izan da arazketa-txostena igo: {error}"
 gateway.debug.header: "**Arazketa-txostena igota:**"
 gateway.debug.auto_delete: ⏱ Itsatsitakoak 6 ordutan ezabatzen dira automatikoki.
-gateway.debug.full_logs_hint: Log osoak igotzeko, erabili `hermes debug share` CLI-tik.
+gateway.debug.full_logs_hint: Laguntza taldeak log osoak behar baditu, exekutatu `hermes debug share --nous` CLI-tik (biltegiratze pribatua).
 gateway.debug.share_hint: Partekatu esteka hauek Hermes taldearekin laguntza jasotzeko.
 gateway.deny.stale: ❌ Komandoa ukatuta (onarpena zaharkituta zegoen).
 gateway.deny.no_pending: Ez dago ukatzeko komando zainik.
