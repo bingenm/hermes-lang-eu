@@ -17,7 +17,7 @@ set("composer.newSessionPlaceholders", ["Zer ari gara eraikitzen?","Eman zeregin
 set("composer.followUpPlaceholders", ["Bidali jarraipena","Eman testuinguru gehiago","Zehaztu eskaera","Zer da hurrena?","Jarraitu horrela","Aurreratu gehiago","Aldatu edo jarraitu"])
 set("composer.portalPlaceholders", ["Galdetu {0}-(r)i edozer","Eman {0}-(r)i lanen bat","Automatizatu zerbait {0}-(r)ekin"])
 set("intro.custom", () => [])
-set("sidebar.projects.branchOff", () => ({"before":"branch off ","after":""}))
+set("sidebar.projects.branchOff", () => ({"before":"Adar berria ","after":"-tik"}))
 
 export default {
   id: 'hermes-lang-eu',

@@ -47,9 +47,9 @@
   "sidebar.projects.branchOff": {
     "type": "function-object",
     "value": {
-      "before": "branch off ",
-      "after": ""
+      "before": "Adar berria ",
+      "after": "-tik"
     },
-    "review": "Euskarazko testua Bingenek berrikusi behar du"
+    "review": "Bingenek onartua 2026-12-27: Adar berria main-tik"
   }
 }

@@ -1580,6 +1580,207 @@ settings.toolsets.browserRealProfile.prompt.bulletLocal: Ezer ez da ordenagailu 
 settings.toolsets.browserRealProfile.prompt.dontShowAgain: Ez erakutsi berriro
 settings.toolsets.browserRealProfile.prompt.notNow: Orain ez
 settings.toolsets.browserRealProfile.prompt.enable: Erabili nire profila
+settings.fieldDescriptions.fallbackProviders: Ordezko hornitzaile:eredu sarrerak probatzeko, eredu lehenetsia huts egiten badu.
+settings.fieldDescriptions.fileReadMaxChars: Fitxategi-eskaera bakoitzeko Hermes-ek irakur ditzakeen karaktere-kopuru maximoa.
+settings.fieldDescriptions.memory.memoryEnabled: Gorde etorkizuneko saioetan lagun ditzaketen memoria iraunkorrak.
+settings.fieldDescriptions.memory.userProfileEnabled: Mantendu erabiltzaile-hobespenen profil labur bat.
+settings.fieldDescriptions.model: Lehenetsitako modeloa txat berrietan, konpositorean beste eredu bat hautatzen ez baduzu.
+settings.fieldDescriptions.modelContextLength: Eredu nagusiaren (MAIN) txataren testuinguru-leihoa (tokenak) aldatzen du. Utzi 0 balioan hautatutako ereduaren detektatutako balioa erabiltzeko. Ez du eragiten eredu laguntzaile/MoA-etan.
+settings.fieldDescriptions.security.redactSecrets: Ezkutatu detektatutako sekretuak modeloak ikusten duen edukitik, ahal denean.
+settings.fieldDescriptions.stt.echoTranscripts: Bidali ahots-mezuen 🎙️ transkripzioa gordinak txatera.
+settings.fieldDescriptions.stt.elevenlabs.languageCode: Hautazko ISO-639-3 hizkuntza-kodea. Hutsik utzita, ElevenLabs-ek automatikoki detektatuko du.
+settings.fieldDescriptions.stt.enabled: Gaitu ahots-transkripzio lokala edo hornitzaileak babestua.
+settings.fieldDescriptions.stt.language: Hitz egiten duzun hizkuntza, transkripzio-hornitzaile bakoitzari iradokizun gisa bidaltzen zaiona (en, es, …). Utzi hutsik hornitzaileak automatikoki detekta dezan.
+settings.fieldDescriptions.stt.streaming: Erakutsi testua hizketan ari zarenean (OpenAI, xAI, ElevenLabs). Huts egiten badu, grabazioa erabiliko da.
+settings.fieldDescriptions.terminal.cwd: Tresna eta terminal-lanetarako lehenetsitako proiektu-karpeta.
+settings.fieldDescriptions.terminal.daytonaImage: Daytona exekuzio-backend-a denean erabiltzen den irudia.
+settings.fieldDescriptions.terminal.dockerImage: Docker exekuzio-backend-a denean erabiltzen den edukiontzi-irudia.
+settings.fieldDescriptions.terminal.envPassthrough: Tresnen exekuziorako pasatu beharreko ingurune-aldagaiak.
+settings.fieldDescriptions.terminal.modalImage: Modal exekuzio-backend-a denean erabiltzen den irudia.
+settings.fieldDescriptions.terminal.persistentShell: 'SSH backend-a: gorde esportatutako aldagaiak komandoen artean. Desaktibatuta, komando bakoitza saio-hasierako inguruneetik abiatuko da; laneko direktorioa beti mantenduko da.'
+settings.fieldDescriptions.terminal.singularityImage: Singularity exekuzio-backend-a denean erabiltzen den irudia.
+settings.fieldDescriptions.timezone: IANA ordu-eremu-identifikatzailea. Hutsik utzita, sistemaren ordu-eremua erabiliko da.
+settings.fieldDescriptions.tts.neutts.device: NeuTTSerako tokiko inferentzia gailua.
+settings.fieldDescriptions.tts.xai.autoSpeechTags: Utzi LLM-i ahots-etiketa espresiboak ([laughing], [sighs]) txertatzea sintetizatu aurretik.
+settings.fieldDescriptions.tts.xai.bitRate: MP3 bit-tasa bps-etan. Codec-a mp3 denean soilik aplikatzen da.
+settings.fieldDescriptions.tts.xai.language: Hitz egiten den hizkuntza-kodea (adib. en, pt-BR) edo "auto" automatikoki detektatzeko.
+settings.fieldDescriptions.tts.xai.optimizeStreamingLatency: Latentzia eta kalitatearen arteko trukea. 0 = kalitate onena, 2 = latentzia txikiena.
+settings.fieldDescriptions.tts.xai.sampleRate: Audioaren laginketa-tasa Hz-tan. Altuagoa = kalitate hobea, fitxategi handiagoak.
+settings.fieldDescriptions.tts.xai.speed: Erreprodukzio-abiadura. 0.7 = motelagoa, 1.0 = normala, 1.5 = azkarragoa.
+settings.fieldDescriptions.tts.xai.voiceId: xAI ahots-IDa (adib. eve) edo ahots-ID pertsonalizatua.
+settings.fieldDescriptions.updates.nonInteractiveLocalChanges: Hermes aplikaziotik bere burua eguneratzen duenean (terminaleko galderarik gabe), gorde lokalak diren iturri-aldaketak (stash) edo baztertu (discard). Terminal-eko eguneratzeak beti galdetzen du.
+settings.fieldDescriptions.voice.autoTts: Erantzunak automatikoki ozenki irakurri.
+settings.fieldDescriptions.voice.clientDirect: Aplikazio hau urruneko Hermes backend batera konektatuta dagoenean, berak deitzen die hizketatik-testura eta testutik-hizkerako hornitzaileei backend horren ezarpenekin eta gakoarekin, audioa backend-etik igarotzen utzi beharrean. Desaktibatuta dagoenean, audio guztia backend-etik igarotzen da.
+settings.fieldDescriptions.voice.conciseResponses: Eskatu esaldi labur eta ahoskagarri batzuk (taula edo kode blokerik gabe) erantzuna ozen irakurriko denean. Desaktibatu diktaketa teklatu bidezko sarrera bezala tratatzeko.
+settings.fieldDescriptions.voice.elevenlabsLive.instructions: ElevenLabs ahots-pertsonaiarako esaldi gehigarriak (tonua, abiadura, hizkuntza). Hermes-ek bere sistema-agindua mantentzen du.
+settings.fieldDescriptions.voice.elevenlabsLive.model: 'ElevenLabs Realtime modeloa: Mini da azkarrena eta merkeena, Max erantzun aurretik hausnartzen du.'
+settings.fieldDescriptions.voice.elevenlabsLive.voice: ElevenLabs Realtime modurako ahotsa (ElevenLabs Realtime ahots-izen bat).
+settings.fieldDescriptions.voice.geminiLive.googleSearch: Utzi Gemini Live-i egungo galderak erantzuten bere Google Search erabiliz, Hermes-i galdetu beharrean.
+settings.fieldDescriptions.voice.geminiLive.instructions: Gemini Live ahots-pertsonaiarako esaldi gehigarriak (tonua, abiadura, hizkuntza). Hermes-ek bere sistema-agindua mantentzen du.
+settings.fieldDescriptions.voice.geminiLive.model: Gemini Live ahots natiboko modeloa, full-duplex ahots-elkarrizketarako.
+settings.fieldDescriptions.voice.geminiLive.turnDetection: Gemini Live txanden ahots-jardueraren detekzio-sentsibilitatea.
+settings.fieldDescriptions.voice.geminiLive.voice: Gemini Live modurako ahotsa.
+settings.fieldDescriptions.voice.gptLive.instructions: Zuzeneko ahots-pertsonaiarako esaldi gehigarriak (tonua, abiadura, hizkuntza). Hermes-ek bere sistema-agindua mantentzen du.
+settings.fieldDescriptions.voice.gptLive.model: OpenAI zuzeneko ahots-modeloa. Utzi hutsik Nous kredituetan gpt-live-1.2 erabiltzeko eta OpenAI API gakoan gpt-live-1.1 erabiltzeko; ChatGPT saio-hasierak beti bere modeloa erabiltzen du. gpt-live-1 zaharkituta dago.
+settings.fieldDescriptions.voice.gptLive.voice: GPT-Live modurako ahotsa. Ahots-ID pertsonalizatuak onartzen dira.
+settings.fieldDescriptions.voice.greeting: Zuzeneko ahotsak agur labur bat esaten du («Epa, zer egin dezaket?»), deia konektatu bezain laster.
+settings.fieldDescriptions.voice.grokLive.instructions: Grok Voice pertsonaiarako esaldi gehigarriak (tonua, abiadura, hizkuntza). Hermes-ek bere sistema-agindua mantentzen du.
+settings.fieldDescriptions.voice.grokLive.model: xAI zuzeneko ahots-modeloa, full-duplex ahots-elkarrizketarako.
+settings.fieldDescriptions.voice.grokLive.voice: Grok Voice modurako ahotsa.
+settings.fieldDescriptions.voice.instructions: Nola hitz egin behar duen Hermesek zurekin ahots-elkarrizketa guztietan, zure hitzetan (hizkuntza, xehetasunak, ahoskera). Ahozko txanda bakoitzarekin batera bidaltzen dira eta ahots bizi bakoitzaren pertsonaiari gehitzen zaizkio; idatzizko mezuek ez dituzte inoiz ikusten.
+settings.fieldDescriptions.voice.voiceChatMode: 'Automatikoki aukeratzen du has daitekeen  lehen zuzeneko ahotsa (GPT-Live, gero Grok Voice, ondoren Gemini Live; Nous-en saio-hasiera batek ordainpeko sarbidearekin GPT-Live prest jartzen du); bestela, Kateatua. Kateatuak zure hitzaldia testu bihurtzen du Hermesentzat, eta gero erantzuna ozen irakurtzen du beheko hornitzaileekin. GPT-Live, Grok Voice eta Gemini Live ahots-eredu zuzen bakar batekin hitz egiten dute, eta eginkizun errealak ematen dizkiote Hermes-i. GPT-Live ChatGPT saio-hasiera batean, OpenAI API gako batean (0,05 $ minutuko ahots-geruzarako) edo Nous kontu batean (ordainpeko sarbidearekin; bere kredituak, segundoko fakturatuta; azkena erabiltzen da, besteak konfiguratuta ez daudenean edo deia hartu ezin dutenean) exekutatzen da; Grok Voice SuperGrok / X Premium+ saio-hasiera batean edo xAI API gako batean; eta Gemini Live Gemini API gako batean; beheko kontuek aukeratzen dute bakoitzak zein erabiltzen duen. ElevenLabs Realtime soilik aukeratzen da zuk hautatzen duzunean: ElevenLabs API gakoa eta planaren kredituak erabiltzen ditu (0,08 $ minutuko gehi ereduaren tokenak).'
+settings.fieldLabels.agent.apiMaxRetries: API Berriro Saiatzeak
+settings.fieldLabels.agent.imageInputMode: Irudi-eranskinak
+settings.fieldLabels.agent.maxTurns: Agentearen urrats-kopuru maximoa
+settings.fieldLabels.agent.serviceTier: Zerbitzu-maila
+settings.fieldLabels.agent.toolUseEnforcement: Tresna-erabileraren betearazpena
+settings.fieldLabels.approvals.mcpReloadConfirm: MCP berrakargatzeak berretsi
+settings.fieldLabels.approvals.mode: Onarpen-modua
+settings.fieldLabels.approvals.timeout: Onarpenaren denbora-muga
+settings.fieldLabels.auxiliary.compression.timeout: Konpresio-modeloaren denbora-muga (s)
+settings.fieldLabels.browser.allowPrivateUrls: Baimendu URL pribatuak
+settings.fieldLabels.browser.autoLocalForPrivateUrls: Nabigatzaile lokala URL pribatuetarako
+settings.fieldLabels.browser.useRealProfile: Erabili nire benetako nabigatzaile-profila
+settings.fieldLabels.checkpoints.enabled: Fitxategi-kontrol-puntuak
+settings.fieldLabels.checkpoints.maxSnapshots: Kontrol-puntuen muga
+settings.fieldLabels.codeExecution.mode: Kode-exekuzio-modua
+settings.fieldLabels.commandAllowlist: Agindu onartuen zerrenda
+settings.fieldLabels.compression.codexGpt55Autoraise: Kodek Konpresioa Auto-Igoera
+settings.fieldLabels.compression.enabled: Konpresio automatikoa
+settings.fieldLabels.compression.protectLastN: Babestutako azken mezuak
+settings.fieldLabels.compression.targetRatio: Konpresio-helburua
+settings.fieldLabels.compression.threshold: Konpresio-atalasea
+settings.fieldLabels.context.engine: Testuinguru-motorra
+settings.fieldLabels.delegation.childTimeoutSeconds: Azpiagentearen denbora-muga
+settings.fieldLabels.delegation.maxConcurrentChildren: Azpiagente paraleloak
+settings.fieldLabels.delegation.maxIterations: Azpiagentearen txanda-muga
+settings.fieldLabels.delegation.model: Azpiagentearen eredua
+settings.fieldLabels.delegation.provider: Azpiagentearen hornitzailea
+settings.fieldLabels.delegation.reasoningEffort: Azpiagentearen arrazoiketa-esfortzua
+settings.fieldLabels.desktop.repoScanEnabled: Biltegien aurkikuntza automatikoa
+settings.fieldLabels.desktop.repoScanExcludePaths: Baztertutako biltegi-bideak
+settings.fieldLabels.desktop.repoScanRoots: Biltegien Aurkikuntza Erroak
+settings.fieldLabels.display.personality: Pertsonalitatea
+settings.fieldLabels.display.showReasoning: Arrazoiketa-atalak
+settings.fieldLabels.fallbackProviders: Ordezko ereduak
+settings.fieldLabels.fileReadMaxChars: Fitxategi-irakurketa-muga
+settings.fieldLabels.memory.memoryCharLimit: Memoria-aurrekontua
+settings.fieldLabels.memory.memoryEnabled: Memoria iraunkorra
+settings.fieldLabels.memory.provider: Memoriaren hornitzailea
+settings.fieldLabels.memory.userCharLimit: Profil-aurrekontua
+settings.fieldLabels.memory.userProfileEnabled: Erabiltzaile-profila
+settings.fieldLabels.model: Lehenetsitako eredua
+settings.fieldLabels.modelContextLength: Eredu nagusiaren testuinguru leihoa (gainidatzi)
+settings.fieldLabels.security.allowPrivateUrls: Baimendu URL pribatuak
+settings.fieldLabels.security.redactSecrets: Ezkutatu sekretuak
+settings.fieldLabels.stt.deepinfra.model: DeepInfra STT eredua
+settings.fieldLabels.stt.echoTranscripts: Ahots-transkripzioak errepikatu
+settings.fieldLabels.stt.elevenlabs.diarize: Hitzlarien bereizketa
+settings.fieldLabels.stt.elevenlabs.languageCode: ElevenLabs-en hizkuntza
+settings.fieldLabels.stt.elevenlabs.modelId: ElevenLabs STT eredua
+settings.fieldLabels.stt.elevenlabs.tagAudioEvents: Etiketatu audio-gertaerak
+settings.fieldLabels.stt.enabled: Ahots-transkripzioa
+settings.fieldLabels.stt.gemini.mode: Gemini ahots-transkripzio modua
+settings.fieldLabels.stt.gemini.model: Gemini STT eredua
+settings.fieldLabels.stt.groq.model: Groq STT eredua
+settings.fieldLabels.stt.language: Hizkuntza mintzatua
+settings.fieldLabels.stt.local.language: Ahots-transkripzioaren hizkuntza
+settings.fieldLabels.stt.local.model: Tokiko ahots-transkripzio eredua
+settings.fieldLabels.stt.mistral.model: Mistral STT eredua
+settings.fieldLabels.stt.openai.model: OpenAI STT eredua
+settings.fieldLabels.stt.openai.streamingModel: OpenAI Live ahots-transkripzio eredua
+settings.fieldLabels.stt.provider: Ahots-transkripzioaren hornitzailea
+settings.fieldLabels.stt.streaming: Zuzeneko ahots-transkripzioa
+settings.fieldLabels.stt.xai.model: xAI STT eredua
+settings.fieldLabels.terminal.backend: Exekuzio backend-a
+settings.fieldLabels.terminal.cwd: Laneko direktorioa
+settings.fieldLabels.terminal.daytonaImage: Daytona irudia
+settings.fieldLabels.terminal.dockerImage: Docker irudia
+settings.fieldLabels.terminal.envPassthrough: Ingurune-aldagaien pasabidea
+settings.fieldLabels.terminal.modalImage: Modal irudia
+settings.fieldLabels.terminal.persistentShell: Shell iraunkorra
+settings.fieldLabels.terminal.singularityImage: Singularity irudia
+settings.fieldLabels.terminal.timeout: Komandoaren denbora-muga
+settings.fieldLabels.timezone: Ordu-eremua
+settings.fieldLabels.toolOutput.maxBytes: Terminalaren irteera-muga
+settings.fieldLabels.toolOutput.maxLineLength: Lerroaren luzera-muga
+settings.fieldLabels.toolOutput.maxLines: Fitxategi-orrien muga
+settings.fieldLabels.toolsets: Gaitutako tresna-multzoak
+settings.fieldLabels.tts.deepinfra.model: DeepInfra TTS eredua
+settings.fieldLabels.tts.deepinfra.voice: DeepInfra ahotsa
+settings.fieldLabels.tts.edge.voice: Edge ahotsa
+settings.fieldLabels.tts.elevenlabs.modelId: ElevenLabs eredua
+settings.fieldLabels.tts.elevenlabs.voiceId: ElevenLabs ahotsa
+settings.fieldLabels.tts.gemini.model: Gemini TTS eredua
+settings.fieldLabels.tts.gemini.voice: Gemini ahotsa
+settings.fieldLabels.tts.kittentts.model: KittenTTS eredua
+settings.fieldLabels.tts.kittentts.voice: KittenTTS ahotsa
+settings.fieldLabels.tts.minimax.model: MiniMax TTS eredua
+settings.fieldLabels.tts.minimax.voiceId: MiniMax ahotsa
+settings.fieldLabels.tts.mistral.model: Mistral TTS eredua
+settings.fieldLabels.tts.mistral.voiceId: Mistral ahotsa
+settings.fieldLabels.tts.neutts.device: NeuTTS gailua
+settings.fieldLabels.tts.neutts.model: NeuTTS eredua
+settings.fieldLabels.tts.openai.model: OpenAI TTS eredua
+settings.fieldLabels.tts.openai.voice: OpenAI ahotsa
+settings.fieldLabels.tts.piper.voice: Piper ahotsa
+settings.fieldLabels.tts.provider: Ahots-sintesiaren hornitzailea
+settings.fieldLabels.tts.xai.autoSpeechTags: xAI ahots-etiketa automatikoak
+settings.fieldLabels.tts.xai.bitRate: xAI bit-tasa
+settings.fieldLabels.tts.xai.language: xAI hizkuntza
+settings.fieldLabels.tts.xai.optimizeStreamingLatency: xAI zuzeneko latentziaren optimizazioa
+settings.fieldLabels.tts.xai.sampleRate: xAI laginketa-tasa
+settings.fieldLabels.tts.xai.speed: xAI erreprodukzio-abiadura
+settings.fieldLabels.tts.xai.voiceId: xAI (Grok) ahotsa
+settings.fieldLabels.updates.nonInteractiveLocalChanges: Aplikazio-barruko eguneratzearen aldaketa lokalak
+settings.fieldLabels.voice.autoTts: Irakurri erantzunak ozenki
+settings.fieldLabels.voice.clientDirect: Ahots-hornitzaileak zuzenean deitu
+settings.fieldLabels.voice.conciseResponses: Erantzun Ozen Laburrak
+settings.fieldLabels.voice.elevenlabsLive.instructions: ElevenLabs Realtime pertsonaia
+settings.fieldLabels.voice.elevenlabsLive.model: ElevenLabs Realtime eredua
+settings.fieldLabels.voice.elevenlabsLive.voice: ElevenLabs Realtime ahotsa
+settings.fieldLabels.voice.geminiLive.googleSearch: Gemini Live Google Search
+settings.fieldLabels.voice.geminiLive.instructions: Gemini Live pertsonaia
+settings.fieldLabels.voice.geminiLive.model: Gemini Live eredua
+settings.fieldLabels.voice.geminiLive.turnDetection: Gemini Live ahots-jardueraren detekzioa
+settings.fieldLabels.voice.geminiLive.voice: Gemini Live ahotsa
+settings.fieldLabels.voice.gptLive.instructions: GPT-Live pertsonaia
+settings.fieldLabels.voice.gptLive.model: GPT-Live eredua
+settings.fieldLabels.voice.gptLive.voice: GPT-Live ahotsa
+settings.fieldLabels.voice.greeting: Konektatzean agurtu
+settings.fieldLabels.voice.grokLive.instructions: Grok Voice pertsonaia
+settings.fieldLabels.voice.grokLive.model: Grok Voice eredua
+settings.fieldLabels.voice.grokLive.voice: Grok Voice ahotsa
+settings.fieldLabels.voice.instructions: Ahots-argibideak
+settings.fieldLabels.voice.maxRecordingSeconds: Grabazioaren luzera maximoa
+settings.fieldLabels.voice.voiceChatMode: Ahots-deiaren mota
+settings.gateway.cloudBrowserPendingDesc: Hermes Cloud-en saio-hasierako orri bat zure nabigatzaile lehenetsian irekita dago.
+settings.gateway.cloudBrowserPendingTitle: Amaitu saio-hasiera zure nabigatzailean
+settings.gateway.cloudCancelSignIn: Utzi saio-hasiera
+settings.gateway.cloudCopySignInLink: Kopiatu saio-hasierako esteka
+settings.gateway.cloudSignInLinkCopied: Saio-hasierako esteka kopiatuta
+settings.gateway.cloudSignInLinkCopiedMessage: Itsatsi nabigatzailean saio-hasiera jarraitzeko.
+settings.gateway.connectedTo: Konektatuta {0} · Hermes {1}
+settings.gateway.signOutUnconfirmed: Saioa amaitu da makina honetan. Urruneko saio-amaiera ez da baieztatu.
+settings.gateway.sshErrInteractiveAuth: Tailscale SSH-k nabigatzaileko egiaztapen interaktiboa behar du. Terminal-ean exekutatu `ssh <host> true`, osatu egiaztapena, eta saiatu berriro — Hermes-ek SSH ez-interaktiboki exekutatzen du.
+settings.gateway.sshRetryPaused: Berriro saiatzea {0} segundorako pausatuta dago.
+settings.gateway.userDevice.computerUseOff: Ordenagailuaren erabilera ez dago erabilgarri
+settings.gateway.userDevice.computerUseOn: Ordenagailuaren erabilera erabilgarri dago
+settings.gateway.userDevice.description: Utzi urruneko eta hodeiko agenteei komandoak exekutatzen, fitxategiak editatzen eta aplikazioak erabiltzen ordenagailu honetan, beste edonon bezalako komando-baimen berberen bidez.
+settings.gateway.userDevice.failed: Ezin izan da ezarpen hau aldatu
+settings.gateway.userDevice.noGitBash: Git for Windows aginduak exekutatzeko beharrezkoa da hemen. Instalatu git-scm.com-etik, eta Hermes berrabiarazi.
+settings.gateway.userDevice.notAsked: 'Oraindik ez da galdetu: Hermesek agente honek ordenagailu hau erabiltzen duen lehen aldian galdetzen du.'
+settings.gateway.userDevice.overviewDescription: Exekutatu aginduak, editatu fitxategiak eta erabili aplikazioak ordenagailu honetan
+settings.gateway.userDevice.section: Ordenagailu hau
+settings.gateway.userDevice.status: '{0} · {1}'
+settings.gateway.userDevice.title: Urruneko exekuzioa
+settings.gateway.webAccess.failed: Ezin izan da web sarbidea aldatu
+settings.gateway.webAccess.intro: Ireki Hermes ordenagailu honetan zure telefonoa edo beste ordenagailu batetik, zure Nous konturekin saioa hasita. Saioa hasten duenak aginduak exekuta ditzake ordenagailu honetan.
+settings.gateway.webAccess.lanUnencrypted: 'Konexioa ez dago zifratuta: sare honetako beste batzuek irakur ditzakete bidaltzen eta jasotzen duzun edukia.'
+settings.gateway.webAccess.modeLan: Sare hau
+settings.gateway.webAccess.modeLanDetail: '{0} irekitzen dute zure Wi-Fi-ko gailuek. Erabili sare fidagarri batean bakarrik.'
+settings.gateway.webAccess.modePublic: Nire URL propioa
+
 skills.tabSkills: Trebetasunak
 skills.configuringProfile: "Konfiguratzen:"
 skills.tabToolsets: Tresnak
@@ -4149,8 +4350,9 @@ prompts.sudoSendFailed: Ezin izan da sudo pasahitza bidali
 prompts.secretSendFailed: Ezin izan da sekretua bidali
 prompts.sudoTitle: Administratzailearen pasahitza
 prompts.sudoDesc: >-
-  Hermes-ek zure sudo pasahitza behar du komando pribilegiatu bat exekutatzeko. Zure agente lokalari soilik bidaltzen
-  zaio.
+  Berrikusi komandoa sudo pasahitza sartu aurretik. Hermes-ek pasahitza memorian
+  gordetzen du eta sudo-ri pasatzen dio, ez modelari, komando honetan eta saio
+  honetako hurrengo sudo komandoetan. Komandoaren irteera modelari bidaltzen zaio.
 prompts.sudoPlaceholder: sudo pasahitza
 prompts.secretTitle: Sekretua behar da
 prompts.secretDesc: Hermes-ek kredentzial bat behar du jarraitzeko.
@@ -4265,3 +4467,11 @@ ui.pagination.next: Hurrengoa
 ui.pagination.nextAria: Joan hurrengo orrira
 ui.sidebar.title: Alboko barra
 ui.sidebar.description: Alboko barra mugikorra erakusten du.
+
+simplifiedAgents.chats: Txatak
+simplifiedAgents.library: Liburutegia
+simplifiedAgents.agents: Agenteak
+redesign.connections.page.title: Loturak
+redesign.discovery.tray.title: Jakinarazpenak
+redesign.discovery.updateItem.title: Eguneratzea eskuragarri
+freeTier.signIn: Hasi Saioa

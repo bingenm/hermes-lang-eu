@@ -1,5 +1,6 @@
 name: hermes-lang-eu
 version: 0.1.0
+requires_hermes: ">=0.21.6"
 description: Euskara language pack for Hermes Agent — migrated core and Desktop translations
 provides_locales:
   - id: eu

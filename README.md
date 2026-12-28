@@ -3,20 +3,22 @@
 Basque UI translation for [Hermes Agent](https://github.com/NousResearch/hermes-agent):
 core (CLI, gateway, approval prompts, tips) and Desktop.
 
-Manifest-only language pack (`provides_locales: [eu]`): two YAML catalogs, no
-Python code, no network, no hooks, no tools. Installing it never changes
-`display.language` — you opt in with `hermes config set display.language eu`.
+Language pack (`provides_locales: [eu]`): YAML catalogs plus structured Desktop
+values registered through `desktop/plugin.js`. Runtime has no Python code,
+network, hooks or tools; the repository includes development tools to regenerate
+references and validate the pack. Installing it never changes `display.language`
+— you opt in with `hermes config set display.language eu`.
 
 ## Coverage
 
 Partial catalogs by design: any key the pack does not carry falls back to the
 English string, so the UI is usable at every stage.
 
-| Surface  | File                   | Translated keys | English catalog keys | Notes                                                     |
-| -------- | ---------------------- | --------------- | -------------------- | --------------------------------------------------------- |
-| Desktop  | `locales/eu.desktop.yaml` | 2998         | 7906                 | Reference commit `064c0c9df2d1df27a813b5978bcd11fd757dcb2d` |
-| Core/CLI | `locales/eu.yaml`         | 354          | 3680                 | CLI, gateway, approval prompts, tips                       |
-| TUI      | —                         | 0            | —                    | not translated yet (`eu.tui.yaml` missing)                  |
+| Surface  | File                   | Translated keys          | English catalog keys | Notes                                                     |
+| -------- | ---------------------- | ------------------------ | -------------------- | --------------------------------------------------------- |
+| Desktop  | `locales/eu.desktop.yaml` + `structured/eu.desktop.json` | 4287 YAML + 6 structured | 7956 | Reference commit `2e349e556acc1dadc841f0c3b1f8d93d30ff3111` |
+| Core/CLI | `locales/eu.yaml`         | 354                      | 3704                 | CLI, gateway, approval prompts, tips                       |
+| TUI      | —                         | 0                        | —                    | not translated yet (`eu.tui.yaml` missing)                  |
 
 `hermes plugins validate <dir>` checks every key against the English catalogs
 of the Hermes version you run.
@@ -58,7 +60,7 @@ endonym *Euskara*.
 ## Layout
 
 ```
-plugin.yaml                 # manifest: provides_locales [eu], endonym Euskara
+plugin.yaml                 # manifest: provides_locales [eu], requires_hermes >=0.21.6
 locales/eu.yaml             # core surface  (dotted keys)
 locales/eu.desktop.yaml     # desktop text surface (dotted keys)
 structured/eu.desktop.json  # array/object/function-array Basque overrides
